@@ -1,0 +1,50 @@
+{
+  "days": [
+    {
+      "date": "Sunday, December 6, 2026",
+      "updated": "2026-12-06",
+      "episodes": [
+        {
+          "show": "The a16z Show",
+          "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+          "date": "Sun, Dec 6, 2026",
+          "length": "47 min",
+          "page": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
+          "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/c52b544f-0d10-4a4a-833f-109c0fe7fc7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=c52b544f-0d10-4a4a-833f-109c0fe7fc7b&feed=JGE3yC0V"
+        },
+        {
+          "show": "Latent Space",
+          "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+          "date": "Sun, Dec 6, 2026",
+          "length": "90 min",
+          "page": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3"
+        },
+        {
+          "show": "TED Talks Daily",
+          "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+          "date": "Sat, Dec 5, 2026",
+          "length": "17 min",
+          "page": "http://go.ted.com/mikkohypponen",
+          "audio": "https://sphinx.acast.com/p/open/s/67587e77c705e441797aff96/e/6b1190cc2f8918f6df4f7e94/media.mp3"
+        },
+        {
+          "show": "Download This Show",
+          "title": "Misled #1: Why do we believe things online that aren't true?",
+          "date": "Fri, Dec 4, 2026",
+          "length": "29 min",
+          "page": "https://www.abc.net.au/listen/programs/downloadthisshow/misled-series-why-do-we-believe-false-claims-online/107336354",
+          "audio": "https://mediacore-live-production.akamaized.net/audio/02/r4/Z/1i.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "The Assisted Sincerity Conundrum",
+          "date": "Sat, Dec 5, 2026",
+          "length": "28 min",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/The-Assisted-Sincerity-Conundrum-e3th0cm",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/130629462/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2Ff6a0e407-1896-b838-d8f7-d38ef5c65888.mp3"
+        }
+      ]
+    }
+  ]
+}

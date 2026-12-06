@@ -103,6 +103,35 @@
   .status { font-size: 13px; color: var(--dim); margin-top: 9px; min-height: 16px; }
   .status.ok { color: var(--up); }
   .ep-link { color: var(--dim); font-size: 13px; text-decoration: none; }
+  .sharebtn {
+    height: 46px; border-radius: 999px; border: 1px solid var(--line);
+    background: #20242e; color: var(--text); font-size: 14px; cursor: pointer; padding: 0 13px;
+  }
+  .sharebtn:active { transform: scale(0.96); }
+  .hist-day { color: var(--amber); font-weight: 700; font-size: 16.5px; margin: 16px 4px 2px; }
+  .hist-day:first-child { margin-top: 6px; }
+  .hrow {
+    display: flex; align-items: center; gap: 11px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 11px 12px;
+  }
+  .hplay {
+    flex: 0 0 auto; width: 44px; height: 44px; border-radius: 50%;
+    border: none; background: var(--amber); color: #14161c;
+    font-size: 18px; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  }
+  .hplay:active { transform: scale(0.95); }
+  .hmain { flex: 1; min-width: 0; }
+  .hshow { color: var(--amber); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .htitle { font-size: 15px; line-height: 1.3; margin-top: 1px; }
+  .hmeta { color: var(--dim); font-size: 12.5px; margin-top: 2px; }
+  .hact { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 0 0 auto; }
+  .check {
+    width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--line);
+    background: transparent; color: transparent; font-size: 17px; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; padding: 0;
+  }
+  .check.done { border-color: var(--up); background: rgba(62,207,111,0.16); color: var(--up); }
+  .hshare { color: var(--dim); font-size: 12.5px; background: none; border: none; cursor: pointer; padding: 2px; font-family: inherit; }
   body.playing { padding-bottom: 216px; }
   #mini {
     position: fixed; left: 0; right: 0; bottom: 0;
@@ -144,9 +173,11 @@
 <div class="tabs">
   <button class="tab on" id="tab-today">Today's picks</button>
   <button class="tab" id="tab-saved">Saved</button>
+  <button class="tab" id="tab-history">History</button>
 </div>
 <main id="list"></main>
 <main id="saved-list" style="display:none"></main>
+<main id="history-list" style="display:none"></main>
 <div id="mini">
   <div class="mtitle"><span class="mshow" id="mini-show"></span> · <span id="mini-title"></span></div>
   <input type="range" id="mini-seek" min="0" max="1000" value="0">
@@ -223,6 +254,7 @@ function saveProgress() {
     try { localStorage.setItem(PROG_KEY, JSON.stringify(m)); } catch (e) {}
   }
   saveLast();
+  persistListened();
   refreshResumeLabels();
 }
 function refreshResumeLabels() {
@@ -234,6 +266,42 @@ function refreshResumeLabels() {
     np.textContent = (p && p.t > 5) ? 'Resume at ' + fmt(p.t) : 'Tap to play';
   });
 }
+const LISTEN_KEY = 'listened.v1';
+const MANUAL_KEY = 'listened-manual.v1';
+const listenMap = (() => { try { return JSON.parse(localStorage.getItem(LISTEN_KEY)) || {}; } catch (e) { return {}; } })();
+function persistListened() { try { localStorage.setItem(LISTEN_KEY, JSON.stringify(listenMap)); } catch (e) {} }
+function getManual() { try { return JSON.parse(localStorage.getItem(MANUAL_KEY)) || {}; } catch (e) { return {}; } }
+function isListened(ep) {
+  if (!ep || !ep.audio) return false;
+  const man = getManual();
+  if (ep.audio in man) return man[ep.audio];
+  return (listenMap[ep.audio] || 0) >= 1200; // 20 minutes of actual playback
+}
+let lastT = null;
+function accumulateListened() {
+  if (!current || !current.ep) { lastT = null; return; }
+  if (audio.paused) { lastT = null; return; }
+  const t = audio.currentTime;
+  if (lastT !== null) {
+    const d = t - lastT;
+    if (d > 0 && d <= 3) listenMap[current.ep.audio] = (listenMap[current.ep.audio] || 0) + d;
+  }
+  lastT = t;
+}
+function refreshChecks() {
+  document.querySelectorAll('.check').forEach(el => {
+    if (el._ep) el.classList.toggle('done', isListened(el._ep));
+  });
+}
+function shareEpisode(ep, statusEl) {
+  const data = { title: ep.show + ' — ' + ep.title, text: ep.show + ' — ' + ep.title, url: ep.page };
+  if (navigator.share) { navigator.share(data).catch(() => {}); return; }
+  const copied = () => { if (statusEl) { statusEl.textContent = 'Link copied — paste it anywhere to share.'; statusEl.className = 'status ok'; } };
+  const showUrl = () => { if (statusEl) { statusEl.textContent = ep.page; statusEl.className = 'status'; } };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(ep.page).then(copied).catch(showUrl);
+  else showUrl();
+}
+
 function updateSeekUI(t, d) {
   const pct = d ? (t / d) * 1000 : 0;
   if (current && current.card) {
@@ -297,8 +365,8 @@ function vote(ep, day, card, rating) {
     .catch(() => setStatus(card, 'Saved on this device, but the send failed — mention it to Buddy in chat.', false));
 }
 
-function playPause(ep, card) {
-  const btn = card ? card.querySelector('.play') : null;
+function playPause(ep, card, btnEl) {
+  const btn = btnEl || (card ? card.querySelector('.play') : null);
   if (current && current.ep === ep) {
     if (audio.paused) audio.play(); else audio.pause();
     return;
@@ -375,12 +443,17 @@ audio.addEventListener('pause', () => {
 let lastSave = 0;
 audio.addEventListener('timeupdate', () => {
   if (!current) return;
+  accumulateListened();
   updateSeekUI(audio.currentTime, audio.duration || 0);
   const now = Date.now();
-  if (now - lastSave > 4000) { lastSave = now; saveProgress(); }
+  if (now - lastSave > 4000) { lastSave = now; saveProgress(); refreshChecks(); }
 });
+audio.addEventListener('seeked', () => { lastT = null; });
 audio.addEventListener('ended', () => {
   if (current) {
+    listenMap[current.ep.audio] = Math.max(listenMap[current.ep.audio] || 0, audio.duration || 1201);
+    persistListened();
+    refreshChecks();
     const m = getProgressMap();
     delete m[current.ep.audio];
     try { localStorage.setItem(PROG_KEY, JSON.stringify(m)); } catch (e) {}
@@ -439,6 +512,7 @@ function buildCard(ep, day) {
       '<span class="notplaying">Tap to play</span>' +
       '<div class="votes">' +
         '<button class="save" aria-label="Save for later">🔖 Save</button>' +
+        '<button class="sharebtn" aria-label="Share episode">↗ Share</button>' +
         '<button class="vote v-up" aria-label="Thumbs up">👍</button>' +
         '<button class="vote v-down" aria-label="Thumbs down">👎</button>' +
       '</div>' +
@@ -464,6 +538,7 @@ function buildCard(ep, day) {
   });
   card.querySelector('.back').addEventListener('click', () => { audio.currentTime = Math.max(0, audio.currentTime - 30); });
   card.querySelector('.save').addEventListener('click', () => toggleSave(ep, day));
+  card.querySelector('.sharebtn').addEventListener('click', () => shareEpisode(ep, card.querySelector('.status')));
   card.querySelector('.fwd').addEventListener('click', () => { audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 30); });
   card.querySelector('.spd').addEventListener('click', e => {
     speedIdx = (speedIdx + 1) % speeds.length;
@@ -491,16 +566,65 @@ function buildCard(ep, day) {
 }
 
 const savedEl = document.getElementById('saved-list');
-document.getElementById('tab-today').addEventListener('click', () => {
-  document.getElementById('tab-today').classList.add('on');
-  document.getElementById('tab-saved').classList.remove('on');
-  listEl.style.display = ''; savedEl.style.display = 'none';
-});
-document.getElementById('tab-saved').addEventListener('click', () => {
-  document.getElementById('tab-saved').classList.add('on');
-  document.getElementById('tab-today').classList.remove('on');
-  listEl.style.display = 'none'; savedEl.style.display = '';
-});
+const histEl = document.getElementById('history-list');
+function showTab(which) {
+  document.getElementById('tab-today').classList.toggle('on', which === 'today');
+  document.getElementById('tab-saved').classList.toggle('on', which === 'saved');
+  document.getElementById('tab-history').classList.toggle('on', which === 'history');
+  listEl.style.display = which === 'today' ? '' : 'none';
+  savedEl.style.display = which === 'saved' ? '' : 'none';
+  histEl.style.display = which === 'history' ? '' : 'none';
+  if (which === 'history') renderHistory();
+}
+document.getElementById('tab-today').addEventListener('click', () => showTab('today'));
+document.getElementById('tab-saved').addEventListener('click', () => showTab('saved'));
+document.getElementById('tab-history').addEventListener('click', () => showTab('history'));
+
+function buildHistRow(ep) {
+  const row = document.createElement('div');
+  row.className = 'hrow';
+  row.innerHTML =
+    '<button class="hplay" aria-label="Play episode">▶</button>' +
+    '<div class="hmain"><div class="hshow"></div><div class="htitle"></div><div class="hmeta"></div></div>' +
+    '<div class="hact"><button class="check" aria-label="Mark as listened">✓</button><button class="hshare">Share ↗</button></div>';
+  row.querySelector('.hshow').textContent = ep.show;
+  row.querySelector('.htitle').textContent = ep.title;
+  row.querySelector('.hmeta').textContent = ep.date + ' · ' + ep.length;
+  const chk = row.querySelector('.check');
+  chk._ep = ep;
+  chk.classList.toggle('done', isListened(ep));
+  chk.addEventListener('click', () => {
+    const man = getManual();
+    man[ep.audio] = !isListened(ep);
+    try { localStorage.setItem(MANUAL_KEY, JSON.stringify(man)); } catch (e) {}
+    refreshChecks();
+  });
+  row.querySelector('.hshare').addEventListener('click', () => shareEpisode(ep, null));
+  const hb = row.querySelector('.hplay');
+  if (current && current.ep && current.ep.audio === ep.audio) hb.textContent = audio.paused ? '▶' : '⏸';
+  hb.addEventListener('click', () => playPause(ep, null, hb));
+  return row;
+}
+function renderHistory() {
+  fetch('history.json', { cache: 'no-store' })
+    .then(r => r.json())
+    .then(data => {
+      histEl.innerHTML = '';
+      if (!data.days || !data.days.length) {
+        histEl.innerHTML = '<div class="empty">No history yet — today\u2019s picks are the first day recorded. Each morning\u2019s picks get added here from now on.</div>';
+        return;
+      }
+      data.days.forEach(day => {
+        const h = document.createElement('div');
+        h.className = 'hist-day';
+        h.textContent = day.date;
+        histEl.appendChild(h);
+        day.episodes.forEach(ep => histEl.appendChild(buildHistRow(ep)));
+      });
+      refreshChecks();
+    })
+    .catch(() => { histEl.innerHTML = '<div class="empty">History could not be loaded. Check your connection and try again.</div>'; });
+}
 renderSaved();
 updateTabLabel();
 
