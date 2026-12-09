@@ -3,6 +3,16 @@
   "updated": "2026-12-09",
   "episodes": [
     {
+      "show": "Machine Gods",
+      "title": "The AI Encryption Scare + Tales of AI Workplace Drama With Ethan Mollick",
+      "date": "Wed, Dec 9, 2026",
+      "length": "66 min",
+      "about": "A slew of vague updates from the AI labs, the NSA and other security agencies has spurred rumors that AI has cracked the encryption that is the backbone of the internet. Roose and Newton unpack what is known, what remains a mystery, and why officials are saying so little. Then Wharton professor Ethan Mollick, who has spent years advising CEOs on AI, describes what he has learned watching America's biggest companies grapple with the AI transition. The episode closes with listener questions in the Humans in the Loop segment.",
+      "why": "Always-include show: Roose and Newton sort out what is actually known about the AI-broke-encryption rumors, then Ethan Mollick on what AI adoption really looks like inside big companies.",
+      "page": "https://www.npr.org/2026/12/09/nx-s1-6069998/the-ai-encryption-scare-and-tales-of-ai-workplace-drama-with-ethan-mollick",
+      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/558f9ec9-b820-452a-aab3-186afe2f8047/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=558f9ec9-b820-452a-aab3-186afe2f8047&feed=QbdJo2GN&t=podcast&e=nx-s1-6069998&p=g-s1-143588&d=3971&size=63550737"
+    },
+    {
       "show": "The AI Daily Brief",
       "title": "Apparently Anthropic Just Solved Math",
       "date": "Tue, Dec 8, 2026",
