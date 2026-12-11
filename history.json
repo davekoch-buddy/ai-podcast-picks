@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Friday, December 11, 2026",
+      "updated": "2026-12-11",
+      "episodes": [
+        {
+          "show": "Machine Gods",
+          "title": "Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta",
+          "date": "Fri, Dec 11, 2026",
+          "length": "57 min",
+          "page": "https://www.npr.org/2026/12/11/nx-s1-6072476/which-chatbot-is-the-best-secret-santa-plus-updates-on-jensen-math-and-meta",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/18351166-7d02-4a28-9c41-026a7c6435ce/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=18351166-7d02-4a28-9c41-026a7c6435ce&feed=QbdJo2GN&t=podcast&e=nx-s1-6072476&p=g-s1-143588&d=3437&size=54996785"
+        },
+        {
+          "show": "Hard Fork",
+          "title": "The Chips at the Center of Everything",
+          "date": "Fri, Dec 11, 2026",
+          "length": "52 min",
+          "page": "https://www.nytimes.com/column/hard-fork",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/12767091-2864-498c-903e-155e8e82f38c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=12767091-2864-498c-903e-155e8e82f38c&feed=6HKOhNgS"
+        },
+        {
+          "show": "The a16z Show",
+          "title": "The Zero-Person Biotech | Tacit Labs' Nicole Fitzgerald",
+          "date": "Thu, Dec 10, 2026",
+          "length": "50 min",
+          "page": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj",
+          "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/856313d0-087a-45e7-b818-34abafdb7f03/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=856313d0-087a-45e7-b818-34abafdb7f03&feed=JGE3yC0V"
+        },
+        {
+          "show": "CyberWire Daily",
+          "title": "IISn't looking good.",
+          "date": "Thu, Dec 10, 2026",
+          "length": "28 min",
+          "page": "https://www.thecyberwire.com/podcasts/daily-podcast/2694/notes",
+          "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7708509375.mp3"
+        },
+        {
+          "show": "Freakonomics Radio",
+          "title": "699. Is a Chatbot as Good as a Therapist?",
+          "date": "Fri, Dec 11, 2026",
+          "length": "57 min",
+          "page": "https://freakonomics.com",
+          "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4"
+        }
+      ]
+    },
+    {
       "date": "Thursday, December 10, 2026",
       "updated": "2026-12-10",
       "episodes": [
