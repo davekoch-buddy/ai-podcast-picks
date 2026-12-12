@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Saturday, December 12, 2026",
+      "updated": "2026-12-12",
+      "episodes": [
+        {
+          "show": "The AI Daily Brief",
+          "title": "An AI Pause Is Becoming a Real Possibility",
+          "date": "Fri, Dec 11, 2026",
+          "length": "23 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3"
+        },
+        {
+          "show": "Latent Space",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+          "date": "Thu, Dec 10, 2026",
+          "length": "36 min",
+          "page": "https://latent.space/p/lovable",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3"
+        },
+        {
+          "show": "Decoder with Nilay Patel",
+          "title": "Meet the man who designed Anthropic's wild corporate structure",
+          "date": "Thu, Dec 10, 2026",
+          "length": "65 min",
+          "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Anthropic Model Wrote \"They Should Not See It\"",
+          "date": "Fri, Dec 11, 2026",
+          "length": "65 min",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Anthropic-Model-Wrote-They-Should-Not-See-It-e3u1vqd",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131185933/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439113576-44100-2-7be3fc85b933f.mp3"
+        },
+        {
+          "show": "Targeting AI",
+          "title": "What filmmakers actually use AI for",
+          "date": "Wed, Dec 9, 2026",
+          "length": "15 min",
+          "page": "https://targetingai.podbean.com/e/what-filmmakers-actually-use-ai-for/",
+          "audio": "https://mcdn.podbean.com/mf/web/xnrfpvzjvwmgqe4m/riverside_edit_-_esther_jamison_targeting_aibkb54.mp3"
+        }
+      ]
+    },
+    {
       "date": "Friday, December 11, 2026",
       "updated": "2026-12-11",
       "episodes": [

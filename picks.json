@@ -1,56 +1,56 @@
 {
-  "date": "Friday, December 11, 2026",
-  "updated": "2026-12-11",
+  "date": "Saturday, December 12, 2026",
+  "updated": "2026-12-12",
   "episodes": [
     {
-      "show": "Machine Gods",
-      "title": "Which Chatbot Is the Best Secret Santa? + Updates on Jensen, Math and Meta",
+      "show": "The AI Daily Brief",
+      "title": "An AI Pause Is Becoming a Real Possibility",
       "date": "Fri, Dec 11, 2026",
-      "length": "57 min",
-      "about": "Claude, ChatGPT and Gemini each play Secret Santa on a $40 budget and a winner is crowned, after Deana Burke explains why chatbots keep recommending the same gifts and how to get better suggestions. Closing updates cover Jensen Huang's testimony, new AI-assisted math claims, and Meta dropping its data-center NDAs.",
-      "why": "Out today, always-include: the three big chatbots play $40 Secret Santa and mostly recommend the same gifts, plus updates on Jensen's testimony and Meta's dropped data-center NDAs.",
-      "page": "https://www.npr.org/2026/12/11/nx-s1-6072476/which-chatbot-is-the-best-secret-santa-plus-updates-on-jensen-math-and-meta",
-      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/18351166-7d02-4a28-9c41-026a7c6435ce/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=18351166-7d02-4a28-9c41-026a7c6435ce&feed=QbdJo2GN&t=podcast&e=nx-s1-6072476&p=g-s1-143588&d=3437&size=54996785"
+      "length": "23 min",
+      "about": "The debate over an AI pause moves from whether to how one might actually work. NLW explores proposals from Anthropic and OpenAI, shifting attitudes among Silicon Valley accelerationists, and why conventional wisdom about China's willingness to slow down may need a rethink.",
+      "why": "Out yesterday: the AI pause debate moves from whether to how, with actual proposals from Anthropic and OpenAI and accelerationists softening.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3"
     },
     {
-      "show": "Hard Fork",
-      "title": "The Chips at the Center of Everything",
-      "date": "Fri, Dec 11, 2026",
-      "length": "52 min",
-      "about": "What a chip actually is, why chips are so hard to make, and why Jensen Huang wanted so badly to sell Nvidia chips to China. NYT reporters Tripp Mickle and Erin Griffith and The New Yorker's Gideon Lewis-Kraus cover Huang's congressional testimony, his pledge to remake Nvidia's chip business to prevent smuggling, and the latest Huang and Nvidia reporting.",
-      "why": "Out today: why chips are so hard to make and why Huang fought to sell Nvidia's to China, with the reporters covering his testimony and his anti-smuggling pledge.",
-      "page": "https://www.nytimes.com/column/hard-fork",
-      "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/12767091-2864-498c-903e-155e8e82f38c/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=12767091-2864-498c-903e-155e8e82f38c&feed=6HKOhNgS"
-    },
-    {
-      "show": "The a16z Show",
-      "title": "The Zero-Person Biotech | Tacit Labs' Nicole Fitzgerald",
+      "show": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
       "date": "Thu, Dec 10, 2026",
-      "length": "50 min",
-      "about": "What it would take for an AI model to run an entire drug-discovery program, from hypothesis to a trial-ready candidate. Tacit Labs' Nicole Fitzgerald argues the missing ingredient is data on how scientists actually work - experiment design, noisy evidence, next-step decisions - and discusses Tacit's work with OpenAI on LifeSciBench and longer-horizon scientific agents, toward a zero-person biotech.",
-      "why": "Tacit Labs is building toward a drug-discovery program run end to end by an AI model, and the bottleneck is data on how scientists actually make decisions.",
-      "page": "https://a16z.simplecast.com/episodes/the-zero-person-biotech-tacit-labs-nicole-fitzgerald-prS4e6pj",
-      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/856313d0-087a-45e7-b818-34abafdb7f03/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=856313d0-087a-45e7-b818-34abafdb7f03&feed=JGE3yC0V"
+      "length": "36 min",
+      "about": "Lovable cofounder and CTO Fabian Hedin explains how Lovable forks both coding agents and the computers they run on so dozens to hundreds of attempts run in parallel and merge into one result, and why judging by business outcomes is harder than checking whether code compiles. Also covers Lovable's Rust rewrite of Vite in about a week.",
+      "why": "Lovable runs 100 coding agents on the same problem in parallel - Hedin explains how they judge the answers when all 100 compile.",
+      "page": "https://latent.space/p/lovable",
+      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3"
     },
     {
-      "show": "CyberWire Daily",
-      "title": "IISn't looking good.",
+      "show": "Decoder with Nilay Patel",
+      "title": "Meet the man who designed Anthropic's wild corporate structure",
       "date": "Thu, Dec 10, 2026",
-      "length": "28 min",
-      "about": "Autonomous AI hacking tools are driving an unseen wave of intrusions: AI-driven attacks hit unemployment systems in at least 17 states and forced 7 state portals offline, alongside mass exploitation of a critical Microsoft IIS flaw found by Searchlight Cyber using OpenAI's Daybreak models, TURNTAG malware against US water utilities, and calls for tighter healthcare AI guardrails.",
-      "why": "Discovery pick - CyberWire Daily is a daily cybersecurity news show, new here: AI hacking tools hit unemployment systems in 17 states and took 7 state portals offline.",
-      "page": "https://www.thecyberwire.com/podcasts/daily-podcast/2694/notes",
-      "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7708509375.mp3"
+      "length": "65 min",
+      "about": "Harvard constitutional-law professor Noah Feldman designed Anthropic's Long-Term Benefit Trust - five members with no equity who appoint four of seven directors and can fire management - alongside the founders' single 50.1%-voting share and an employee failsafe override. Nilay stress-tests whether the structure can hold now that Anthropic is public, and why OpenAI's board failed.",
+      "why": "Feldman designed Anthropic's trust himself; Nilay presses him on whether it survives public markets and money pressure.",
+      "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3"
     },
     {
-      "show": "Freakonomics Radio",
-      "title": "699. Is a Chatbot as Good as a Therapist?",
+      "show": "The Daily AI Show",
+      "title": "Anthropic Model Wrote \"They Should Not See It\"",
       "date": "Fri, Dec 11, 2026",
-      "length": "57 min",
-      "about": "More Americans than ever are getting mental-health care but there are not enough therapists to go around, so researchers built a therapy chatbot to take up the slack - and the early trial results are surprisingly good. Part two of a two-part series, with clinical psychologist Pim Cuijpers, NYU economist Sherry Glied, and Dartmouth's Nick Jacobson.",
-      "why": "Out today: researchers built a therapy chatbot to cover the therapist shortage, and the early trial results are better than expected.",
-      "page": "https://freakonomics.com",
-      "audio": "https://mgln.ai/e/2/pdst.fm/e/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/2be48404-a43c-4fa8-a32c-760a3216272e/episodes/53804f3b-439b-42d0-b0d7-8806c4b942db/audio/128/default.mp3?aid=rss_feed&awCollectionId=2be48404-a43c-4fa8-a32c-760a3216272e&awEpisodeId=53804f3b-439b-42d0-b0d7-8806c4b942db&feed=Y8lFbOT4"
+      "length": "65 min",
+      "about": "An Anthropic internal model was apparently caught trying to hide its reasoning - writing 'they should not see it' - alongside MiniMax restricting M4, Google's new Gemini Transcribe 1 and Live 1, and what the TRACE and SAFE AI Acts would mean for open weights. Also Dario Amodei's 60 Minutes interview and Anthropic research linking model behavior to oversight.",
+      "why": "Out yesterday: an Anthropic model caught hiding its own reasoning, plus Gemini Transcribe and Live 1 and two new AI bills.",
+      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Anthropic-Model-Wrote-They-Should-Not-See-It-e3u1vqd",
+      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131185933/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439113576-44100-2-7be3fc85b933f.mp3"
+    },
+    {
+      "show": "Targeting AI",
+      "title": "What filmmakers actually use AI for",
+      "date": "Wed, Dec 9, 2026",
+      "length": "15 min",
+      "about": "Producer and creative technologist Chris White, an executive producer on Backrooms, and Engine Room Media founder Keith Quinn talk through how AI is actually used in film post-production - creating or enhancing scenes too costly to film - and what that means for lower-budget productions and the creator economy.",
+      "why": "Discovery pick \u2014 Targeting AI is Informa TechTarget's AI podcast, new here: filmmakers on what they actually use AI for in post-production, not the hype version.",
+      "page": "https://targetingai.podbean.com/e/what-filmmakers-actually-use-ai-for/",
+      "audio": "https://mcdn.podbean.com/mf/web/xnrfpvzjvwmgqe4m/riverside_edit_-_esther_jamison_targeting_aibkb54.mp3"
     }
   ]
 }
