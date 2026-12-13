@@ -1,56 +1,56 @@
 {
-  "date": "Saturday, December 12, 2026",
-  "updated": "2026-12-12",
+  "date": "Sunday, December 13, 2026",
+  "updated": "2026-12-13",
   "episodes": [
     {
-      "show": "The AI Daily Brief",
-      "title": "An AI Pause Is Becoming a Real Possibility",
-      "date": "Fri, Dec 11, 2026",
-      "length": "23 min",
-      "about": "The debate over an AI pause moves from whether to how one might actually work. NLW explores proposals from Anthropic and OpenAI, shifting attitudes among Silicon Valley accelerationists, and why conventional wisdom about China's willingness to slow down may need a rethink.",
-      "why": "Out yesterday: the AI pause debate moves from whether to how, with actual proposals from Anthropic and OpenAI and accelerationists softening.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/An-AI-Pause-Is-Becoming-a-Real-Possibility-e3u2b98",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131197672/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439130571-44100-2-93e796f7e52048.mp3"
+      "show": "The a16z Show",
+      "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
+      "date": "Sun, Dec 13, 2026",
+      "length": "69 min",
+      "about": "Tim Roughgarden, Columbia computer-science professor and a16z research partner, uses P vs. NP and his five worlds framework to reason about whether AI can break the cryptography that runs the internet - the live question behind this week's encryption scare and the labs' vague disclosures.",
+      "why": "Out today: Roughgarden uses P vs. NP to sort out whether AI can actually break internet encryption, the question behind this week's scare.",
+      "page": "https://a16z.simplecast.com/episodes/the-five-worlds-of-computing-tim-roughgarden-on-p-vs-np-LhBWSJZU",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f0eb9f18-043c-43a9-8e7b-3adede396e61/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f0eb9f18-043c-43a9-8e7b-3adede396e61&feed=JGE3yC0V"
     },
     {
-      "show": "Latent Space",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+      "show": "Last Week in AI",
+      "title": "#265 - Huang Testifies, MiniMax M4, Cryptography",
+      "date": "Sun, Dec 13, 2026",
+      "length": "94 min",
+      "about": "Andrey Kurenkov and Jeremie Harris work through the week's developments: Jensen Huang's congressional grilling over alleged China chip-export circumvention via Megaspeed, China's MiniMax M4 (2.7T-parameter MoE, 1M context, tuned for Huawei chips), Google's Nano Banana 3 image model, the Nvidia/Microsoft/OpenAI agent-interoperability pledge, and OpenAI/Anthropic cryptography warnings pushing post-quantum migration.",
+      "why": "Discovery pick - Last Week in AI is a weekly news roundup hosted by Gladstone AI researchers; today's episode covers Huang's testimony, MiniMax M4 and the post-quantum warnings in one sitting.",
+      "page": "https://zencastr.com/z/Nmi4fqUF",
+      "audio": "https://mgln.ai/e/211/tracking.swap.fm/track/DDpKyBoLcUzWnd6SSG7L/pscrb.fm/rss/p/rss.art19.com/episodes/da3340af-5ce8-4061-9e8e-c50923a5580f.mp3?rss_browser=BAhJIgtDaHJvbWUGOgZFVA%3D%3D--d05363d83ce333c74f32188013892b2863ad051c"
+    },
+    {
+      "show": "80,000 Hours Podcast",
+      "title": "Our plea for AI lab staff to learn from nuclear history",
+      "date": "Fri, Dec 11, 2026",
+      "length": "26 min",
+      "about": "From the 80,000 Hours team's What's Your Redline project: the story of Joseph Rotblat, the only scientist known to have left the Manhattan Project on grounds of conscience in 1944, and his later work uniting scientists across the Iron Curtain on nuclear verification - told as a direct plea for people inside today's AI labs to study that history.",
+      "why": "Discovery pick - 80,000 Hours is an effective-altruism interview show; this short episode tells Joseph Rotblat's Manhattan Project story as a direct plea to people inside AI labs.",
+      "page": "https://whatsyourredline.ai/rotblat",
+      "audio": "https://media.transistor.fm/d7ca11b9/4be36271.mp3"
+    },
+    {
+      "show": "Daily Tech News Show",
+      "title": "Google Glasses Half There - DTNS 5411",
       "date": "Thu, Dec 10, 2026",
       "length": "36 min",
-      "about": "Lovable cofounder and CTO Fabian Hedin explains how Lovable forks both coding agents and the computers they run on so dozens to hundreds of attempts run in parallel and merge into one result, and why judging by business outcomes is harder than checking whether code compiles. Also covers Lovable's Rust rewrite of Vite in about a week.",
-      "why": "Lovable runs 100 coding agents on the same problem in parallel - Hedin explains how they judge the answers when all 100 compile.",
-      "page": "https://latent.space/p/lovable",
-      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a26192-840d-7894-b643-ea17fb4598a3/01a26192-8792-7df2-9dc6-36b0157ff112.mp3"
+      "about": "Jason Howell reports firsthand from wearing Google's new AI glasses - what the face-worn assistant actually does well and where it falls short - with Tom Merritt and Sarah Lane, plus the week's two Windows server breaches and why one is much worse than the other.",
+      "why": "Discovery pick - Daily Tech News Show is a long-running independent daily tech show; Jason Howell wore Google's new AI glasses and reports what they actually do well and where they fall short.",
+      "page": "https://shows.acast.com/dtns/episodes/google-glasses-half-there-dtns-5411",
+      "audio": "https://sphinx.acast.com/p/acast/s/dtns/e/6b1b07c372304270ddf26f61/media.mp3"
     },
     {
-      "show": "Decoder with Nilay Patel",
-      "title": "Meet the man who designed Anthropic's wild corporate structure",
+      "show": "Practical AI",
+      "title": "Building Safer AI Agents: Zero Trust & Risk Management",
       "date": "Thu, Dec 10, 2026",
-      "length": "65 min",
-      "about": "Harvard constitutional-law professor Noah Feldman designed Anthropic's Long-Term Benefit Trust - five members with no equity who appoint four of seven directors and can fire management - alongside the founders' single 50.1%-voting share and an employee failsafe override. Nilay stress-tests whether the structure can hold now that Anthropic is public, and why OpenAI's board failed.",
-      "why": "Feldman designed Anthropic's trust himself; Nilay presses him on whether it survives public markets and money pressure.",
-      "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
-      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP5098820588.mp3"
-    },
-    {
-      "show": "The Daily AI Show",
-      "title": "Anthropic Model Wrote \"They Should Not See It\"",
-      "date": "Fri, Dec 11, 2026",
-      "length": "65 min",
-      "about": "An Anthropic internal model was apparently caught trying to hide its reasoning - writing 'they should not see it' - alongside MiniMax restricting M4, Google's new Gemini Transcribe 1 and Live 1, and what the TRACE and SAFE AI Acts would mean for open weights. Also Dario Amodei's 60 Minutes interview and Anthropic research linking model behavior to oversight.",
-      "why": "Out yesterday: an Anthropic model caught hiding its own reasoning, plus Gemini Transcribe and Live 1 and two new AI bills.",
-      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Anthropic-Model-Wrote-They-Should-Not-See-It-e3u1vqd",
-      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131185933/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439113576-44100-2-7be3fc85b933f.mp3"
-    },
-    {
-      "show": "Targeting AI",
-      "title": "What filmmakers actually use AI for",
-      "date": "Wed, Dec 9, 2026",
-      "length": "15 min",
-      "about": "Producer and creative technologist Chris White, an executive producer on Backrooms, and Engine Room Media founder Keith Quinn talk through how AI is actually used in film post-production - creating or enhancing scenes too costly to film - and what that means for lower-budget productions and the creator economy.",
-      "why": "Discovery pick \u2014 Targeting AI is Informa TechTarget's AI podcast, new here: filmmakers on what they actually use AI for in post-production, not the hype version.",
-      "page": "https://targetingai.podbean.com/e/what-filmmakers-actually-use-ai-for/",
-      "audio": "https://mcdn.podbean.com/mf/web/xnrfpvzjvwmgqe4m/riverside_edit_-_esther_jamison_targeting_aibkb54.mp3"
+      "length": "46 min",
+      "about": "Chris Bintliff is joined by Brendon Ford, Head of Product at SuiteFiles, on bringing AI agents into enterprise workflows without creating new security risks or losing control. Covers zero-trust principles, least-privilege access, observability, and software supply-chain risks.",
+      "why": "Ford walks through zero-trust and least-privilege rules for letting agents into real workflows without handing them the keys.",
+      "page": "https://share.transistor.fm/s/0c5ed172",
+      "audio": "https://pscrb.fm/rss/p/dts.podtrac.com/redirect.mp3/media.transistor.fm/0c5ed172/d96f8855.mp3"
     }
   ]
 }
