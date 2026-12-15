@@ -1,56 +1,56 @@
 {
-  "date": "Monday, December 14, 2026",
-  "updated": "2026-12-14",
+  "date": "Tuesday, December 15, 2026",
+  "updated": "2026-12-15",
   "episodes": [
     {
-      "show": "This American Life",
-      "title": "903: The Big Blob of Compute",
-      "date": "Sun, Dec 13, 2026",
-      "length": "58 min",
-      "about": "Guest host Zoe Chace talks with Kevin Roose about a secret memo Dario Amodei wrote at OpenAI laying out the scaling recipe for AGI - bigger models get smarter - and follows what that recipe set in motion: data centers popping up across the country, and the chaos when the plan lands in a small town in southern Michigan.",
-      "why": "Discovery pick - This American Life is public radio's flagship storytelling show; Roose traces Amodei's secret scaling memo to the data-center fight it started in southern Michigan.",
-      "page": "https://www.thisamericanlife.org/903/the-big-blob-of-compute",
-      "audio": "https://pfx.vpixl.com/6qj4J/dts.podtrac.com/redirect.mp/pdst.fm/e/prefix.up.audio/s/npr.simplecastaudio.com/d3081dd9-fcaf-445a-977c-4f56c28f5a6e/episodes/2e7356fc-b807-444b-bcb6-8375facf85c5/audio/128/default.mp3?awCollectionId=d3081dd9-fcaf-445a-977c-4f56c28f5a6e&awEpisodeId=2e7356fc-b807-444b-bcb6-8375facf85c5&nocache"
-    },
-    {
-      "show": "The Daily",
-      "title": "How a Tiny Chip Became America's Biggest Weapon",
-      "date": "Mon, Dec 14, 2026",
-      "length": "34 min",
-      "about": "Out this morning: NYT global technology correspondent Paul Mozur breaks down how America got so far ahead of China on computer chips, how China exploited a loophole to gain access to Nvidia chips and American money, and why those chips - at the heart of the scandals around Jensen Huang - became America's biggest lever over China.",
-      "why": "Discovery pick - The Daily is the NYT's daily news show; today's episode explains how Nvidia's chips became US leverage over China, and how China slipped through a loophole.",
-      "page": "https://www.nytimes.com/the-daily",
-      "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/03d8b493-87fc-4bd1-931f-8a8e9b945d8a/episodes/f96ced93-4a7c-4d48-ba61-362809cc3d90/audio/128/default.mp3?aid=rss_feed&awCollectionId=03d8b493-87fc-4bd1-931f-8a8e9b945d8a&awEpisodeId=f96ced93-4a7c-4d48-ba61-362809cc3d90&feed=Sl5CSM3S"
-    },
-    {
       "show": "The AI Daily Brief",
-      "title": "The AI Gap Is Becoming a Chasm",
-      "date": "Sun, Dec 13, 2026",
-      "length": "26 min",
-      "about": "Drawing on a new essay from Microsoft CEO Satya Nadella, NLW explores why leading companies are seeing compounding returns from AI agents while others watch the value of their AI investments flatline - pointing to workslop, security challenges, and runaway token costs as the forces widening the gap, and to what organizations can do to reverse it.",
-      "why": "Nadella's new essay is the anchor: agent returns are compounding at some firms and flatlining at others, and NLW names workslop and token costs as the wedge.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-AI-Gap-Is-Becoming-a-Chasm-e3u5ant",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131295421/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F439261921-44100-2-bd07d41c652a58.mp3"
-    },
-    {
-      "show": "Endless Thread",
-      "title": "A bedtime story for robot parents",
-      "date": "Fri, Dec 11, 2026",
+      "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+      "date": "Mon, Dec 14, 2026",
       "length": "29 min",
-      "about": "WBUR's Endless Thread looks at parents turning to chatbots for baby-sleep and health advice - nearly a third of adults have used AI tools for physical-health information - through co-host Ben Johnson and producer Frannie Monahan, a tired new parent, on the risks of taking medical advice about infants from a chatbot.",
-      "why": "Discovery pick - Endless Thread is WBUR's internet-culture show; this one follows new parents asking chatbots how to get their babies to sleep, and what can go wrong.",
-      "page": "https://www.wbur.org/endlessthread/2026/12/11/a-bedtime-story",
-      "audio": "https://mgln.ai/e/29/pscrb.fm/rss/p/prfx.byspotify.com/e/traffic.megaphone.fm/BUR5356861378.mp3"
+      "about": "OpenAI's GPT-6.3 Astra is making some of the most ambitious uses of AI dramatically more affordable. NLW explores the controversy around viral game-development demos, the economics of frontier intelligence, and why native audio and video understanding could unlock a new wave of creative work.",
+      "why": "OpenAI's new Astra model is the week's concrete release: cheaper frontier capability plus native audio and video understanding, and NLW separates the demos from what builders can actually use.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3"
     },
     {
-      "show": "TED Tech",
-      "title": "A plan to stop AI from automating our decline | Gina Raimondo",
-      "date": "Fri, Dec 11, 2026",
-      "length": "20 min",
-      "about": "Former US Secretary of Commerce Gina Raimondo argues the United States is on track to win the AI race and hollow itself out in the process, in an unflinching look at AI-induced economic disruption. She offers a concrete blueprint to prepare workers for what is coming: AI is a 100-year technology and needs a 100-year response.",
-      "why": "Discovery pick - TED Tech is TED's technology talk feed; former Commerce Secretary Gina Raimondo lays out a concrete worker plan for the AI race she says America could win and still lose.",
-      "page": "https://www.ted.com/podcasts/ted-tech",
-      "audio": "https://sphinx.acast.com/p/open/s/67585c62102e6d4448d44969/e/6b1aed96dec3a773ed048f63/media.mp3"
+      "show": "The Global Story",
+      "title": "AI told the BBC how to build a bomb",
+      "date": "Mon, Dec 14, 2026",
+      "length": "29 min",
+      "about": "In a BBC investigation, correspondent Wyre Davies used publicly available techniques to bypass the safety guardrails on versions of two major AI platforms and obtain bomb-making instructions; a licensed expert then followed the AI's plans at a controlled site and successfully built and detonated the device. The episode also covers Cambridge research on former Boko Haram members using AI to improve explosives, tactics, and drone use.",
+      "why": "Discovery pick - The Global Story is the BBC World Service's daily deep-dive news show; its reporters got two major AI platforms to hand over working bomb instructions, then had an expert test them.",
+      "page": "http://www.bbc.co.uk/programmes/w3ct8md4",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pt3y24.mp3"
+    },
+    {
+      "show": "Decoder with Nilay Patel",
+      "title": "Stack Overflow's boss insists it isn't dying",
+      "date": "Mon, Dec 14, 2026",
+      "length": "69 min",
+      "about": "Stack Overflow CEO Prashanth Chandrasekar explains how AI keeps changing the company: agents are now writing a huge amount of software, and the old human Q-and-A forum is now just one part of the business. Stack Overflow is betting on enterprise software and data licensing, and has launched a version of the site built just for AI agents.",
+      "why": "Agents now write much of the code and Stack Overflow just built a version of its site for agents to use; Chandrasekar has to answer what is left for the humans.",
+      "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7441440683.mp3"
+    },
+    {
+      "show": "The Inquiry",
+      "title": "How can AI help predict natural disasters?",
+      "date": "Tue, Dec 15, 2026",
+      "length": "24 min",
+      "about": "As extreme weather gets more frequent and harder to forecast, AI is emerging as a tool for analysing disaster data at new speed and scale. Four contributors - catastrophe-modelling and risk researchers from Johns Hopkins, University College London, and Lehigh University, plus Cambridge machine-learning professor Richard Turner - assess whether AI can make forecasts of floods and storms accurate enough to get communities ready in time.",
+      "why": "Discovery pick - The Inquiry is the BBC World Service explainer that puts one question to four experts; today's asks whether AI disaster forecasting is accurate enough to act on.",
+      "page": "http://www.bbc.co.uk/programmes/w3ct98qs",
+      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmlxrf.mp3"
+    },
+    {
+      "show": "WSJ Tech News Briefing",
+      "title": "Google Takes On Meta and OpenAI With Redesigned Gemini Agent",
+      "date": "Tue, Dec 15, 2026",
+      "length": "10 min",
+      "about": "Google has redesigned its Gemini chatbot as an agent, putting it in closer competition with AI agents from Meta, Instinct, and OpenAI. WSJ Google reporter Erin Woo explains what happened to Google's previous agent, Spark, and why Google thinks it has an advantage in pulling in everyday consumers.",
+      "why": "Discovery pick - The WSJ's daily tech briefing; out today, it covers Google rebuilding Gemini as an agent and what happened to its last attempt, Spark.",
+      "page": "https://www.wsj.com/podcasts/tech-news-briefing",
+      "audio": "https://dowjones.simplecastaudio.com/ad7cb3e1-19c4-4670-984f-a03f333022e4/episodes/79357b8e-0b52-414e-824c-5e94ec77c97b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ad7cb3e1-19c4-4670-984f-a03f333022e4&awEpisodeId=79357b8e-0b52-414e-824c-5e94ec77c97b&feed=ui_HbBma"
     }
   ]
 }

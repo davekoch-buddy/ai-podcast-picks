@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Tuesday, December 15, 2026",
+      "updated": "2026-12-15",
+      "episodes": [
+        {
+          "show": "The AI Daily Brief",
+          "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
+          "date": "Mon, Dec 14, 2026",
+          "length": "29 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3"
+        },
+        {
+          "show": "The Global Story",
+          "title": "AI told the BBC how to build a bomb",
+          "date": "Mon, Dec 14, 2026",
+          "length": "29 min",
+          "page": "http://www.bbc.co.uk/programmes/w3ct8md4",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pt3y24.mp3"
+        },
+        {
+          "show": "Decoder with Nilay Patel",
+          "title": "Stack Overflow's boss insists it isn't dying",
+          "date": "Mon, Dec 14, 2026",
+          "length": "69 min",
+          "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7441440683.mp3"
+        },
+        {
+          "show": "The Inquiry",
+          "title": "How can AI help predict natural disasters?",
+          "date": "Tue, Dec 15, 2026",
+          "length": "24 min",
+          "page": "http://www.bbc.co.uk/programmes/w3ct98qs",
+          "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmlxrf.mp3"
+        },
+        {
+          "show": "WSJ Tech News Briefing",
+          "title": "Google Takes On Meta and OpenAI With Redesigned Gemini Agent",
+          "date": "Tue, Dec 15, 2026",
+          "length": "10 min",
+          "page": "https://www.wsj.com/podcasts/tech-news-briefing",
+          "audio": "https://dowjones.simplecastaudio.com/ad7cb3e1-19c4-4670-984f-a03f333022e4/episodes/79357b8e-0b52-414e-824c-5e94ec77c97b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ad7cb3e1-19c4-4670-984f-a03f333022e4&awEpisodeId=79357b8e-0b52-414e-824c-5e94ec77c97b&feed=ui_HbBma"
+        }
+      ]
+    },
+    {
       "date": "Monday, December 14, 2026",
       "updated": "2026-12-14",
       "episodes": [
