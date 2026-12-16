@@ -1,56 +1,56 @@
 {
-  "date": "Tuesday, December 15, 2026",
-  "updated": "2026-12-15",
+  "date": "Wednesday, December 16, 2026",
+  "updated": "2026-12-16",
   "episodes": [
     {
+      "show": "Machine Gods",
+      "title": "Can AI Cure Diseases? OpenAI's Nonprofit Is Betting On It",
+      "date": "Wed, Dec 16, 2026",
+      "length": "52 min",
+      "about": "OpenAI's nonprofit, the OpenAI Foundation, is putting $200 million toward using AI to fight high-burden diseases, starting with tuberculosis and newborn deaths. Jacob Trefethen, who leads life sciences and curing diseases at the foundation, explains how America's largest charity decides what to fund and when AI-discovered cures might actually arrive. Plus an edible robot and a final Pandora's Box for 2026.",
+      "why": "Always-include show, out this morning: OpenAI's foundation is putting $200 million into AI against tuberculosis and newborn deaths, and its life-sciences lead has to say when a cure might actually show up.",
+      "page": "https://www.npr.org/2026/12/16/nx-s1-6080389/can-ai-cure-diseases-openais-nonprofit-is-betting-on-it",
+      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/860ce4c7-9925-4969-8ad9-cfe8520b0cf4/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=860ce4c7-9925-4969-8ad9-cfe8520b0cf4&feed=QbdJo2GN&t=podcast&e=nx-s1-6080389&p=g-s1-143588&d=3141&size=50266741"
+    },
+    {
       "show": "The AI Daily Brief",
-      "title": "How GPT-6.3 Astra Changes What You Can Build With AI",
-      "date": "Mon, Dec 14, 2026",
-      "length": "29 min",
-      "about": "OpenAI's GPT-6.3 Astra is making some of the most ambitious uses of AI dramatically more affordable. NLW explores the controversy around viral game-development demos, the economics of frontier intelligence, and why native audio and video understanding could unlock a new wave of creative work.",
-      "why": "OpenAI's new Astra model is the week's concrete release: cheaper frontier capability plus native audio and video understanding, and NLW separates the demos from what builders can actually use.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/How-GPT-6-3-Astra-Changes-What-You-Can-Build-With-AI-e3u8809",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131390921/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F439394054-44100-2-02a5f230fea0f8.mp3"
-    },
-    {
-      "show": "The Global Story",
-      "title": "AI told the BBC how to build a bomb",
-      "date": "Mon, Dec 14, 2026",
-      "length": "29 min",
-      "about": "In a BBC investigation, correspondent Wyre Davies used publicly available techniques to bypass the safety guardrails on versions of two major AI platforms and obtain bomb-making instructions; a licensed expert then followed the AI's plans at a controlled site and successfully built and detonated the device. The episode also covers Cambridge research on former Boko Haram members using AI to improve explosives, tactics, and drone use.",
-      "why": "Discovery pick - The Global Story is the BBC World Service's daily deep-dive news show; its reporters got two major AI platforms to hand over working bomb instructions, then had an expert test them.",
-      "page": "http://www.bbc.co.uk/programmes/w3ct8md4",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0pt3y24.mp3"
-    },
-    {
-      "show": "Decoder with Nilay Patel",
-      "title": "Stack Overflow's boss insists it isn't dying",
-      "date": "Mon, Dec 14, 2026",
-      "length": "69 min",
-      "about": "Stack Overflow CEO Prashanth Chandrasekar explains how AI keeps changing the company: agents are now writing a huge amount of software, and the old human Q-and-A forum is now just one part of the business. Stack Overflow is betting on enterprise software and data licensing, and has launched a version of the site built just for AI agents.",
-      "why": "Agents now write much of the code and Stack Overflow just built a version of its site for agents to use; Chandrasekar has to answer what is left for the humans.",
-      "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
-      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7441440683.mp3"
-    },
-    {
-      "show": "The Inquiry",
-      "title": "How can AI help predict natural disasters?",
+      "title": "The Next Big Shift in How We Use AI",
       "date": "Tue, Dec 15, 2026",
-      "length": "24 min",
-      "about": "As extreme weather gets more frequent and harder to forecast, AI is emerging as a tool for analysing disaster data at new speed and scale. Four contributors - catastrophe-modelling and risk researchers from Johns Hopkins, University College London, and Lehigh University, plus Cambridge machine-learning professor Richard Turner - assess whether AI can make forecasts of floods and storms accurate enough to get communities ready in time.",
-      "why": "Discovery pick - The Inquiry is the BBC World Service explainer that puts one question to four experts; today's asks whether AI disaster forecasting is accurate enough to act on.",
-      "page": "http://www.bbc.co.uk/programmes/w3ct98qs",
-      "audio": "http://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/http/vpid/p0pmlxrf.mp3"
+      "length": "28 min",
+      "about": "OpenAI's new Skydive has early users declaring we finally have Jarvis, while others argue most people will never use it. NLW explores the debate and what it reveals about the changing relationship between humans and AI agents, plus headlines including TIME Person of the Year.",
+      "why": "OpenAI's Skydive launch is the week's concrete product news: early users are calling it Jarvis, skeptics say most people will never use it, and NLW works through which is right.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Next-Big-Shift-in-How-We-Use-AI-e3uar34",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131476004/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F439513550-44100-2-94d3df506226e.mp3"
     },
     {
-      "show": "WSJ Tech News Briefing",
-      "title": "Google Takes On Meta and OpenAI With Redesigned Gemini Agent",
+      "show": "Lenny's Podcast",
+      "title": "Google is cooking: Inside DeepMind's non-stop push to win the frontier",
       "date": "Tue, Dec 15, 2026",
-      "length": "10 min",
-      "about": "Google has redesigned its Gemini chatbot as an agent, putting it in closer competition with AI agents from Meta, Instinct, and OpenAI. WSJ Google reporter Erin Woo explains what happened to Google's previous agent, Spark, and why Google thinks it has an advantage in pulling in everyday consumers.",
-      "why": "Discovery pick - The WSJ's daily tech briefing; out today, it covers Google rebuilding Gemini as an agent and what happened to its last attempt, Spark.",
-      "page": "https://www.wsj.com/podcasts/tech-news-briefing",
-      "audio": "https://dowjones.simplecastaudio.com/ad7cb3e1-19c4-4670-984f-a03f333022e4/episodes/79357b8e-0b52-414e-824c-5e94ec77c97b/audio/128/default.mp3?aid=rss_feed&awCollectionId=ad7cb3e1-19c4-4670-984f-a03f333022e4&awEpisodeId=79357b8e-0b52-414e-824c-5e94ec77c97b&feed=ui_HbBma"
+      "length": "76 min",
+      "about": "Months after much of tech wrote Google off in the AI race, Gemini's Neon is being called the model of the year by many builders. Melvin Johnson, who oversees post-training for Gemini at Google DeepMind and has been on the team since Gemini 1.0, explains how Google pulled off the turnaround and how his team shapes Gemini's behavior, taste, and judgment.",
+      "why": "Gemini Neon is being called the model of the year months after Google was written off; the DeepMind lead who runs its post-training explains how the turnaround actually happened.",
+      "page": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "audio": "https://pscrb.fm/rss/p/api.substack.com/feed/podcast/228761237/269a328b5f7dc3a5dd5155cf583cea8f.mp3"
+    },
+    {
+      "show": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "date": "Tue, Dec 15, 2026",
+      "length": "57 min",
+      "about": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? Alex Shaw of Manifest traces Harbor's path from a packed meetup to a NeurIPS presence, and what a shared eval harness means for measuring agents.",
+      "why": "Everyone claims their agent is better and nobody could check; Harbor became the shared harness the field actually measures agents with, and its builder explains how.",
+      "page": "https://latent.space/p/harbor",
+      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3"
+    },
+    {
+      "show": "CyberWire Daily",
+      "title": "The cost of doing cybercrime.",
+      "date": "Tue, Dec 15, 2026",
+      "length": "32 min",
+      "about": "Police takedowns of the Akira ransomware operation and Ukrainian deepfake scam centres, agentic AI accelerating a supply-chain hit on Deutz AG, self-spreading NemesIIS malware, and cryptographers urging Anthropic and OpenAI to lift their AI research curbs.",
+      "why": "Discovery pick \u2014 CyberWire Daily is N2K's practitioner cyber-news briefing; this one covers police taking down deepfake scam centres and agentic AI speeding up a supply-chain attack on Deutz AG.",
+      "page": "https://www.thecyberwire.com/podcasts/daily-podcast/2697/notes",
+      "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW4985741120.mp3"
     }
   ]
 }
