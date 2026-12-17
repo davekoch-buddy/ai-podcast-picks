@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Thursday, December 17, 2026",
+      "updated": "2026-12-17",
+      "episodes": [
+        {
+          "show": "The Vergecast",
+          "title": "The AI world's Muse moment is here",
+          "date": "Thu, Dec 17, 2026",
+          "length": "41 min",
+          "page": "https://www.theverge.com/the-vergecast",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9167591206.mp3"
+        },
+        {
+          "show": "No Priors",
+          "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+          "date": "Thu, Dec 17, 2026",
+          "length": "28 min",
+          "page": "https://cms.megaphone.fm/channel/nopriors?selected=PDP3056685044",
+          "audio": "https://traffic.megaphone.fm/PDP3056685044.mp3"
+        },
+        {
+          "show": "The AI Daily Brief",
+          "title": "The Two Great Fears Driving the AI Debate",
+          "date": "Wed, Dec 16, 2026",
+          "length": "30 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Two-Great-Fears-Driving-the-AI-Debate-e3uddio",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/131560472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F439630602-44100-2-bad874ca9dea3.mp3"
+        },
+        {
+          "show": "TWIML AI Podcast",
+          "title": "How Self-Improving AI Bends the Cost-Quality Curve with Carlos Guestrin - #789",
+          "date": "Wed, Dec 16, 2026",
+          "length": "73 min",
+          "page": "https://twimlai.com/podcast/twimlai/self-improving-ai-bends-cost-quality-curve",
+          "audio": "https://pscrb.fm/rss/p/traffic.megaphone.fm/MLN3050583963.mp3"
+        },
+        {
+          "show": "Consider This",
+          "title": "AI is helping power large-scale cyberattacks. What can be done about them?",
+          "date": "Tue, Dec 15, 2026",
+          "length": "14 min",
+          "page": "https://www.npr.org/2026/12/15/nx-s1-6079917/ai-is-helping-power-large-scale-cyberattacks-what-can-be-done-about-them",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/294f2a6a-66a1-48a5-ad97-0db2fee4c728/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=294f2a6a-66a1-48a5-ad97-0db2fee4c728&feed=4XF9Dp_o&t=podcast&e=nx-s1-6079917&p=510355&d=857&size=13717046"
+        }
+      ]
+    },
+    {
       "date": "Wednesday, December 16, 2026",
       "updated": "2026-12-16",
       "episodes": [
