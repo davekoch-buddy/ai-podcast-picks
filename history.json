@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Friday, December 18, 2026",
+      "updated": "2026-12-18",
+      "episodes": [
+        {
+          "show": "Machine Gods",
+          "title": "OpenAI's Skydive Is Here + Joanna Stern on the Year of Yap",
+          "date": "Fri, Dec 18, 2026",
+          "length": "57 min",
+          "page": "https://www.npr.org/2026/12/18/nx-s1-6084222/openais-skydive-is-here-and-joanna-stern-on-the-year-of-yap",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/82221c9d-11dd-4b59-963c-b67d2d40105c/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=82221c9d-11dd-4b59-963c-b67d2d40105c&feed=QbdJo2GN&t=podcast&e=nx-s1-6084222&p=g-s1-143588&d=3404&size=54473083"
+        },
+        {
+          "show": "The AI Daily Brief",
+          "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
+          "date": "Thu, Dec 17, 2026",
+          "length": "28 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3"
+        },
+        {
+          "show": "Latent Space",
+          "title": "The State of Agent Engineering - Harrison Chase & Julia Schottenstein, LangChain",
+          "date": "Thu, Dec 17, 2026",
+          "length": "80 min",
+          "page": "https://latent.space/p/langchain-agents",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3"
+        },
+        {
+          "show": "Uncanny Valley",
+          "title": "Why the Feds Care About AI Researchers' Sex Lives. Plus, Your Questions",
+          "date": "Thu, Dec 17, 2026",
+          "length": "37 min",
+          "page": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/uJwtcKQUPuqBQPfusm59/traffic.megaphone.fm/CNE5868291424.mp3"
+        },
+        {
+          "show": "The Conversation Weekly",
+          "title": "Can we power AI data centres without burning more fossil fuels?",
+          "date": "Thu, Dec 17, 2026",
+          "length": "20 min",
+          "page": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
+          "audio": "https://episodes.captivate.fm/episode/2ccc7418-a1c0-45d8-9351-a4b4956404e3.mp3"
+        }
+      ]
+    },
+    {
       "date": "Thursday, December 17, 2026",
       "updated": "2026-12-17",
       "episodes": [
