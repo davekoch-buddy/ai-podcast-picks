@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Saturday, December 19, 2026",
+      "updated": "2026-12-19",
+      "episodes": [
+        {
+          "show": "The AI Daily Brief",
+          "title": "AI Is Moving Faster Than Science Can Keep Up",
+          "date": "Fri, Dec 18, 2026",
+          "length": "30 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/131711281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439838818-44100-2-2f5aadc7677178.mp3"
+        },
+        {
+          "show": "Latent Space",
+          "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+          "date": "Fri, Dec 18, 2026",
+          "length": "56 min",
+          "page": "https://latent.space/p/atlassian",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Google Won't Release Its New Cyber AI",
+          "date": "Fri, Dec 18, 2026",
+          "length": "69 min",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Google-Wont-Release-Its-New-Cyber-AI-e3uhmsn",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131701079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439823907-44100-2-8e3bf925d47288.mp3"
+        },
+        {
+          "show": "Possible with Reid Hoffman",
+          "title": "Can encryption keep up with AI? | Reid Hoffman",
+          "date": "Wed, Dec 16, 2026",
+          "length": "24 min",
+          "page": "https://www.possible.fm/podcasts/riffs065/",
+          "audio": "https://pdrl.fm/8d0b55/pscrb.fm/rss/p/traffic.megaphone.fm/CONCENT1260994734.mp3"
+        },
+        {
+          "show": "Azeem Azhar's Exponential View",
+          "title": "AI cracked math's hardest problems. Here's why this matters",
+          "date": "Sat, Dec 19, 2026",
+          "length": "18 min",
+          "page": "https://www.exponentialview.co",
+          "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/b3416e46-a4cc-4358-98e2-49b2d121c524/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=b3416e46-a4cc-4358-98e2-49b2d121c524&feed=e_GRxR9a"
+        }
+      ]
+    },
+    {
       "date": "Friday, December 18, 2026",
       "updated": "2026-12-18",
       "episodes": [

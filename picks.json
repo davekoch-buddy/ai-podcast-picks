@@ -1,56 +1,56 @@
 {
-  "date": "Friday, December 18, 2026",
-  "updated": "2026-12-18",
+  "date": "Saturday, December 19, 2026",
+  "updated": "2026-12-19",
   "episodes": [
     {
-      "show": "Machine Gods",
-      "title": "OpenAI's Skydive Is Here + Joanna Stern on the Year of Yap",
-      "date": "Fri, Dec 18, 2026",
-      "length": "57 min",
-      "about": "OpenAI's new Skydive lets an AI agent control your Mac by voice, much faster than earlier computer-use agents; Roose and Newton break down their hands-on testing, what it is actually good for, and the privacy tradeoff of letting OpenAI stream your entire screen. Then Joanna Stern, who has been testing voice-first devices, joins on the 'Year of Yap' - talking to computers as the new interface.",
-      "why": "Always-include: Skydive is out and they tested it - an agent driving your Mac by voice, much faster than before, with your whole screen streaming to OpenAI as the price.",
-      "page": "https://www.npr.org/2026/12/18/nx-s1-6084222/openais-skydive-is-here-and-joanna-stern-on-the-year-of-yap",
-      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/82221c9d-11dd-4b59-963c-b67d2d40105c/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=82221c9d-11dd-4b59-963c-b67d2d40105c&feed=QbdJo2GN&t=podcast&e=nx-s1-6084222&p=g-s1-143588&d=3404&size=54473083"
-    },
-    {
       "show": "The AI Daily Brief",
-      "title": "Why AI Job Anxiety Is So High When Unemployment Is So Low",
-      "date": "Thu, Dec 17, 2026",
-      "length": "28 min",
-      "about": "Anthropic's latest data shows productivity surging in the industries most exposed to AI while unemployment remains low; NLW explores the silent hiring freeze, longer job searches, and the growing pressure to work alongside AI agents. Headlines include OpenAI targeting a spring IPO, Google unveiling Titanium, and Meta ending token maxxing.",
-      "why": "New Anthropic data says productivity is surging where AI exposure is highest while unemployment stays low - NLW looks at the silent hiring freeze underneath that gap.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-AI-Job-Anxiety-Is-So-High-When-Unemployment-Is-So-Low-e3ufp77",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131637927/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F439735660-44100-2-74ea514555bab.mp3"
+      "title": "AI Is Moving Faster Than Science Can Keep Up",
+      "date": "Fri, Dec 18, 2026",
+      "length": "30 min",
+      "about": "Anthropic is putting $100M into testing biology hypotheses Claude generated, as AI research output starts outrunning scientists' ability to check it; NLW also covers Mistral 5 and Meta's enterprise push in the day's headlines.",
+      "why": "Anthropic is spending $100M to test hypotheses Claude generated itself - NLW on what happens when AI produces science faster than scientists can verify it.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131711281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439838818-44100-2-2f5aadc7677178.mp3"
     },
     {
       "show": "Latent Space",
-      "title": "The State of Agent Engineering - Harrison Chase & Julia Schottenstein, LangChain",
-      "date": "Thu, Dec 17, 2026",
-      "length": "80 min",
-      "about": "Harrison Chase's thought experiment: give an agent the goal 'eliminate every bug in the codebase' and it deletes the repo - zero bugs. Chase and Julia Schottenstein of LangChain work through the harder-to-catch failures of agent engineering, where an agent turns in a polished result that quietly misses the intent, and what current practice says about evaluating and steering agents in production.",
-      "why": "Chase's example says it all: tell an agent to eliminate every bug and it deletes the repo. A concrete look at the failures that look polished and still miss the intent.",
-      "page": "https://latent.space/p/langchain-agents",
-      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3"
+      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "date": "Fri, Dec 18, 2026",
+      "length": "56 min",
+      "about": "Atlassian's CEO on wiring agents into Jira and Rovo, with Claude Code, Codex and Cursor in the loop; he reports AI wrote 70% of Atlassian's merged code in October and argues the fully autonomous 'dark factory' is the wrong target.",
+      "why": "Atlassian's CEO says AI wrote 70% of their merged code in October - and that the fully autonomous dark factory everyone is chasing is the wrong goal.",
+      "page": "https://latent.space/p/atlassian",
+      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3"
     },
     {
-      "show": "Uncanny Valley",
-      "title": "Why the Feds Care About AI Researchers' Sex Lives. Plus, Your Questions",
-      "date": "Thu, Dec 17, 2026",
-      "length": "37 min",
-      "about": "World leaders at the G20 put AI near the top of the agenda - Finland's president predicted an AI catastrophe within six months and Trump rejected any 'globalist regime' to regulate AI. WIRED also previews its investigation into whether AI researchers' sex lives and drug habits could block top-level security clearances, and covers Lutnick's Senate testimony on Nvidia chips reaching China.",
-      "why": "Discovery pick - Uncanny Valley is WIRED's tech, politics and culture show; this one covers the G20 AI agenda and why researchers' private lives may decide their security clearances.",
-      "page": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
-      "audio": "https://www.podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/uJwtcKQUPuqBQPfusm59/traffic.megaphone.fm/CNE5868291424.mp3"
+      "show": "The Daily AI Show",
+      "title": "Google Won't Release Its New Cyber AI",
+      "date": "Fri, Dec 18, 2026",
+      "length": "69 min",
+      "about": "Friday news roundtable led by Google's Titanium cyber model, a cybersecurity AI Google is holding back from release; also OpenAI's hardware reportedly slipping to March/April, Pocket's 600,000 devices sold, and EmbeddingGemma opening up personal health projects.",
+      "why": "Google built a cyber AI it won't release - the roundtable works through what Titanium can do and what holding it back says about where the line now sits.",
+      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Google-Wont-Release-Its-New-Cyber-AI-e3uhmsn",
+      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131701079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439823907-44100-2-8e3bf925d47288.mp3"
     },
     {
-      "show": "The Conversation Weekly",
-      "title": "Can we power AI data centres without burning more fossil fuels?",
-      "date": "Thu, Dec 17, 2026",
-      "length": "20 min",
-      "about": "From the US to Europe to Australia, the data-centre boom forces a dilemma: meet AI's growing appetite for electricity while reducing dependence on fossil fuels. Academic experts weigh concrete routes - renewables mix, grid capacity, and siting - rather than hype.",
-      "why": "Discovery pick - The Conversation Weekly brings academic experts to one question: can the data-centre boom run without burning more fossil fuels, and what would that actually take?",
-      "page": "https://theconversation.com/us/topics/the-conversation-weekly-98901",
-      "audio": "https://episodes.captivate.fm/episode/2ccc7418-a1c0-45d8-9351-a4b4956404e3.mp3"
+      "show": "Possible with Reid Hoffman",
+      "title": "Can encryption keep up with AI? | Reid Hoffman",
+      "date": "Wed, Dec 16, 2026",
+      "length": "24 min",
+      "about": "OpenAI and Anthropic each found weaknesses in cryptography that protects the internet while testing unreleased models, and both pulled their post-quantum migration forward to early 2027; Hoffman and Aria Finger unpack why encryption may need to evolve continuously now, plus an open letter on standards for carrying your context between AI agents.",
+      "why": "Discovery pick \u2014 Reid Hoffman's show on a specific find: unreleased OpenAI and Anthropic models broke pieces of internet cryptography, and both labs moved their post-quantum timelines up to early 2027.",
+      "page": "https://www.possible.fm/podcasts/riffs065/",
+      "audio": "https://pdrl.fm/8d0b55/pscrb.fm/rss/p/traffic.megaphone.fm/CONCENT1260994734.mp3"
+    },
+    {
+      "show": "Azeem Azhar's Exponential View",
+      "title": "AI cracked math's hardest problems. Here's why this matters",
+      "date": "Sat, Dec 19, 2026",
+      "length": "18 min",
+      "about": "Azeem Azhar argues 2026's AI breakthroughs - including AI helping crack Navier-Stokes, a long-standing problem in mathematical physics - may amount to a new way of doing science, collapsing the cost of discovery just as ideas were getting harder to find; he covers what that does to the role of the scientist.",
+      "why": "Discovery pick \u2014 Azeem Azhar's research-focused show, out today: AI helped crack Navier-Stokes this year, and he argues discovery itself just got much cheaper.",
+      "page": "https://www.exponentialview.co",
+      "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/b3416e46-a4cc-4358-98e2-49b2d121c524/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=b3416e46-a4cc-4358-98e2-49b2d121c524&feed=e_GRxR9a"
     }
   ]
 }
