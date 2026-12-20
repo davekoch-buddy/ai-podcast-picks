@@ -1,56 +1,56 @@
 {
-  "date": "Saturday, December 19, 2026",
-  "updated": "2026-12-19",
+  "date": "Sunday, December 20, 2026",
+  "updated": "2026-12-20",
   "episodes": [
     {
-      "show": "The AI Daily Brief",
-      "title": "AI Is Moving Faster Than Science Can Keep Up",
-      "date": "Fri, Dec 18, 2026",
+      "show": "The Daily AI Show",
+      "title": "The Living Computer Conundrum",
+      "date": "Sat, Dec 19, 2026",
       "length": "30 min",
-      "about": "Anthropic is putting $100M into testing biology hypotheses Claude generated, as AI research output starts outrunning scientists' ability to check it; NLW also covers Mistral 5 and Meta's enterprise push in the day's headlines.",
-      "why": "Anthropic is spending $100M to test hypotheses Claude generated itself - NLW on what happens when AI produces science faster than scientists can verify it.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/AI-Is-Moving-Faster-Than-Science-Can-Keep-Up-e3ui0rh",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131711281/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439838818-44100-2-2f5aadc7677178.mp3"
+      "about": "An experimental biological data center built from millions of living human neurons, and Cortical Labs' CL1 combining cultured neurons with electronics and life support; the show asks what, if anything, a living computer could experience.",
+      "why": "A data center made of living human neurons is actually running - the show works through Cortical Labs' CL1 and what a biological computer might feel.",
+      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/The-Living-Computer-Conundrum-e3uinmi",
+      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131734674/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fae1cec8c-0c3c-ae58-f3ed-602744f7ffcb.mp3"
+    },
+    {
+      "show": "Interconnects",
+      "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
+      "date": "Sat, Dec 19, 2026",
+      "length": "14 min",
+      "about": "Nathan Lambert walks through a safeguards update posted Dec 18 by Anthropic co-founder Sam McCandlish expanding controls on AI research, and argues that restricting open science this early will increase, not reduce, AI risk.",
+      "why": "Discovery pick — Interconnects is Nathan Lambert's AI research newsletter and podcast; he argues Anthropic's new guardrails on open science, posted Dec 18, will raise risk instead of lowering it.",
+      "page": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "audio": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/230026282/10fe8128ca8c20f3eb093deeb7f8a787.mp3"
+    },
+    {
+      "show": "Short Circuit",
+      "title": "Short Circuit 459 | All the D.C. Circuit Things",
+      "date": "Fri, Dec 18, 2026",
+      "length": "47 min",
+      "about": "The Institute for Justice's legal podcast on a D.C. Circuit case over Anthropic, Claude and the Pentagon trying to strip the tool's safeguards; former D.C. Circuit clerk Morgan Ratner walks through the administrative, national-security and constitutional arguments, before the episode moves to other D.C. Circuit cases.",
+      "why": "Discovery pick — Short Circuit is the Institute for Justice's courts podcast; its lead segment is a former D.C. Circuit clerk on the live case over the Pentagon trying to remove Claude's safeguards.",
+      "page": "https://ij.org/podcasts/short-circuit/short-circuit-459-all-the-d-c-circuit-things/",
+      "audio": "https://dts.podtrac.com/redirect.mp3/media.blubrry.com/1468240/content.blubrry.com/1468240/ShortCircuit459.mp3"
     },
     {
       "show": "Latent Space",
-      "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+      "title": "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "date": "Thu, Dec 17, 2026",
+      "length": "1h 56m",
+      "about": "Dyno Therapeutics cofounders Adrian Veres and Sam Sinai on the delivery problem for genetic medicines: running their gene-therapy lab like a GPU with massively parallel experiments, learning from the misses, and the gap between predicting lab results and predicting patient outcomes.",
+      "why": "Dyno runs its gene-therapy lab like a GPU - thousands of parallel experiments, learning most from the failures - and flags where lab predictions stop matching patients.",
+      "page": "https://latent.space/p/dyno",
+      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3"
+    },
+    {
+      "show": "The Vergecast",
+      "title": "Nvidia's China problem keeps getting worse",
       "date": "Fri, Dec 18, 2026",
-      "length": "56 min",
-      "about": "Atlassian's CEO on wiring agents into Jira and Rovo, with Claude Code, Codex and Cursor in the loop; he reports AI wrote 70% of Atlassian's merged code in October and argues the fully autonomous 'dark factory' is the wrong target.",
-      "why": "Atlassian's CEO says AI wrote 70% of their merged code in October - and that the fully autonomous dark factory everyone is chasing is the wrong goal.",
-      "page": "https://latent.space/p/atlassian",
-      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3"
-    },
-    {
-      "show": "The Daily AI Show",
-      "title": "Google Won't Release Its New Cyber AI",
-      "date": "Fri, Dec 18, 2026",
-      "length": "69 min",
-      "about": "Friday news roundtable led by Google's Titanium cyber model, a cybersecurity AI Google is holding back from release; also OpenAI's hardware reportedly slipping to March/April, Pocket's 600,000 devices sold, and EmbeddingGemma opening up personal health projects.",
-      "why": "Google built a cyber AI it won't release - the roundtable works through what Titanium can do and what holding it back says about where the line now sits.",
-      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Google-Wont-Release-Its-New-Cyber-AI-e3uhmsn",
-      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131701079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F439823907-44100-2-8e3bf925d47288.mp3"
-    },
-    {
-      "show": "Possible with Reid Hoffman",
-      "title": "Can encryption keep up with AI? | Reid Hoffman",
-      "date": "Wed, Dec 16, 2026",
-      "length": "24 min",
-      "about": "OpenAI and Anthropic each found weaknesses in cryptography that protects the internet while testing unreleased models, and both pulled their post-quantum migration forward to early 2027; Hoffman and Aria Finger unpack why encryption may need to evolve continuously now, plus an open letter on standards for carrying your context between AI agents.",
-      "why": "Discovery pick \u2014 Reid Hoffman's show on a specific find: unreleased OpenAI and Anthropic models broke pieces of internet cryptography, and both labs moved their post-quantum timelines up to early 2027.",
-      "page": "https://www.possible.fm/podcasts/riffs065/",
-      "audio": "https://pdrl.fm/8d0b55/pscrb.fm/rss/p/traffic.megaphone.fm/CONCENT1260994734.mp3"
-    },
-    {
-      "show": "Azeem Azhar's Exponential View",
-      "title": "AI cracked math's hardest problems. Here's why this matters",
-      "date": "Sat, Dec 19, 2026",
-      "length": "18 min",
-      "about": "Azeem Azhar argues 2026's AI breakthroughs - including AI helping crack Navier-Stokes, a long-standing problem in mathematical physics - may amount to a new way of doing science, collapsing the cost of discovery just as ideas were getting harder to find; he covers what that does to the role of the scientist.",
-      "why": "Discovery pick \u2014 Azeem Azhar's research-focused show, out today: AI helped crack Navier-Stokes this year, and he argues discovery itself just got much cheaper.",
-      "page": "https://www.exponentialview.co",
-      "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/b3416e46-a4cc-4358-98e2-49b2d121c524/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=b3416e46-a4cc-4358-98e2-49b2d121c524&feed=e_GRxR9a"
+      "length": "1h 31m",
+      "about": "David Pierce and Nilay Patel work through Commerce Secretary Howard Lutnick's Senate hearing on Nvidia chips and China smuggling, then test ChatGPT Skydive computer use, before a year-end segment and a 2026 predictions audit.",
+      "why": "Lutnick's Senate hearing left Nvidia in a lose-lose on China chips - Pierce and Patel unpack the hearing, then put Skydive's computer control to the test.",
+      "page": "https://www.theverge.com/the-vergecast",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP3002729983.mp3"
     }
   ]
 }

@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Sunday, December 20, 2026",
+      "updated": "2026-12-20",
+      "episodes": [
+        {
+          "show": "The Daily AI Show",
+          "title": "The Living Computer Conundrum",
+          "date": "Sat, Dec 19, 2026",
+          "length": "30 min",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/The-Living-Computer-Conundrum-e3uinmi",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131734674/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fae1cec8c-0c3c-ae58-f3ed-602744f7ffcb.mp3"
+        },
+        {
+          "show": "Interconnects",
+          "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
+          "date": "Sat, Dec 19, 2026",
+          "length": "14 min",
+          "page": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "audio": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/230026282/10fe8128ca8c20f3eb093deeb7f8a787.mp3"
+        },
+        {
+          "show": "Short Circuit",
+          "title": "Short Circuit 459 | All the D.C. Circuit Things",
+          "date": "Fri, Dec 18, 2026",
+          "length": "47 min",
+          "page": "https://ij.org/podcasts/short-circuit/short-circuit-459-all-the-d-c-circuit-things/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/media.blubrry.com/1468240/content.blubrry.com/1468240/ShortCircuit459.mp3"
+        },
+        {
+          "show": "Latent Space",
+          "title": "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+          "date": "Thu, Dec 17, 2026",
+          "length": "1h 56m",
+          "page": "https://latent.space/p/dyno",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3"
+        },
+        {
+          "show": "The Vergecast",
+          "title": "Nvidia's China problem keeps getting worse",
+          "date": "Fri, Dec 18, 2026",
+          "length": "1h 31m",
+          "page": "https://www.theverge.com/the-vergecast",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP3002729983.mp3"
+        }
+      ]
+    },
+    {
       "date": "Saturday, December 19, 2026",
       "updated": "2026-12-19",
       "episodes": [
@@ -14,7 +60,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
+          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
           "date": "Fri, Dec 18, 2026",
           "length": "56 min",
           "page": "https://latent.space/p/atlassian",
@@ -168,7 +214,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
           "date": "Tue, Dec 15, 2026",
           "length": "57 min",
           "page": "https://latent.space/p/harbor",
@@ -336,7 +382,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
           "date": "Thu, Dec 10, 2026",
           "length": "36 min",
           "page": "https://latent.space/p/lovable",
@@ -520,7 +566,7 @@
       "episodes": [
         {
           "show": "The a16z Show",
-          "title": "AI Is Hollywood\u2019s Next Pixar Moment | Jeffrey Katzenberg",
+          "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
           "date": "Tue, Dec 8, 2026",
           "length": "24 min",
           "page": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS",
@@ -566,7 +612,7 @@
       "episodes": [
         {
           "show": "The a16z Show",
-          "title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
+          "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
           "date": "Mon, Dec 7, 2026",
           "length": "23 min",
           "page": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
@@ -574,7 +620,7 @@
         },
         {
           "show": "Unexplainable",
-          "title": "Math\u2019s most famous problem, solved with AI. Now what?",
+          "title": "Math’s most famous problem, solved with AI. Now what?",
           "date": "Mon, Dec 7, 2026",
           "length": "33 min",
           "page": "https://www.vox.com/unexplainable",
@@ -612,7 +658,7 @@
       "episodes": [
         {
           "show": "The a16z Show",
-          "title": "Sam Altman: \u201cWe\u2019re on the Eve of the Singularity\u201d",
+          "title": "Sam Altman: “We’re on the Eve of the Singularity”",
           "date": "Sun, Dec 6, 2026",
           "length": "47 min",
           "page": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
@@ -620,7 +666,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
+          "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
           "date": "Sun, Dec 6, 2026",
           "length": "90 min",
           "page": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
@@ -628,7 +674,7 @@
         },
         {
           "show": "TED Talks Daily",
-          "title": "AI broke cybersecurity \u2014 can it fix it? | Mikko Hypponen",
+          "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
           "date": "Sat, Dec 5, 2026",
           "length": "17 min",
           "page": "http://go.ted.com/mikkohypponen",
