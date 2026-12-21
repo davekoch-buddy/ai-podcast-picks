@@ -1,56 +1,56 @@
 {
-  "date": "Sunday, December 20, 2026",
-  "updated": "2026-12-20",
+  "date": "Monday, December 21, 2026",
+  "updated": "2026-12-21",
   "episodes": [
     {
-      "show": "The Daily AI Show",
-      "title": "The Living Computer Conundrum",
-      "date": "Sat, Dec 19, 2026",
-      "length": "30 min",
-      "about": "An experimental biological data center built from millions of living human neurons, and Cortical Labs' CL1 combining cultured neurons with electronics and life support; the show asks what, if anything, a living computer could experience.",
-      "why": "A data center made of living human neurons is actually running - the show works through Cortical Labs' CL1 and what a biological computer might feel.",
-      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/The-Living-Computer-Conundrum-e3uinmi",
-      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/131734674/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fae1cec8c-0c3c-ae58-f3ed-602744f7ffcb.mp3"
+      "show": "The a16z Show",
+      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
+      "date": "Mon, Dec 21, 2026",
+      "length": "48 min",
+      "about": "a16z partner Josh Elman talks with Manuel Bronstein, who worked on Xbox, Zynga, YouTube, Google Assistant and Roblox, about what past platform shifts teach about building consumer AI, creation getting dramatically cheaper, and games and community converging.",
+      "why": "Out today: Bronstein has built consumer platforms at Xbox, YouTube and Roblox - he and Elman work through what those shifts say about where consumer AI actually lands.",
+      "page": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/48800ed2-bad1-4665-972e-06071485e35a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=48800ed2-bad1-4665-972e-06071485e35a&feed=JGE3yC0V"
     },
     {
-      "show": "Interconnects",
-      "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
-      "date": "Sat, Dec 19, 2026",
-      "length": "14 min",
-      "about": "Nathan Lambert walks through a safeguards update posted Dec 18 by Anthropic co-founder Sam McCandlish expanding controls on AI research, and argues that restricting open science this early will increase, not reduce, AI risk.",
-      "why": "Discovery pick — Interconnects is Nathan Lambert's AI research newsletter and podcast; he argues Anthropic's new guardrails on open science, posted Dec 18, will raise risk instead of lowering it.",
-      "page": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "audio": "https://pscrb.fm/rss/p/prfx.byspotify.com/e/claritaspod.com/measure/api.substack.com/feed/podcast/230026282/10fe8128ca8c20f3eb093deeb7f8a787.mp3"
+      "show": "The AI Daily Brief",
+      "title": "12 Ways Real People Are Using AI",
+      "date": "Sun, Dec 20, 2026",
+      "length": "24 min",
+      "about": "Twelve community-submitted case studies of AI in real work: a 73-year-old contractor using Claude as chief of staff, a superintendent who replaced commercial software with an app he built himself, and a neurosurgeon who built his own practice-management system - plus what is going wrong and the mistakes organisations keep making.",
+      "why": "Real use, not demos: a contractor, a superintendent and a neurosurgeon on the AI tools they actually built their work around, and where those tools fail.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3"
     },
     {
-      "show": "Short Circuit",
-      "title": "Short Circuit 459 | All the D.C. Circuit Things",
+      "show": "Today, Explained",
+      "title": "The newest AI panic",
+      "date": "Sun, Dec 20, 2026",
+      "length": "31 min",
+      "about": "Vox's daily explainer on the AI encryption panic: new model capabilities that appear able to weaken the cryptography protecting private messages and data, why the digital-security world is in a frenzy, and how to protect your privacy if anyone might soon crack the code.",
+      "why": "Discovery pick - Today, Explained is Vox's daily news explainer; this one works through the AI-and-encryption panic with MIT Technology Review's Amit Kotwala and separates the real risk from the frenzy.",
+      "page": "https://www.vox.com/today-explained-podcast",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6654037356.mp3"
+    },
+    {
+      "show": "Power User",
+      "title": "The Worst Tech Bill Of The Year: How Big Tech Is Killing Open Source AI",
       "date": "Fri, Dec 18, 2026",
-      "length": "47 min",
-      "about": "The Institute for Justice's legal podcast on a D.C. Circuit case over Anthropic, Claude and the Pentagon trying to strip the tool's safeguards; former D.C. Circuit clerk Morgan Ratner walks through the administrative, national-security and constitutional arguments, before the episode moves to other D.C. Circuit cases.",
-      "why": "Discovery pick — Short Circuit is the Institute for Justice's courts podcast; its lead segment is a former D.C. Circuit clerk on the live case over the Pentagon trying to remove Claude's safeguards.",
-      "page": "https://ij.org/podcasts/short-circuit/short-circuit-459-all-the-d-c-circuit-things/",
-      "audio": "https://dts.podtrac.com/redirect.mp3/media.blubrry.com/1468240/content.blubrry.com/1468240/ShortCircuit459.mp3"
+      "length": "28 min",
+      "about": "Taylor Lorenz on the bipartisan TRACE Act: sweeping identity-verification and data-collection requirements for people downloading or contributing to certain AI models, putting anonymous access to open-source AI at risk and concentrating power further in the biggest tech companies.",
+      "why": "Discovery pick - Power User is Taylor Lorenz's tech-culture show; she argues the TRACE Act's ID checks for open-source models would build surveillance infrastructure, not safety.",
+      "page": "https://podcasters.spotify.com/pod/show/power-user/episodes/The-Worst-Tech-Bill-Of-The-Year-How-Big-Tech-Is-Killing-Open-Source-AI-e3uggse",
+      "audio": "https://traffic.megaphone.fm/APO4543707537.mp3"
     },
     {
-      "show": "Latent Space",
-      "title": "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "date": "Thu, Dec 17, 2026",
-      "length": "1h 56m",
-      "about": "Dyno Therapeutics cofounders Adrian Veres and Sam Sinai on the delivery problem for genetic medicines: running their gene-therapy lab like a GPU with massively parallel experiments, learning from the misses, and the gap between predicting lab results and predicting patient outcomes.",
-      "why": "Dyno runs its gene-therapy lab like a GPU - thousands of parallel experiments, learning most from the failures - and flags where lab predictions stop matching patients.",
-      "page": "https://latent.space/p/dyno",
-      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a281bc-e138-73a1-b0ea-caac4bda0caf/01a281bc-e338-7a87-a12d-a428b8c13327.mp3"
-    },
-    {
-      "show": "The Vergecast",
-      "title": "Nvidia's China problem keeps getting worse",
+      "show": "The Cognitive Revolution",
+      "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
       "date": "Fri, Dec 18, 2026",
-      "length": "1h 31m",
-      "about": "David Pierce and Nilay Patel work through Commerce Secretary Howard Lutnick's Senate hearing on Nvidia chips and China smuggling, then test ChatGPT Skydive computer use, before a year-end segment and a 2026 predictions audit.",
-      "why": "Lutnick's Senate hearing left Nvidia in a lose-lose on China chips - Pierce and Patel unpack the hearing, then put Skydive's computer control to the test.",
-      "page": "https://www.theverge.com/the-vergecast",
-      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP3002729983.mp3"
+      "length": "1h 58m",
+      "about": "Nathan Labenz and Prakash Narayanan with Daniel Miessler, Zach Lloyd, Scott Stephenson and Tim Duignan on open-source personal agents, automated software factories, sub-100ms voice systems and chemistry-trained models, plus Anthropic's internal agent usage, the sworn statements from three fired OpenAI safety researchers, and structural counterweights up to a Glass–Steagall for AI.",
+      "why": "The long one: personal agents, automated software factories and sub-100ms voice, then the fired OpenAI researchers' sworn statements and whether AI needs a Glass-Steagall split.",
+      "page": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
+      "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP7041237352.mp3"
     }
   ]
 }
