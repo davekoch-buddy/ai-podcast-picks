@@ -1,56 +1,56 @@
 {
-  "date": "Monday, December 21, 2026",
-  "updated": "2026-12-21",
+  "date": "Tuesday, December 22, 2026",
+  "updated": "2026-12-22",
   "episodes": [
     {
       "show": "The a16z Show",
-      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
-      "date": "Mon, Dec 21, 2026",
-      "length": "48 min",
-      "about": "a16z partner Josh Elman talks with Manuel Bronstein, who worked on Xbox, Zynga, YouTube, Google Assistant and Roblox, about what past platform shifts teach about building consumer AI, creation getting dramatically cheaper, and games and community converging.",
-      "why": "Out today: Bronstein has built consumer platforms at Xbox, YouTube and Roblox - he and Elman work through what those shifts say about where consumer AI actually lands.",
-      "page": "https://a16z.simplecast.com/episodes/from-xbox-to-roblox-the-new-rules-of-consumer-ai-ZgA3U9ze",
-      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/48800ed2-bad1-4665-972e-06071485e35a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=48800ed2-bad1-4665-972e-06071485e35a&feed=JGE3yC0V"
+      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "date": "Tue, Dec 22, 2026",
+      "length": "53 min",
+      "about": "Google DeepMind's Logan Kilpatrick and Melvin Johnson join a16z on faster model iteration and the gap between model velocity and product velocity. They cover what makes agents trustworthy enough to act for us, general versus specialised agents and agent swarms, Google's full-stack advantage, and optimising AI products for experience rather than just productivity.",
+      "why": "Out today: DeepMind's Logan Kilpatrick on Gemini reaching the frontier, and why making agents trustworthy enough to act is now the product problem, not the model problem.",
+      "page": "https://a16z.simplecast.com/episodes/gemini-is-at-the-frontier-now-comes-the-product-race-Cw6_WV2g",
+      "audio": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/956e88a6-9a63-4864-adf9-5dfb8e34a794/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=956e88a6-9a63-4864-adf9-5dfb8e34a794&feed=JGE3yC0V"
     },
     {
       "show": "The AI Daily Brief",
-      "title": "12 Ways Real People Are Using AI",
-      "date": "Sun, Dec 20, 2026",
-      "length": "24 min",
-      "about": "Twelve community-submitted case studies of AI in real work: a 73-year-old contractor using Claude as chief of staff, a superintendent who replaced commercial software with an app he built himself, and a neurosurgeon who built his own practice-management system - plus what is going wrong and the mistakes organisations keep making.",
-      "why": "Real use, not demos: a contractor, a superintendent and a neurosurgeon on the AI tools they actually built their work around, and where those tools fail.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/12-Ways-Real-People-Are-Using-AI-e3ul8g4",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131817412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F439982741-44100-2-35a2e04cf6175.mp3"
-    },
-    {
-      "show": "Today, Explained",
-      "title": "The newest AI panic",
-      "date": "Sun, Dec 20, 2026",
+      "title": "Why Anthropic Won't Let You Use Its Most Powerful Claude",
+      "date": "Mon, Dec 21, 2026",
       "length": "31 min",
-      "about": "Vox's daily explainer on the AI encryption panic: new model capabilities that appear able to weaken the cryptography protecting private messages and data, why the digital-security world is in a frenzy, and how to protect your privacy if anyone might soon crack the code.",
-      "why": "Discovery pick - Today, Explained is Vox's daily news explainer; this one works through the AI-and-encryption panic with MIT Technology Review's Amit Kotwala and separates the real risk from the frenzy.",
-      "page": "https://www.vox.com/today-explained-podcast",
-      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP6654037356.mp3"
+      "about": "Anthropic has announced new restrictions on Claude's ability to conduct AI research while exempting its own internal models, sparking outrage and boycott calls. NLW examines Anthropic's fears of an uncontrolled intelligence explosion, accusations of anticompetitive behaviour, and the fight over who gets to build the next generation of AI.",
+      "why": "Anthropic barred outside researchers from using its strongest Claude for AI research while exempting itself - NLW works through the safety case and the anticompetitive charge.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/Why-Anthropic-Wont-Let-You-Use-Its-Most-Powerful-Claude-e3uopn9",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/131933353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F440134147-44100-2-419477ce0a01e.mp3"
     },
     {
-      "show": "Power User",
-      "title": "The Worst Tech Bill Of The Year: How Big Tech Is Killing Open Source AI",
-      "date": "Fri, Dec 18, 2026",
-      "length": "28 min",
-      "about": "Taylor Lorenz on the bipartisan TRACE Act: sweeping identity-verification and data-collection requirements for people downloading or contributing to certain AI models, putting anonymous access to open-source AI at risk and concentrating power further in the biggest tech companies.",
-      "why": "Discovery pick - Power User is Taylor Lorenz's tech-culture show; she argues the TRACE Act's ID checks for open-source models would build surveillance infrastructure, not safety.",
-      "page": "https://podcasters.spotify.com/pod/show/power-user/episodes/The-Worst-Tech-Bill-Of-The-Year-How-Big-Tech-Is-Killing-Open-Source-AI-e3uggse",
-      "audio": "https://traffic.megaphone.fm/APO4543707537.mp3"
+      "show": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "date": "Mon, Dec 21, 2026",
+      "length": "1h 9m",
+      "about": "Forward Deployed tells the story of Y Combinator's AI-native reinvention from the inside. YC partner Jared Friedman explains how AI coding changed YC itself - its codebase passing 4 million lines, Bookface evolving into a suite of founder software, and most YC partners writing code again - and what that means for the next generation of founders.",
+      "why": "YC partner Jared Friedman on YC rebuilding itself around AI coding: a 4-million-line codebase, partners writing code again, and what that changes for founders.",
+      "page": "https://latent.space/p/yc-ai",
+      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3"
     },
     {
-      "show": "The Cognitive Revolution",
-      "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
-      "date": "Fri, Dec 18, 2026",
-      "length": "1h 58m",
-      "about": "Nathan Labenz and Prakash Narayanan with Daniel Miessler, Zach Lloyd, Scott Stephenson and Tim Duignan on open-source personal agents, automated software factories, sub-100ms voice systems and chemistry-trained models, plus Anthropic's internal agent usage, the sworn statements from three fired OpenAI safety researchers, and structural counterweights up to a Glass–Steagall for AI.",
-      "why": "The long one: personal agents, automated software factories and sub-100ms voice, then the fired OpenAI researchers' sworn statements and whether AI needs a Glass-Steagall split.",
-      "page": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
-      "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP7041237352.mp3"
+      "show": "Decoder with Nilay Patel",
+      "title": "AI got better in 2026. So why does everyone hate it?",
+      "date": "Sat, Dec 19, 2026",
+      "length": "49 min",
+      "about": "Nilay Patel's end-of-year AI review with Verge senior AI reporter Hayden Field, built from reader questions about AI and how The Verge covers it. They trace a year when AI moved from chatbots to agents and models got far more capable while public anger grew over data centres, money, layoffs and tech CEOs at the White House, and make predictions for what comes next.",
+      "why": "Nilay Patel and Hayden Field on the split year: models and agents got much better in 2026 while public anger over data centres, layoffs and tech CEOs grew.",
+      "page": "https://www.theverge.com/decoder-podcast-with-nilay-patel",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP7490355167.mp3"
+    },
+    {
+      "show": "Lex Fridman Podcast",
+      "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+      "date": "Sun, Dec 20, 2026",
+      "length": "2h 40m",
+      "about": "Boris Cherny, creator and lead of Claude Code at Anthropic, and Katelyn Lesse, who leads Claude platform engineering, on how Claude has changed software engineering inside Anthropic. They report that Claude now writes essentially all of Claude Code's code, that Cherny stopped opening his IDE about a year ago, and that successive Opus releases let Anthropic delete most of Claude Code's scaffolding - plus the multi-agent future of programming.",
+      "why": "Discovery pick — Lex Fridman's long-form interview show, outside Dave's rotation: Claude Code lead Boris Cherny says Claude now writes essentially all of Claude Code's code, and he has not opened an IDE in a year.",
+      "page": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+      "audio": "https://media.blubrry.com/takeituneasy/ins.blubrry.com/takeituneasy/lex_ai_boris_cherny_katelyn_lesse.mp3"
     }
   ]
 }
