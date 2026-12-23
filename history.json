@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Wednesday, December 23, 2026",
+      "updated": "2026-12-23",
+      "episodes": [
+        {
+          "show": "Dwarkesh Podcast",
+          "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "date": "Tue, Dec 22, 2026",
+          "length": "1h 11m",
+          "page": "https://www.dwarkesh.com/p/sergey-levine-2",
+          "audio": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3"
+        },
+        {
+          "show": "Machine Gods",
+          "title": "Our 2027 tech predictions + Santa Claude is Coming to Town",
+          "date": "Wed, Dec 23, 2026",
+          "length": "36 min",
+          "page": "https://www.npr.org/2026/12/23/nx-s1-6079963/our-2027-tech-predictions-and-how-wrong-we-were-in-2026",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/9ea35cac-a83b-416f-a906-44047b811761/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=9ea35cac-a83b-416f-a906-44047b811761&feed=QbdJo2GN&t=podcast&e=nx-s1-6079963&p=g-s1-143588&d=2180&size=34896293"
+        },
+        {
+          "show": "The AI Daily Brief",
+          "title": "Claude Opus 5.6: Everything You Need to Know",
+          "date": "Wed, Dec 23, 2026",
+          "length": "26 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/Claude-Opus-5-6-Everything-You-Need-to-Know-e3urnjp",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/132029497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440268554-44100-2-2b27836d4c2d4.mp3"
+        },
+        {
+          "show": "Fresh Air",
+          "title": "Simon Rich wrote the ‘Artificial’ screenplay as a warning",
+          "date": "Tue, Dec 22, 2026",
+          "length": "45 min",
+          "page": "https://www.npr.org/2026/12/22/nx-s1-6087968/simon-rich-wrote-the-artificial-screenplay-as-a-warning",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/d8a77aa8-518c-476c-97ad-873882301bdd/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=d8a77aa8-518c-476c-97ad-873882301bdd&feed=jBsBZBHh&t=podcast&e=nx-s1-6087968&p=381444908&d=2681&size=42906919"
+        },
+        {
+          "show": "Better Offline",
+          "title": "Monologue: Arrest Sam Altman For Felony Hacking",
+          "date": "Wed, Dec 23, 2026",
+          "length": "13 min",
+          "page": "https://omny.fm/shows/better-offline/monologue-arrest-sam-altman-for-felony-hacking",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cf0c25ad-cf01-4da5-ae1c-b0fc015f790e/d5242fa8-3ab4-40f0-b75a-b528017a3408/audio.mp3?utm_source=Podcast&in_playlist=53ed270b-7147-4f70-81c2-b0fc015fe4ed"
+        }
+      ]
+    },
+    {
       "date": "Tuesday, December 22, 2026",
       "updated": "2026-12-22",
       "episodes": [
