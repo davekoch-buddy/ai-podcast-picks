@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Thursday, December 24, 2026",
+      "updated": "2026-12-24",
+      "episodes": [
+        {
+          "show": "The AI Daily Brief",
+          "title": "The Coming Two-Tier AI Economy",
+          "date": "Wed, Dec 23, 2026",
+          "length": "33 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-Coming-Two-Tier-AI-Economy-e3utqq8",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/132098312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440365587-44100-2-d6dfa7c677b988.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Anthropic Missed 85% of Rogue AI Agents",
+          "date": "Wed, Dec 23, 2026",
+          "length": "1h 16m",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Anthropic-Missed-85-of-Rogue-AI-Agents-e3utafc",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132081580/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F440341125-44100-2-d440081335ac78.mp3"
+        },
+        {
+          "show": "80,000 Hours Podcast",
+          "title": "4 states are suing AI companies for a slowdown. Under oath, ex-staff explain why | Luisa Rodriguez",
+          "date": "Wed, Dec 23, 2026",
+          "length": "19 min",
+          "page": "https://80000hours.org/podcast/episodes/ai-insiders-under-oath/",
+          "audio": "https://media.transistor.fm/95f6da4a/776d51b9.mp3"
+        },
+        {
+          "show": "CyberWire Daily",
+          "title": "The postage is due.",
+          "date": "Wed, Dec 23, 2026",
+          "length": "31 min",
+          "page": "https://www.thecyberwire.com/podcasts/daily-podcast/2703/notes",
+          "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW3920020297.mp3"
+        },
+        {
+          "show": "Start Here",
+          "title": "Stop The Wedding: OpenAI Pauses Experimental Model",
+          "date": "Tue, Dec 22, 2026",
+          "length": "24 min",
+          "page": "https://abcnews.com/US/start-here-daily-podcast-abc-news/story?id=53908103",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pscrb.fm/rss/p/traffic.megaphone.fm/ESP5622675555.mp3"
+        }
+      ]
+    },
+    {
       "date": "Wednesday, December 23, 2026",
       "updated": "2026-12-23",
       "episodes": [
