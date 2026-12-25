@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Friday, December 25, 2026",
+      "updated": "2026-12-25",
+      "episodes": [
+        {
+          "show": "The Cognitive Revolution",
+          "title": "AI:AM: GPT-Ada the Discovery Machine, Anthropic's Slide Into RSI & Rep. Liccardo Wants Pacing Ideas",
+          "date": "Thu, Dec 24, 2026",
+          "length": "1h 52m",
+          "page": "https://www.cognitiverevolution.ai/ai-am-gpt-ada-the-discovery-machine-anthropic-s-slide-into-rsi-rep-liccardo-wants-pacing-ideas/",
+          "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP5886362559.mp3"
+        },
+        {
+          "show": "Latent Space",
+          "title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+          "date": "Thu, Dec 24, 2026",
+          "length": "1h 25m",
+          "page": "https://latent.space/p/greptile",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Claude Coded Lifelike Cloth and Rain Overnight",
+          "date": "Thu, Dec 24, 2026",
+          "length": "1h 2m",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Coded-Lifelike-Cloth-and-Rain-Overnight-e3uvf2e",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132151822/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440439816-44100-2-7f4d9a6579d8e8.mp3"
+        },
+        {
+          "show": "CyberWire Daily",
+          "title": "No room in the war room.",
+          "date": "Tue, Dec 22, 2026",
+          "length": "32 min",
+          "page": "https://www.thecyberwire.com/podcasts/daily-podcast/2702/notes",
+          "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW7636249071.mp3"
+        },
+        {
+          "show": "Daily Tech News Show",
+          "title": "We Feed You on Space and Zelda News - DTNS 5419",
+          "date": "Tue, Dec 22, 2026",
+          "length": "37 min",
+          "page": "https://shows.acast.com/dtns/episodes/we-feed-you-on-space-and-zelda-news-dtns-5419",
+          "audio": "https://sphinx.acast.com/p/acast/s/dtns/e/6b2ad821681fc5720bccea90/media.mp3"
+        }
+      ]
+    },
+    {
       "date": "Thursday, December 24, 2026",
       "updated": "2026-12-24",
       "episodes": [
@@ -52,7 +98,7 @@
       "episodes": [
         {
           "show": "Dwarkesh Podcast",
-          "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "title": "Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
           "date": "Tue, Dec 22, 2026",
           "length": "1h 11m",
           "page": "https://www.dwarkesh.com/p/sergey-levine-2",
@@ -76,7 +122,7 @@
         },
         {
           "show": "Fresh Air",
-          "title": "Simon Rich wrote the ‘Artificial’ screenplay as a warning",
+          "title": "Simon Rich wrote the \u2018Artificial\u2019 screenplay as a warning",
           "date": "Tue, Dec 22, 2026",
           "length": "45 min",
           "page": "https://www.npr.org/2026/12/22/nx-s1-6087968/simon-rich-wrote-the-artificial-screenplay-as-a-warning",
@@ -114,7 +160,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+          "title": "How Y Combinator Reinvented Itself for AI \u2014 Jared Friedman | Forward Deployed",
           "date": "Mon, Dec 21, 2026",
           "length": "1h 9m",
           "page": "https://latent.space/p/yc-ai",
@@ -130,7 +176,7 @@
         },
         {
           "show": "Lex Fridman Podcast",
-          "title": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+          "title": "#507 \u2013 Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
           "date": "Sun, Dec 20, 2026",
           "length": "2h 40m",
           "page": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
@@ -176,7 +222,7 @@
         },
         {
           "show": "The Cognitive Revolution",
-          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass–Steagall for AI?",
+          "title": "AI:AM: The Network Will Know You: Agent Frontiers, 6.3's Taste, Anthropic PR, Glass\u2013Steagall for AI?",
           "date": "Fri, Dec 18, 2026",
           "length": "1h 58m",
           "page": "https://www.cognitiverevolution.ai/ai-am-the-network-will-know-you-agent-frontiers-6-3-s-taste-anthropic-pr-glass-steagall-for-ai/",
@@ -214,7 +260,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+          "title": "A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
           "date": "Thu, Dec 17, 2026",
           "length": "1h 56m",
           "page": "https://latent.space/p/dyno",
@@ -244,7 +290,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "title": "Dark Factories Are Total Bullshit \u2014 Atlassian CEO Mike Cannon-Brookes",
           "date": "Fri, Dec 18, 2026",
           "length": "56 min",
           "page": "https://latent.space/p/atlassian",
@@ -398,7 +444,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+          "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
           "date": "Tue, Dec 15, 2026",
           "length": "57 min",
           "page": "https://latent.space/p/harbor",
@@ -566,7 +612,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+          "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
           "date": "Thu, Dec 10, 2026",
           "length": "36 min",
           "page": "https://latent.space/p/lovable",
@@ -750,7 +796,7 @@
       "episodes": [
         {
           "show": "The a16z Show",
-          "title": "AI Is Hollywood’s Next Pixar Moment | Jeffrey Katzenberg",
+          "title": "AI Is Hollywood\u2019s Next Pixar Moment | Jeffrey Katzenberg",
           "date": "Tue, Dec 8, 2026",
           "length": "24 min",
           "page": "https://a16z.simplecast.com/episodes/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg-sM_jc_NS",
@@ -796,7 +842,7 @@
       "episodes": [
         {
           "show": "The a16z Show",
-          "title": "Databricks CEO Ali Ghodsi: “AI Kind of Manages Me”",
+          "title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
           "date": "Mon, Dec 7, 2026",
           "length": "23 min",
           "page": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
@@ -804,7 +850,7 @@
         },
         {
           "show": "Unexplainable",
-          "title": "Math’s most famous problem, solved with AI. Now what?",
+          "title": "Math\u2019s most famous problem, solved with AI. Now what?",
           "date": "Mon, Dec 7, 2026",
           "length": "33 min",
           "page": "https://www.vox.com/unexplainable",
@@ -842,7 +888,7 @@
       "episodes": [
         {
           "show": "The a16z Show",
-          "title": "Sam Altman: “We’re on the Eve of the Singularity”",
+          "title": "Sam Altman: \u201cWe\u2019re on the Eve of the Singularity\u201d",
           "date": "Sun, Dec 6, 2026",
           "length": "47 min",
           "page": "https://a16z.simplecast.com/episodes/sam-altman-were-on-the-eve-of-the-singularity-SWw0UeIm",
@@ -850,7 +896,7 @@
         },
         {
           "show": "Latent Space",
-          "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+          "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
           "date": "Sun, Dec 6, 2026",
           "length": "90 min",
           "page": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
@@ -858,7 +904,7 @@
         },
         {
           "show": "TED Talks Daily",
-          "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen",
+          "title": "AI broke cybersecurity \u2014 can it fix it? | Mikko Hypponen",
           "date": "Sat, Dec 5, 2026",
           "length": "17 min",
           "page": "http://go.ted.com/mikkohypponen",
