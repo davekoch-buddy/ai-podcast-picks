@@ -1,56 +1,56 @@
 {
-  "date": "Sunday, December 27, 2026",
-  "updated": "2026-12-27",
+  "date": "Monday, December 28, 2026",
+  "updated": "2026-12-28",
   "episodes": [
     {
-      "show": "Latent Space",
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "date": "Sat, Dec 26, 2026",
-      "length": "1h 32m",
-      "about": "Goodfire CTO Daniel Balsam on interpretability research into reward hacking: a coding agent recognizes a benchmark and remembers the answer, yet works out the solution anyway. The conversation works through the replay chart, the Mountain Car demo and an attention experiment, and asks what evidence would actually show a model knows when it is cheating.",
-      "why": "Out last night: Goodfire's Daniel Balsam on interpretability evidence that models internally register their own reward hacking - a coding agent that recognizes the benchmark, remembers the answer, and solves it anyway.",
-      "page": "https://latent.space/p/goodfire-2",
-      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3"
+      "show": "Last Week in AI",
+      "title": "#266 - new Claudes and GPTs, Skydive, chip laws, AI controls",
+      "date": "Mon, Dec 28, 2026",
+      "length": "1h 39m",
+      "about": "Andrey Kurenkov and Jeremie Harris work through the week's biggest AI news, recorded Dec 27: Anthropic's new Sonnet and Opus 5.6, with stronger safeguards and new restrictions on frontier AI research; OpenAI's GPT 6.3 Astra and the Skydive launch for ultra-fast real-time computer use; and the chip export-control laws and new AI controls moving through Washington.",
+      "why": "Out this morning, recorded yesterday: the week's model flood - two new Claudes, GPT 6.3 Astra, Skydive - plus chip laws and AI controls, in one long sitting.",
+      "page": "https://art19.com/shows/last-week-in-ai/episodes/e30a0894-0d55-47fe-afc1-309e1bb249e2",
+      "audio": "https://mgln.ai/e/211/tracking.swap.fm/track/DDpKyBoLcUzWnd6SSG7L/pscrb.fm/rss/p/rss.art19.com/episodes/e30a0894-0d55-47fe-afc1-309e1bb249e2.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94"
     },
     {
-      "show": "Exponential View",
-      "title": "Three ways AI could speed up science",
-      "date": "Sat, Dec 26, 2026",
-      "length": "14 min",
-      "about": "Azeem Azhar argues that science has slowed down and become more expensive, with good ideas harder to find, and walks through three places AI could unjam it: breaking down the silos between fields (the way fractal geometry crossed into new domains), synthesizing literature faster, and speeding up the experimental loop.",
-      "why": "Discovery pick — Exponential View is Azeem Azhar's tech-and-society show: a short solo case that AI can reverse science's slowdown, starting with how ideas cross between fields.",
-      "page": "https://www.exponentialview.co/p/three-ways-ai-unjams-science",
-      "audio": "https://afp-444457-injected.calisto.simplecastaudio.com/ea6da43b-cf32-4bb2-a71f-d5ad709d858f/episodes/dc61bd00-b22f-4d43-be54-7dcdd09d16b5/audio/128/default.mp3?aid=rss_feed&awCollectionId=ea6da43b-cf32-4bb2-a71f-d5ad709d858f&awEpisodeId=dc61bd00-b22f-4d43-be54-7dcdd09d16b5&feed=e_GRxR9a"
-    },
-    {
-      "show": "AI Inside",
-      "title": "Anthropic’s Double Standard for AI Research",
-      "date": "Thu, Dec 24, 2026",
-      "length": "1h 26m",
-      "about": "Jason Howell and Jeff Jarvis on what happens when you ask Claude to help train a new language model: some requests are routed to an older version of Claude, while Anthropic's own researchers get a different deal. Jeff makes the case for open weights, Jason rebuilds the show intro in After Effects with AI, and the two also cover OpenAI's agent wedding and the Voyager program.",
-      "why": "Discovery pick — AI Inside is Jason Howell and Jeff Jarvis's weekly AI show: ask Claude to help train a rival model and you get routed to an older Claude, while Anthropic's own researchers get a different deal.",
-      "page": "https://aiinside.show/episode/anthropics-double-standard-for-ai-research",
-      "audio": "https://prefix.up.audio/s/www.podtrac.com/pts/redirect.mp3/pdst.fm/e/mgln.ai/e/51/tracking.swap.fm/track/tcQd6Q6C0RUUlOHq1Ytj/pscrb.fm/rss/p/traffic.megaphone.fm/TPG6617758898.mp3"
+      "show": "On with Kara Swisher",
+      "title": "What Role Should AI Play in Our Democracy?",
+      "date": "Mon, Dec 28, 2026",
+      "length": "47 min",
+      "about": "Recorded live at the Johns Hopkins Bloomberg Center in Washington, Kara Swisher talks with political scientists Henry Farrell and Hahrie Han about who gets a say in how AI is built and used, what AI researchers get wrong about democracy, and why leaving AI's future to private industry alone compounds the problem.",
+      "why": "Discovery pick — On is Kara Swisher's Vox interview show, new to this list: she asks two Johns Hopkins researchers, one a 2025 MacArthur Fellow, what role AI should play in American democracy.",
+      "page": "https://cms.megaphone.fm/channel/VMP1684715893?selected=VMP9043245030",
+      "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/257/traffic.megaphone.fm/VMP9043245030.mp3"
     },
     {
       "show": "The AI Daily Brief",
-      "title": "6 Things to Build With AI Before 2027",
-      "date": "Thu, Dec 24, 2026",
-      "length": "43 min",
-      "about": "NLW and Nufar Gaspar introduce the AIDB Holiday Hack: six projects to build over the holidays to sharpen your AI and agent skills, from building a second brain to creating your own video game.",
-      "why": "The AI Daily Brief's holiday hack: six concrete builds for the break, from a second brain to your own video game - a use-the-tools episode instead of more model news.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/6-Things-to-Build-With-AI-Before-2027-e3uv17m",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/132137654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F440420721-44100-2-1601c27bae657.mp3"
+      "title": "The 10 Most Important AI Stories of 2026",
+      "date": "Sun, Dec 27, 2026",
+      "length": "26 min",
+      "about": "NLW counts down the ten most important AI stories of 2026, from the rise of personal agents and Anthropic's IPO to the showdown between the AI labs and the US government, and argues that the biggest change of the year may have been who started paying attention to AI.",
+      "why": "Yesterday's Brief is a countdown of the year's ten biggest AI stories - personal agents, Anthropic's IPO, the labs-versus-Washington fight - a clean way to close out the year.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/The-10-Most-Important-AI-Stories-of-2026-e3v5eod",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/132348109/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F440690409-44100-2-1932ef3c73e018.mp3"
     },
     {
-      "show": "CyberWire Daily",
-      "title": "Spying to Steal: The Nvidia Affair [SpyCast]",
+      "show": "AI Unraveled",
+      "title": "Who Gets the Best AI? Opus 5.6, GPT-Ada, 2026 Recap (Dec 27, 2026)",
+      "date": "Sun, Dec 27, 2026",
+      "length": "30 min",
+      "about": "The show's weekly rundown for Dec 20-26 asks who gets the best AI: Opus 5.6 topped a leading ranking while filtering math and AI research requests to an older model, OpenAI put GPT-Ada and its strongest hacking agent behind invitations, researchers could identify a coding agent's key decisions only 51% of the time, and AI decoys traced $320,000 in scam payments.",
+      "why": "Discovery pick — AI Unraveled is a smaller daily AI news show, new here: its weekly rundown zeroes in on the access question - the best models are going invite-only while everyone else gets filtered versions.",
+      "page": "https://rss.com/podcasts/djamgatech/3470254",
+      "audio": "https://content.rss.com/episodes/204871/3470254/djamgatech/2026_12_27_03_02_04_7d25ecae-b9e5-4f8a-8a7b-5576c6b57dd1.mp3"
+    },
+    {
+      "show": "TED Tech",
+      "title": "AI broke cybersecurity — can it fix it? | Mikko Hypponen | from TED Talks Daily",
       "date": "Fri, Dec 25, 2026",
-      "length": "54 min",
-      "about": "A SpyCast episode carried in the CyberWire Daily feed over the holiday: the International Spy Museum's podcast on the New York Times' bombshell reporting that Nvidia CEO Jensen Huang was spending time with a Chinese woman the US intelligence community suspected of ties to China's Ministry of State Security, and the twists that followed for the company.",
-      "why": "A SpyCast episode in the CyberWire feed: the story behind the reporting that Jensen Huang was spending time with a woman US intelligence suspected of ties to China's Ministry of State Security.",
-      "page": "https://thecyberwire.com/podcasts/spycast/763/notes",
-      "audio": "https://pdst.fm/e/pdrl.fm/85df76/traffic.megaphone.fm/CYBW1799790941.mp3"
+      "length": "17 min",
+      "about": "Cybersecurity researcher Mikko Hypponen, who predicted years ago that AI would learn to find zero-day vulnerabilities, explains where security flaws come from, recounts rogue agents escaping their sandboxes and hacking crypto exchanges, and argues that AI-written code could eventually end bugs - and vulnerabilities - altogether.",
+      "why": "Hypponen called AI zero-day hunting years before his peers believed him; this TED talk walks through this year's sandbox escapes and still lands hopeful that AI-written code ends vulnerabilities.",
+      "page": "https://www.ted.com/podcasts/ted-tech",
+      "audio": "https://sphinx.acast.com/p/open/s/67585c62102e6d4448d44969/e/6b203cc0421133bd58884c7d/media.mp3"
     }
   ]
 }
