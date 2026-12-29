@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Tuesday, December 29, 2026",
+      "updated": "2026-12-29",
+      "episodes": [
+        {
+          "show": "The Cognitive Revolution",
+          "title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn",
+          "date": "Tue, Dec 29, 2026",
+          "length": "2h 13m",
+          "page": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
+          "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8508629310.mp3"
+        },
+        {
+          "show": "The AI Daily Brief",
+          "title": "Debating 2027 AI Predictions with Kevin Roose",
+          "date": "Mon, Dec 28, 2026",
+          "length": "55 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/132427652/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440801402-44100-2-6aeea8435db828.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "What Happens to Ads When AI Agents Do the Shopping?",
+          "date": "Mon, Dec 28, 2026",
+          "length": "57 min",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/What-Happens-to-Ads-When-AI-Agents-Do-the-Shopping-e3v8tap",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132461337/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440840672-44100-2-a40feef504de3.mp3"
+        },
+        {
+          "show": "Today in Focus",
+          "title": "Black Box: The Chatbots | Spirals | Ep 1",
+          "date": "Mon, Dec 28, 2026",
+          "length": "39 min",
+          "page": "https://www.theguardian.com/news/series/todayinfocus",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-33377-03-43424-gdn.bb2.030926.jk.spirals.mp3"
+        },
+        {
+          "show": "Software Engineering Daily",
+          "title": "Perplexity's AI Agent Infrastructure",
+          "date": "Tue, Dec 29, 2026",
+          "length": "28 min",
+          "page": "https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/",
+          "audio": "https://media.transistor.fm/f9adb0b1/7d6520fd.mp3"
+        }
+      ]
+    },
+    {
       "date": "Monday, December 28, 2026",
       "updated": "2026-12-28",
       "episodes": [
