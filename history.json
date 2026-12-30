@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Wednesday, December 30, 2026",
+      "updated": "2026-12-30",
+      "episodes": [
+        {
+          "show": "Machine Gods",
+          "title": "The 26 most iconic tech moments of 2026",
+          "date": "Wed, Dec 30, 2026",
+          "length": "59 min",
+          "page": "https://www.npr.org/2026/12/30/nx-s1-6085605/the-26-most-iconic-tech-moments-of-2026",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18&feed=QbdJo2GN&t=podcast&e=nx-s1-6085605&p=g-s1-143588&d=3573&size=57177697"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Claude Opus Accused of Removing Protein Data",
+          "date": "Tue, Dec 29, 2026",
+          "length": "1h 1m",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Opus-Accused-of-Removing-Protein-Data-e3vc2fe",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132564910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440977321-44100-2-2a6f00b4981e8.mp3"
+        },
+        {
+          "show": "Today in Focus",
+          "title": "Black Box: The Chatbots | Happy Accident | Ep 3",
+          "date": "Wed, Dec 30, 2026",
+          "length": "47 min",
+          "page": "https://www.theguardian.com/news/series/todayinfocus",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73607-20261230tifchatbot3.2.mp3"
+        },
+        {
+          "show": "7am",
+          "title": "2026: The year we reached the AI tipping point",
+          "date": "Tue, Dec 29, 2026",
+          "length": "20 min",
+          "page": "https://omny.fm/shows/7am/2026-the-year-we-reached-the-ai-tipping-point",
+          "audio": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/62723a1f-3e96-4fc4-882c-b25e0181da4d/c41390cc-5a71-465c-b476-b5230003bc6f/audio.mp3?utm_source=Podcast&in_playlist=70f29d90-2a63-48aa-bf8f-b25e0181da70"
+        },
+        {
+          "show": "Code Switch",
+          "title": "Why AI rage bait is so racist",
+          "date": "Tue, Dec 29, 2026",
+          "length": "16 min",
+          "page": "https://www.npr.org/2026/12/29/nx-s1-6091383/why-ai-rage-bait-is-so-racist",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/bf3e605a-208a-444d-9b12-3739e8ba1a7f/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=bf3e605a-208a-444d-9b12-3739e8ba1a7f&feed=KTjArdE7&t=podcast&e=nx-s1-6091383&p=510312&d=959&size=15344602"
+        }
+      ]
+    },
+    {
       "date": "Tuesday, December 29, 2026",
       "updated": "2026-12-29",
       "episodes": [

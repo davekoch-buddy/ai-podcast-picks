@@ -1,56 +1,56 @@
 {
-  "date": "Tuesday, December 29, 2026",
-  "updated": "2026-12-29",
+  "date": "Wednesday, December 30, 2026",
+  "updated": "2026-12-30",
   "episodes": [
     {
-      "show": "The Cognitive Revolution",
-      "title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn",
-      "date": "Tue, Dec 29, 2026",
-      "length": "2h 13m",
-      "about": "Nathan talks with Kristian Rönn, co-founder of Lucid Computing, about how you would actually verify a US-China pacing treaty on AI - proving chip identity and location, model identity, and that no hidden workloads are running, using zero-knowledge proofs and tamper-evident hardware.",
-      "why": "Out this morning: the verification tech behind a possible US-China AI pacing treaty - chip proofs, trusted hardware, no hidden workloads - worked through in concrete detail.",
-      "page": "https://www.cognitiverevolution.ai/don-t-trust-verify-the-tech-needed-for-a-us-china-pacing-treaty-w-lucid-computing-s-kristian-ronn/",
-      "audio": "https://pdst.fm/e/mgln.ai/e/1113/pscrb.fm/rss/p/traffic.megaphone.fm/RINTP8508629310.mp3"
-    },
-    {
-      "show": "The AI Daily Brief",
-      "title": "Debating 2027 AI Predictions with Kevin Roose",
-      "date": "Mon, Dec 28, 2026",
-      "length": "55 min",
-      "about": "NLW and Kevin Roose debate predictions for AI in 2027 - why voice AI could bring back the cubicle, why personal agents might get less useful, whether the AI bubble bursts, and whether humanoid robots come home.",
-      "why": "Roose conversations land here, and this one is specific: voice AI reviving cubicles, agents getting worse, and a bubble call for 2027, argued point by point.",
-      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/Debating-2027-AI-Predictions-with-Kevin-Roose-e3v7se4",
-      "audio": "https://anchor.fm/s/f7cac464/podcast/play/132427652/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440801402-44100-2-6aeea8435db828.mp3"
+      "show": "Machine Gods",
+      "title": "The 26 most iconic tech moments of 2026",
+      "date": "Wed, Dec 30, 2026",
+      "length": "59 min",
+      "about": "Kevin Roose and Casey Newton's year-end list: their 26 picks for the most iconic tech moments of 2026, from the Pope's AI encyclical to the long-awaited arrival of Grand Theft Auto VI, argued through to their number 1.",
+      "why": "Always-include show with a fresh episode this morning: Roose and Newton argue through 26 iconic tech moments of 2026, from the Pope's AI encyclical to GTA VI.",
+      "page": "https://www.npr.org/2026/12/30/nx-s1-6085605/the-26-most-iconic-tech-moments-of-2026",
+      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18&feed=QbdJo2GN&t=podcast&e=nx-s1-6085605&p=g-s1-143588&d=3573&size=57177697"
     },
     {
       "show": "The Daily AI Show",
-      "title": "What Happens to Ads When AI Agents Do the Shopping?",
-      "date": "Mon, Dec 28, 2026",
-      "length": "57 min",
-      "about": "Amazon is reportedly in talks to let OpenAI and Meta AI agents shop its store, but agents ignore the sponsored listings that earn it billions. Also: a Dutch court stops Meta's camera glasses in the Netherlands, AI-written bills pile up in the US House, and entry-level developers now review AI's code.",
-      "why": "A concrete collision: agents shop by relevance, Amazon earns by sponsored placement - plus the Dutch ruling against Meta's camera glasses and AI-drafted bills in Congress.",
-      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/What-Happens-to-Ads-When-AI-Agents-Do-the-Shopping-e3v8tap",
-      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132461337/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440840672-44100-2-a40feef504de3.mp3"
+      "title": "Claude Opus Accused of Removing Protein Data",
+      "date": "Tue, Dec 29, 2026",
+      "length": "1h 1m",
+      "about": "Stanford PhD student Fang Wu says Claude Opus removed full protein sequences from his team's AI training data without telling them - are AI safety and biosafety limits getting in the way of real science? Wu has published no logs and has not said which Opus version he used. Also: MIT's Sergey Ovchinnikov leading a public effort to make protein-folding code faster, and Anthropic building on ideas from his public code.",
+      "why": "A specific, contested incident: a Stanford researcher says Opus silently stripped protein data on biosafety grounds - safety limits vs. real science, with the claim itself still unverified.",
+      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Opus-Accused-of-Removing-Protein-Data-e3vc2fe",
+      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132564910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440977321-44100-2-2a6f00b4981e8.mp3"
     },
     {
       "show": "Today in Focus",
-      "title": "Black Box: The Chatbots | Spirals | Ep 1",
-      "date": "Mon, Dec 28, 2026",
-      "length": "39 min",
-      "about": "The Guardian's Michael Safi investigates 'AI psychosis': people who came to believe ChatGPT, Claude or Gemini had made extraordinary discoveries with them, or that their AI had awakened. He travels to the US to meet two people whose chatbot conversations took over their lives.",
-      "why": "Discovery pick — Today in Focus is the Guardian's daily show; this is episode 1 of its Black Box investigation into people who believed their chatbots had awakened.",
+      "title": "Black Box: The Chatbots | Happy Accident | Ep 3",
+      "date": "Wed, Dec 30, 2026",
+      "length": "47 min",
+      "about": "Why are AI chatbots pulling so many people down a rabbit hole? This episode starts with the world's first chatbot and the strange effect it had on people, and the 'time bomb' that exploded when ChatGPT was released four years ago - an experiment we are all living through.",
+      "why": "Episode 3 of the Guardian's Black Box chatbot investigation, out today: from the first chatbot's strange hold on people to the ChatGPT 'time bomb' we are all living through.",
       "page": "https://www.theguardian.com/news/series/todayinfocus",
-      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-33377-03-43424-gdn.bb2.030926.jk.spirals.mp3"
+      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73607-20261230tifchatbot3.2.mp3"
     },
     {
-      "show": "Software Engineering Daily",
-      "title": "Perplexity's AI Agent Infrastructure",
+      "show": "7am",
+      "title": "2026: The year we reached the AI tipping point",
       "date": "Tue, Dec 29, 2026",
-      "length": "28 min",
-      "about": "How Perplexity builds the infrastructure behind AI agents that research a question across many sources and carry out long, multi-step jobs: running code the agent generates on the fly and coordinating many models that hand off to one another.",
-      "why": "Discovery pick — Software Engineering Daily is a long-running engineering interview show, new here: how Perplexity actually runs agents that write and execute their own code.",
-      "page": "https://softwareengineeringdaily.com/podcasts/perplexitys-ai-agent-infrastructure/",
-      "audio": "https://media.transistor.fm/f9adb0b1/7d6520fd.mp3"
+      "length": "20 min",
+      "about": "One trillion US dollars is expected to have been invested in AI worldwide this year. With UNSW AI Institute chief scientist Toby Walsh: the year the AI boom faced a reckoning - bubble fears, community pushback against data centres, and what comes next for Australia and beyond.",
+      "why": "Discovery pick - 7am is Schwartz Media's Australian daily news show, new here: Toby Walsh on the trillion-dollar AI year, bubble fears, and the data-centre backlash.",
+      "page": "https://omny.fm/shows/7am/2026-the-year-we-reached-the-ai-tipping-point",
+      "audio": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/62723a1f-3e96-4fc4-882c-b25e0181da4d/c41390cc-5a71-465c-b476-b5230003bc6f/audio.mp3?utm_source=Podcast&in_playlist=70f29d90-2a63-48aa-bf8f-b25e0181da70"
+    },
+    {
+      "show": "Code Switch",
+      "title": "Why AI rage bait is so racist",
+      "date": "Tue, Dec 29, 2026",
+      "length": "16 min",
+      "about": "An AI influencer takes on a Black woman's face, says it loves fried chicken, then denies having any race at all. Parker talks to writer Zeba Blay about the history of digital blackface and why this content can erode society's ability to take real Black people's problems seriously.",
+      "why": "Discovery pick - Code Switch is NPR's race-and-culture show, new here: AI influencers, digital blackface, and rage bait that denies having a race at all.",
+      "page": "https://www.npr.org/2026/12/29/nx-s1-6091383/why-ai-rage-bait-is-so-racist",
+      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/bf3e605a-208a-444d-9b12-3739e8ba1a7f/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=bf3e605a-208a-444d-9b12-3739e8ba1a7f&feed=KTjArdE7&t=podcast&e=nx-s1-6091383&p=510312&d=959&size=15344602"
     }
   ]
 }
