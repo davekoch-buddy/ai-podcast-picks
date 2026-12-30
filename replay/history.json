@@ -1,0 +1,399 @@
+{
+  "days": [
+    {
+      "replayVersion": 1,
+      "date": "Wednesday, December 30, 2026",
+      "updated": "2026-12-30",
+      "episodes": [
+        {
+          "show": "Machine Gods",
+          "title": "The 26 most iconic tech moments of 2026",
+          "date": "Wed, Dec 30, 2026",
+          "length": "59 min",
+          "about": "Kevin Roose and Casey Newton's year-end list: their 26 picks for the most iconic tech moments of 2026, from the Pope's AI encyclical to the long-awaited arrival of Grand Theft Auto VI, argued through to their number 1.",
+          "why": "Always-include show with a fresh episode this morning: Roose and Newton argue through 26 iconic tech moments of 2026, from the Pope's AI encyclical to GTA VI.",
+          "page": "https://www.npr.org/2026/12/30/nx-s1-6085605/the-26-most-iconic-tech-moments-of-2026",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18&feed=QbdJo2GN&t=podcast&e=nx-s1-6085605&p=g-s1-143588&d=3573&size=57177697",
+          "categories": [
+            "AI"
+          ],
+          "id": "ccf3ec66-091c-4482-8fd4-eb802791b786",
+          "artwork": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1900x1900+739+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2Fe5%2F712c04934c329d882e1ffc3151d7%2F3bc988a6-4c61-4158-bad7-3345addd7ed1.jpg",
+          "durationSeconds": 3573
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Claude Opus Accused of Removing Protein Data",
+          "date": "Tue, Dec 29, 2026",
+          "length": "1h 1m",
+          "about": "Stanford PhD student Fang Wu says Claude Opus removed full protein sequences from his team's AI training data without telling them - are AI safety and biosafety limits getting in the way of real science? Wu has published no logs and has not said which Opus version he used. Also: MIT's Sergey Ovchinnikov leading a public effort to make protein-folding code faster, and Anthropic building on ideas from his public code.",
+          "why": "A specific, contested incident: a Stanford researcher says Opus silently stripped protein data on biosafety grounds - safety limits vs. real science, with the claim itself still unverified.",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Opus-Accused-of-Removing-Protein-Data-e3vc2fe",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132564910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440977321-44100-2-2a6f00b4981e8.mp3",
+          "categories": [
+            "AI"
+          ],
+          "id": "b3543304-ebb9-45a1-aafb-2f9ddbbb64d2",
+          "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/38673469/38673469-1691619044721-2151e7c2af16c.jpg",
+          "durationSeconds": 3646
+        },
+        {
+          "show": "Today in Focus",
+          "title": "Black Box: The Chatbots | Happy Accident | Ep 3",
+          "date": "Wed, Dec 30, 2026",
+          "length": "47 min",
+          "about": "Why are AI chatbots pulling so many people down a rabbit hole? This episode starts with the world's first chatbot and the strange effect it had on people, and the 'time bomb' that exploded when ChatGPT was released four years ago - an experiment we are all living through.",
+          "why": "Episode 3 of the Guardian's Black Box chatbot investigation, out today: from the first chatbot's strange hold on people to the ChatGPT 'time bomb' we are all living through.",
+          "page": "https://www.theguardian.com/news/series/todayinfocus",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73607-20261230tifchatbot3.2.mp3",
+          "categories": [
+            "AI"
+          ],
+          "id": "6b2cffb88f08d952c43dfb0c",
+          "artwork": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/2499.jpg?width=3000&height=3000&quality=75&fit=crop&s=636fe6f6029dc07528cd9b336c691542",
+          "durationSeconds": 2816
+        },
+        {
+          "show": "7am",
+          "title": "2026: The year we reached the AI tipping point",
+          "date": "Tue, Dec 29, 2026",
+          "length": "20 min",
+          "about": "One trillion US dollars is expected to have been invested in AI worldwide this year. With UNSW AI Institute chief scientist Toby Walsh: the year the AI boom faced a reckoning - bubble fears, community pushback against data centres, and what comes next for Australia and beyond.",
+          "why": "Discovery pick - 7am is Schwartz Media's Australian daily news show, new here: Toby Walsh on the trillion-dollar AI year, bubble fears, and the data-centre backlash.",
+          "page": "https://omny.fm/shows/7am/2026-the-year-we-reached-the-ai-tipping-point",
+          "audio": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/62723a1f-3e96-4fc4-882c-b25e0181da4d/c41390cc-5a71-465c-b476-b5230003bc6f/audio.mp3?utm_source=Podcast&in_playlist=70f29d90-2a63-48aa-bf8f-b25e0181da70",
+          "categories": [
+            "AI"
+          ],
+          "id": "c41390cc-5a71-465c-b476-b5230003bc6f",
+          "artwork": "https://www.omnycontent.com/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/62723a1f-3e96-4fc4-882c-b25e0181da4d/c41390cc-5a71-465c-b476-b5230003bc6f/image.jpg?t=1797466849&size=Large",
+          "durationSeconds": 1174
+        },
+        {
+          "show": "Code Switch",
+          "title": "Why AI rage bait is so racist",
+          "date": "Tue, Dec 29, 2026",
+          "length": "16 min",
+          "about": "An AI influencer takes on a Black woman's face, says it loves fried chicken, then denies having any race at all. Parker talks to writer Zeba Blay about the history of digital blackface and why this content can erode society's ability to take real Black people's problems seriously.",
+          "why": "Discovery pick - Code Switch is NPR's race-and-culture show, new here: AI influencers, digital blackface, and rage bait that denies having a race at all.",
+          "page": "https://www.npr.org/2026/12/29/nx-s1-6091383/why-ai-rage-bait-is-so-racist",
+          "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/bf3e605a-208a-444d-9b12-3739e8ba1a7f/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=bf3e605a-208a-444d-9b12-3739e8ba1a7f&feed=KTjArdE7&t=podcast&e=nx-s1-6091383&p=510312&d=959&size=15344602",
+          "categories": [
+            "AI"
+          ],
+          "id": "aa5f401f-5e84-4aa6-a1c8-61a77d63ff6c",
+          "artwork": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x3000+0+0/resize/3000/quality/66/format/jpg/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F00%2Fb8%2Fb6d4636842aa9874e1caadb56850%2F5f6608fc-57ba-46cb-8ffb-eede017a0a6e.jpg",
+          "durationSeconds": 959
+        },
+        {
+          "show": "99% Invisible",
+          "title": "The Day the Music Stopped",
+          "date": "Wed, Feb 8, 2023",
+          "length": "51 min",
+          "about": "In August 1942, America's musicians stopped recording. Union leader James Caesar Petrillo's ban — a fight over who gets paid when records, radio, and jukeboxes replace live players — silenced every recording studio in the country for more than two years. This episode, from Slate's One Year: 1942 and shared by 99% Invisible, tells how the big labels stockpiled songs and hired vocal choirs as workarounds, and how the ban accidentally opened the door for tiny new labels to record Charlie Parker, Dizzy Gillespie, and Thelonious Monk — and bebop was born.",
+          "why": "It's a gripping David-and-Goliath story told through music, with a real surprise at the end: a strike that changed what American music sounded like. It also explains how 'White Christmas' became the biggest-selling single of all time — a good stretch of highway will fly by.",
+          "page": "https://99percentinvisible.org/episode/524-one-year-the-day-the-music-stopped/",
+          "audio": "https://mgln.ai/e/2/dts.podtrac.com/redirect.mp3/stitcher.simplecastaudio.com/3bb687b0-04af-4257-90f1-39eef4e631b6/episodes/bf50159e-ab2e-47ce-9701-365b526b1024/audio/128/default.mp3?aid=rss_feed&awCollectionId=3bb687b0-04af-4257-90f1-39eef4e631b6&awEpisodeId=bf50159e-ab2e-47ce-9701-365b526b1024&feed=BqbsxVfO",
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true,
+          "id": "5fcc8f08-15a6-49c5-8e88-4ef39756d6a4",
+          "artwork": "https://image.simplecastcdn.com/images/8436e3c1-2479-4466-ac48-fa58259960bb/a6d5b177-ab5d-430d-b3f2-b393a09d8101/3000x3000/sxm-cover-99percentinvisible-r2025-3000x3000-final.jpg?aid=rss_feed",
+          "durationSeconds": 3058
+        },
+        {
+          "show": "Gastropod",
+          "title": "The Birth of Cool: How Refrigeration Changed Everything",
+          "date": "Tue, Jun 11, 2024",
+          "length": "49 min",
+          "about": "How humans learned to make cold: 4,000-year-old ice houses, Frederick Tudor's improbable plan to ship New England lake ice to the tropics, the lager brewers who bankrolled the first (occasionally exploding) refrigeration machines, and Mary 'Polly' Pennington, the chemist who made refrigerated food safe. Co-host Nicola Twilley tells stories from her book Frostbite, and the episode ends with a company trying to preserve fruit and vegetables with no cold at all.",
+          "why": "An inventor's quest and an underdog scientist in one episode, and it permanently changes how the whole car looks at the humble refrigerator.",
+          "page": "https://gastropod.com/the-birth-of-cool-how-refrigeration-changed-everything/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP3459876434.mp3?updated=1728068137",
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true,
+          "id": "f66fe72c-7f3e-11ee-a741-c7bddee1cad2",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f66fe72c-7f3e-11ee-a741-c7bddee1cad2/image/7adedda77609541a218d048c920dc8e5.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 2955
+        },
+        {
+          "show": "Gastropod",
+          "title": "Bringing Salmon Home: The Story of the World's Largest Dam Removal Project",
+          "date": "Mon, Nov 4, 2024",
+          "length": "59 min",
+          "about": "The Klamath River, on the California-Oregon border, was once one of America's great salmon rivers and the lifeblood of the Yurok, Karuk, and other tribes along it, until four hydroelectric dams helped collapse the salmon runs. This is the two-decade campaign to get the dams torn down — shareholder-meeting protests in Scotland and Omaha, courtroom science fights, and a negotiated surrender by the power company — ending with the river running free and scientists spotting the first salmon above the old dam site.",
+          "why": "A real David-and-Goliath fight with a happy ending, told by the people who won it, plus the amazing biology of how salmon smell their way home.",
+          "page": "https://gastropod.com/bringing-salmon-home-the-story-of-the-worlds-largest-dam-removal-project/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP6248043379.mp3?updated=1730764930",
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true,
+          "id": "f86b587c-7f3e-11ee-a741-fffd12bccc43",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f86b587c-7f3e-11ee-a741-fffd12bccc43/image/eb7bea120d8a21fb2a075deecf03db57.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3530
+        },
+        {
+          "show": "Twenty Thousand Hertz",
+          "title": "The Cyborg, The Scientist, and the Death of Silence",
+          "date": "Wed, Oct 28, 2020",
+          "length": "49 min",
+          "about": "Four stories about how differently people hear the world. NPR host Mary Louise Kelly explains what it's like to anchor a national news show with severe hearing loss. Neuroscientist Jim Hudspeth shows how 16,000 tiny hair cells amplify sound — and why birds can regrow theirs but we can't. Rebecca Knill, who calls herself a cyborg, describes her cochlear implant and why she loves switching it off. And host Dallas Taylor sits in an anechoic chamber, hears his own blood pumping, and tells the story of John Cage's 4'33\", the famous piece made of silence.",
+          "why": "After this one, everyone in the car starts noticing sounds they'd never paid attention to — it's a listening game disguised as an episode.",
+          "page": "https://www.20k.org/episodes/soundandsilence",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/dovetail.prxu.org/18144/390af7e0-f915-4f68-b769-2822b4974964/TTH3965307941.mp3",
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true,
+          "id": "e185973c-1491-11eb-8947-a33748413637",
+          "artwork": "https://f.prxu.org/18144/390af7e0-f915-4f68-b769-2822b4974964/images/1c0a58b4-efa0-485d-86fc-42087e8d4fd1/e0962bef53d1c6714acdd93db4b57c5b.jpg",
+          "durationSeconds": 2922
+        },
+        {
+          "show": "Darknet Diaries",
+          "title": "170: Phrack",
+          "date": "Tue, Feb 3, 2026",
+          "length": "45 min",
+          "about": "Phrack, founded in 1985, is the oldest and most prestigious underground hacker magazine in the world, written by and for the hacker underground. Jack Rhysider interviews the magazine's staff about running an anonymous, volunteer-run publication for forty years: the pseudonyms, the paranoia, and the prestige economy of a scene outsiders almost never see from inside.",
+          "why": "A direct line into a closed community in its own words. The people who run Phrack explain how trust, reputation, and anonymity actually work in the hacker underground Dave would otherwise only read about secondhand.",
+          "page": "https://darknetdiaries.com/episode/170/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/dovetail.prxu.org/7057/02c8d2f1-68db-4edf-9e73-ca6f9ea40b72/darknet-diaries-ep170-phrack.mp3",
+          "categories": [
+            "Subcultures"
+          ],
+          "id": "prx_7057_02c8d2f1-68db-4edf-9e73-ca6f9ea40b72",
+          "artwork": "https://f.prxu.org/7057/02c8d2f1-68db-4edf-9e73-ca6f9ea40b72/images/7959df2b-4a68-4512-b274-2c1c5742293f/blownaway.jpg",
+          "durationSeconds": 2701
+        },
+        {
+          "show": "Decoder Ring",
+          "title": "The Johnlock Conspiracy (Encore)",
+          "date": "Wed, Mar 25, 2026",
+          "length": "53 min",
+          "about": "A faction of BBC Sherlock fans became convinced the show was secretly building toward a romance between Holmes and Watson, and that the creators were hiding clues in plain sight. Willa Paskin traces how the Johnlock Conspiracy grew into an all-consuming belief system with its own scholars, evidence boards, and heretics, and what happened when the show ended without delivering.",
+          "why": "A fandom that behaved like a secret society. Decoder Ring talks to the believers at the center of it and shows how an insular community builds, and then defends, a shared reality.",
+          "page": "https://shows.acast.com/decoder-ring/episodes/the-johnlock-conspiracy-encore",
+          "audio": "https://sphinx.acast.com/p/open/s/696572d375c092ac4e159c27/e/69c2f90f7878605e11ff1ed3/media.mp3",
+          "categories": [
+            "Subcultures"
+          ],
+          "id": "69c2f90f7878605e11ff1ed3",
+          "artwork": "https://assets.pippa.io/shows/696572d375c092ac4e159c27/1774385309593-f84f35b8-07cb-4021-9cea-806e85a77484.jpeg",
+          "durationSeconds": 3192
+        },
+        {
+          "show": "Articles of Interest",
+          "title": "The Corduroy Appreciation Club",
+          "date": "Wed, Aug 30, 2023",
+          "length": "52 min",
+          "about": "The Corduroy Appreciation Club is a real society devoted to corduroy, complete with rituals, traditions, and members who treat the fabric with mock-serious reverence; its meetings fall on 11/11, the date that most resembles corduroy's wales. Avery Trufelman goes inside the club's ceremonies and unlikely history to understand why a cloth lends itself to ritual.",
+          "why": "Dave's brief in miniature: a fraternal-style secret society hiding in plain sight, taken seriously and affectionately, with the members themselves explaining their rites.",
+          "page": "https://articlesofinterest.substack.com/p/the-corduroy-appreciation-club",
+          "audio": "https://dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/pscrb.fm/rss/p/dovetail.prxu.org/187/b809ed20-035d-430b-b31c-dcc272404827/CORD_A.mp3",
+          "categories": [
+            "Subcultures"
+          ],
+          "id": "prx_187_b809ed20-035d-430b-b31c-dcc272404827",
+          "artwork": "https://f.prxu.org/187/b809ed20-035d-430b-b31c-dcc272404827/images/c7bfef33-a3e4-4f9e-b54b-91d3785b2e67/Articles_of_Interest.png",
+          "durationSeconds": 3136
+        },
+        {
+          "show": "A Little Bit Culty",
+          "title": "The Cult on Cape Cod",
+          "date": "Mon, Dec 21, 2026",
+          "length": "1h 3m",
+          "about": "Bonnie Zampino spent her teen years inside the Community of Jesus, an insular religious community in Orleans, Massachusetts, that hid in plain sight on Cape Cod. She describes its 'light groups,' confession sessions where members surrounded and shamed one another, children separated from parents, and what it finally took to get out.",
+          "why": "An ex-member's first-person account of a high-control group most people drove past for decades without knowing it existed. Exactly the kind of closed world this category is for.",
+          "page": "https://shows.acast.com/albc/episodes/the-cult-on-cape-cod",
+          "audio": "https://sphinx.acast.com/p/open/s/6ae8baec375d48fb430b9032/e/6b24073b0a77e9842b11417e/media.mp3",
+          "categories": [
+            "Subcultures"
+          ],
+          "id": "6b24073b0a77e9842b11417e",
+          "artwork": "https://assets.pippa.io/shows/6ae8baec375d48fb430b9032/1797637660261-9d3ea95c-9478-4544-8452-0883f9582238.jpeg",
+          "durationSeconds": 3772
+        },
+        {
+          "show": "Endless Thread",
+          "title": "Murder, it wrote: Spilling the tea on a cozy mystery community",
+          "date": "Fri, Nov 20, 2026",
+          "length": "44 min",
+          "about": "A fight over who controls an online community devoted to cozy mysteries, the gentle crime subgenre, turns into a midnight power struggle over moderation, authorship, and what the community is even for. WBUR's Endless Thread reports from inside the r/CozyMystery world, where the stakes are low and the passions are anything but.",
+          "why": "A reported, interview-driven look at how a tiny hobbyist community governs itself, schisms, and fights over its own identity. Subculture politics at their most relatable.",
+          "page": "https://www.wbur.org/endlessthread/2026/11/20/cozy-mystery-ai-creativity",
+          "audio": "https://mgln.ai/e/29/pscrb.fm/rss/p/prfx.byspotify.com/e/traffic.megaphone.fm/BUR2331973355.mp3",
+          "categories": [
+            "Subcultures"
+          ],
+          "id": "9ba80bed-3e85-4e11-a7f3-6931f29dd5df",
+          "artwork": "https://media.wbur.org/wp/2026/11/AP23241363628390-1.jpg",
+          "durationSeconds": 2657
+        },
+        {
+          "show": "30 for 30 Podcasts",
+          "title": "The Longest Game",
+          "date": "Tue, Aug 23, 2022",
+          "length": "44 min",
+          "about": "In April 1981, the Triple-A Pawtucket Red Sox and Rochester Red Wings played a game that refused to end: 32 innings through a freezing night before it was suspended, then a single 33rd inning two months later. Produced with Radio Diaries, the story is told by the men who were there, including young Wade Boggs and Cal Ripken Jr., and Dave Koza, the career minor leaguer who drove in the winning run.",
+          "why": "The definitive telling of the longest game in professional baseball history, built from the players' own voices — and it is really about the journeymen, not the two future Hall of Famers passing through.",
+          "page": "https://30for30podcasts.com/episodes/the-longest-game/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/ESP2448871199.mp3?updated=1751398283",
+          "categories": [
+            "Baseball"
+          ],
+          "id": "1e45baa2-2251-11ed-a655-676d2204d40b",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/1e45baa2-2251-11ed-a655-676d2204d40b/image/793375f290a649819bddeae43b754530.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 2650
+        },
+        {
+          "show": "The Edge: Houston Astros",
+          "title": "Ep 1: Bang Bang",
+          "date": "Wed, Oct 7, 2020",
+          "length": "46 min",
+          "about": "In 2014, Sports Illustrated writer Ben Reiter predicted on the magazine's cover that the Houston Astros — then the worst team in baseball — would win the 2017 World Series. They did, making him 'Astrodamus' and his book Astroball a bestseller. This opener of a six-part documentary series begins his reckoning with the one thing he never saw: the sign-stealing scheme underneath the championship.",
+          "why": "Reiter is not a detached narrator; he is a character in a story he got wrong, which gives this scandal investigation a personal stake most true-crime sports series never have.",
+          "page": "",
+          "audio": "https://pdst.fm/e/serve.castfire.com/audio/8348338/8348338_2026-04-29-170438.192.mp3?rssID=6305",
+          "categories": [
+            "Baseball"
+          ],
+          "id": "76fd4b50-04e0-11eb-9db7-37c8e5678aa8",
+          "artwork": "https://images.castfire.com/image/661/0/0/0/0-8382830.jpg",
+          "durationSeconds": 2751
+        },
+        {
+          "show": "Black Diamonds",
+          "title": "Sam Allen and Pedro Sierra | Former Negro Leaguers Tell Their Stories",
+          "date": "Thu, Aug 3, 2023",
+          "length": "30 min",
+          "about": "Recorded live at All-Star Week in Seattle, two of the last surviving Negro Leaguers — Sam Allen of the Memphis Red Sox and Cuban pitcher Pedro Sierra — tell their own stories to host Bob Kendrick: endless bus rides and segregated road trips, a skinny young Henry Aaron with the Indianapolis Clowns, and what Jackie Robinson's 1947 debut meant to the men still playing behind the color line.",
+          "why": "First-person oral history from men who actually played in the Negro Leagues is disappearing fast. This is primary-source storytelling, not a retelling.",
+          "page": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/sxm.simplecastaudio.com/a536a996-2396-461e-88e2-d900887a62af/episodes/0227c727-ab22-4a54-9456-925e0e5c31f3/audio/128/default.mp3?aid=rss_feed&awCollectionId=a536a996-2396-461e-88e2-d900887a62af&awEpisodeId=0227c727-ab22-4a54-9456-925e0e5c31f3&feed=oVajcZNE",
+          "categories": [
+            "Baseball"
+          ],
+          "id": "c9ce5257-1045-49ae-8d51-84220d5404f3",
+          "artwork": "https://image.simplecastcdn.com/images/ef454f2b-c8fe-45f2-83cb-be15c591ee8f/e6d2d951-e21a-4664-a302-af2b3c3b2ac6/3000x3000/sam-and-pedro.jpg?aid=rss_feed",
+          "durationSeconds": 1811
+        },
+        {
+          "show": "The Dollop",
+          "title": "519 - Satchel Paige and Trujillo",
+          "date": "Tue, Feb 8, 2022",
+          "length": "1h 47m",
+          "about": "In 1937, Dominican dictator Rafael Trujillo decided the capital's baseball team had to win its championship, so his agents lured Satchel Paige to the Caribbean — and Paige recruited a dream team of Negro League and Cuban stars, Josh Gibson among them. Dave Anthony and Gareth Reynolds tell the story of a pennant race played under armed guard, where everyone understood that losing could be dangerous.",
+          "why": "One of the great stranger-than-fiction stories in baseball: Paige at his peak, barnstorming inside a dictatorship that treated a pennant as propaganda. It is also one of The Dollop's best-researched episodes — with the show's usual profanity throughout.",
+          "page": "https://omny.fm/shows/the-dollop-with-dave-anthony-and-gareth-reynolds/519-satchel-paige-and-trujillo",
+          "audio": "https://pscrb.fm/rss/p/mgln.ai/e/18/claritaspod.com/measure/rss.art19.com/episodes/fce85cfa-92d0-4e5b-8e3c-9452c5085b43.mp3?rss_browser=BAhJIgljdXJsBjoGRVQ%3D--435795d5c850773aaa4739d968bd77a1dfd6f301",
+          "categories": [
+            "Baseball"
+          ],
+          "id": "f13b8173-47aa-4e72-9a10-ae3600748ebd",
+          "artwork": "https://content.production.cdn.art19.com/images/bb/63/7b/b8/bb637bb8-6c39-4671-a224-f5f4095f259d/6602927679b0227271058e79e82deece0f84dd5798bf695940e2fc0e91c7470ee172466430d0540a65d7745c3a1d21640b6f42ac993bec56990a4b99e937af41.jpeg",
+          "durationSeconds": 6390
+        },
+        {
+          "show": "The Memory Palace",
+          "title": "A Brief Eulogy for a Minor League Baseball Team",
+          "date": "Wed, Jul 22, 2020",
+          "length": "13 min",
+          "about": "Nate DiMeo's short, lyrical farewell to a minor league baseball team — and to everything a small ballpark holds for a town: the cheap seats, the between-inning rituals, the summers measured in home stands. Released in July 2020, with the minor league season cancelled and dozens of farm teams facing elimination, it plays as an elegy for an entire layer of American baseball.",
+          "why": "Thirteen minutes, no interviews and no statistics — just evidence that the smallest corners of the sport carry some of its biggest feelings.",
+          "page": "https://thememorypalace.us/a-brief-eulogy-for-a-minor-league-baseball-team/",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/dovetail.prxu.org/3/a6b50151-c413-44d0-8541-51937606d825/episode_167_gain.mp3",
+          "categories": [
+            "Baseball"
+          ],
+          "id": "prx_3_a6b50151-c413-44d0-8541-51937606d825",
+          "artwork": "https://f.prxu.org/thememorypalace/images/478ae493-5fe4-445f-9317-2f315d081b91/The_Memory_Palace.png",
+          "durationSeconds": 779
+        },
+        {
+          "show": "The Rest Is History",
+          "title": "282: Morocco: The Rif War",
+          "date": "Wed, Dec 14, 2022",
+          "length": "57 min",
+          "about": "Tom Holland and Dominic Sandbrook tell the story of the Rif War (1921-1926), when Abd el-Krim's Rif tribes routed a Spanish army at Annual and built the Republic of the Rif in Morocco's northern mountains, holding off both Spain and France while a young Francisco Franco rose through the Spanish ranks. A brutal colonial war that became a rehearsal for the Spanish Civil War.",
+          "why": "Morocco as the main character: a 1920s independence struggle against two European empires, with a hero (Abd el-Krim), named battles and places Max can put straight onto a presentation timeline.",
+          "page": "",
+          "audio": "https://pdst.fm/e/mgln.ai/e/1252/traffic.megaphone.fm/GLT7389759975.mp3?updated=1777394239",
+          "categories": [
+            "Morocco"
+          ],
+          "id": "639768f577b60500107a7f41",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/0be83e5c-2426-11ee-88f1-ab111cc6cb41/image/show-cover.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3394
+        },
+        {
+          "show": "In Our Time",
+          "title": "The Almoravid Empire",
+          "date": "Thu, May 3, 2018",
+          "length": "49 min",
+          "about": "Melvyn Bragg and three historians discuss the Almoravids, an Amazigh (Berber) movement from the Sahara who founded Marrakesh around 1070, built an empire across Morocco and the western Maghreb, and crossed into Spain to rule much of Al-Andalus - before being overthrown by the Almohads from the Atlas Mountains.",
+          "why": "The founding story of Marrakesh and of Morocco's first great empire, explained clearly by specialists - ideal raw material for the history and Amazigh sections of the presentation.",
+          "page": "http://www.bbc.co.uk/programmes/b0b0lzk7",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p066397b.mp3",
+          "categories": [
+            "Morocco"
+          ],
+          "id": "urn:bbc:podcast:b0b0lzk7",
+          "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg",
+          "durationSeconds": 2966
+        },
+        {
+          "show": "You're Dead to Me",
+          "title": "Ibn Battuta",
+          "date": "Fri, Sep 2, 2022",
+          "length": "56 min",
+          "about": "Greg Jenner, historian Amira Bennison and comedian Nabil Abdulrashid follow Ibn Battuta, who set out from Tangier in 1325 aged about 21 and spent nearly 30 years travelling some 73,000 miles through Africa, the Middle East, India and beyond, then dictated one of the world's most famous travel books back home in Morocco.",
+          "why": "The most fun route into Morocco's most famous son: a Tangier-born traveller who covered more ground than Marco Polo, in a funny, fact-checked BBC format a 12-year-old can quote from.",
+          "page": "http://www.bbc.co.uk/programmes/p0cxvmk1",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/http/vpid/p0cxx0x1.mp3",
+          "categories": [
+            "Morocco"
+          ],
+          "id": "urn:bbc:podcast:p0cxvmk1",
+          "artwork": "https://ichef.bbci.co.uk/images/ic/3000x3000/p0nr577g.jpg",
+          "durationSeconds": 3342
+        },
+        {
+          "show": "Not Just the Tudors",
+          "title": "Elizabeth I & the Sultan of Morocco",
+          "date": "Mon, Dec 9, 2024",
+          "length": "43 min",
+          "about": "Professor Suzannah Lipscomb and Dr Samia Errazzouki explore the unlikely alliance between Elizabeth I of England and Sultan Ahmad al-Mansur of Morocco: ambassadors and letters between the two courts, a trade in Moroccan sugar that changed English tastes, and a never-carried-out plan to conquer Spain together.",
+          "why": "A surprising Morocco-Europe connection full of vivid, presentable details - sugar, gold and a secret plan against Spain - that shows Morocco as a major power in its own right, not a backdrop.",
+          "page": "https://shows.acast.com/not-just-the-tudors/episodes/elizabeth-i-the-sultan-of-morocco",
+          "audio": "https://sphinx.acast.com/p/acast/s/not-just-the-tudors/e/6751abf9d5df6960af3c9109/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=4sQquaGJneqFNfPdvzzZVkMYGnuH7XP6tLNIiqRPYBk",
+          "categories": [
+            "Morocco"
+          ],
+          "id": "6751abf9d5df6960af3c9109",
+          "artwork": "https://assets.pippa.io/shows/6215f9a84b795aae5cfd3b57/1796984402802-4c2ec04a-1493-4e01-9b4e-2027928fe6f4.jpeg",
+          "durationSeconds": 2589
+        },
+        {
+          "show": "American History Hit",
+          "title": "America's War Against Pirates",
+          "date": "Thu, May 21, 2026",
+          "length": "54 min",
+          "about": "Naval Academy historian Dr Abby Mullen explains how the young United States confronted the Barbary States of North Africa in the First Barbary War (1801-1805) - the world of Mediterranean trade, tribute and corsairs in which Morocco, the first country to recognise American independence in 1777, was a key player, and how the conflict helped turn a fragile republic into a naval power.",
+          "why": "The Morocco-America link: Morocco recognised the United States before anyone else, and this episode explains the Barbary world that made that friendship matter - a strong opening hook for an American classroom.",
+          "page": "https://shows.acast.com/american-history-hit/episodes/americas-war-against-pirates",
+          "audio": "https://sphinx.acast.com/p/open/s/62c7fb2a7acf3900129dffa7/e/6a0c8625b23d275dcea2ef92/media.mp3?tk=eyJ0ayI6ImRlZmF1bHQiLCJhZHMiOnRydWUsInNwb25zIjp0cnVlLCJzdGF0dXMiOiJwdWJsaWMifQ==&sig=IlpSRc1GfR0sMjeMXtErHPqqCyqkciNv20ooEVHBo-c",
+          "categories": [
+            "Morocco"
+          ],
+          "id": "6a0c8625b23d275dcea2ef92",
+          "artwork": "https://assets.pippa.io/shows/62c7fb2a7acf3900129dffa7/1661247079759-503f1e36920dca9c172c0eb16bbdc624.jpeg",
+          "durationSeconds": 3213
+        }
+      ]
+    }
+  ]
+}
