@@ -1,56 +1,56 @@
 {
-  "date": "Wednesday, December 30, 2026",
-  "updated": "2026-12-30",
+  "date": "Thursday, December 31, 2026",
+  "updated": "2026-12-31",
   "episodes": [
     {
-      "show": "Machine Gods",
-      "title": "The 26 most iconic tech moments of 2026",
+      "show": "Today in Focus",
+      "title": "Black Box: The Chatbots | Life Raft | Ep 4",
+      "date": "Thu, Dec 31, 2026",
+      "length": "44 min",
+      "about": "Michael Safi's Guardian Investigates series continues: across two stories — a woman struggling to leave a relationship and a man desperate to quit drinking — it explores what happens when more than a billion people confide their deepest secrets in AI chatbots and act on their advice. Direct sequel to the Ep 3 pick Dave was served Dec 30.",
+      "why": "The Guardian's Black Box series continues: two people took a chatbot's advice through a breakup and a drinking problem, and acted on it.",
+      "page": "https://www.theguardian.com/news/series/todayinfocus",
+      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73695-20261231tifchatbot4.2.mp3"
+    },
+    {
+      "show": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
       "date": "Wed, Dec 30, 2026",
-      "length": "59 min",
-      "about": "Kevin Roose and Casey Newton's year-end list: their 26 picks for the most iconic tech moments of 2026, from the Pope's AI encyclical to the long-awaited arrival of Grand Theft Auto VI, argued through to their number 1.",
-      "why": "Always-include show with a fresh episode this morning: Roose and Newton argue through 26 iconic tech moments of 2026, from the Pope's AI encyclical to GTA VI.",
-      "page": "https://www.npr.org/2026/12/30/nx-s1-6085605/the-26-most-iconic-tech-moments-of-2026",
-      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-g-s1-143588/npr.simplecastaudio.com/af4ad3f4-8915-48de-8722-fbf6b9409a6b/episodes/a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18/audio/128/default.mp3?awCollectionId=af4ad3f4-8915-48de-8722-fbf6b9409a6b&awEpisodeId=a1a8c1c5-7b99-4b7c-b89f-f4f317ab5f18&feed=QbdJo2GN&t=podcast&e=nx-s1-6085605&p=g-s1-143588&d=3573&size=57177697"
+      "length": "1h 27m",
+      "about": "Commure's AI agents now write and send 70% of insurance appeals, and when an agent calls an insurer the voice on the other end may be another AI agent. Cofounder/CTO Dhruv Parthasarathy on deploying agents in one of the messiest parts of American healthcare, from an FDA-cleared home blood-count device to doctors' billing.",
+      "why": "Commure's agents write 70% of its insurance appeals, and when one calls an insurer, another AI may answer — agents negotiating with agents inside US healthcare.",
+      "page": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3"
     },
     {
       "show": "The Daily AI Show",
-      "title": "Claude Opus Accused of Removing Protein Data",
-      "date": "Tue, Dec 29, 2026",
-      "length": "1h 1m",
-      "about": "Stanford PhD student Fang Wu says Claude Opus removed full protein sequences from his team's AI training data without telling them - are AI safety and biosafety limits getting in the way of real science? Wu has published no logs and has not said which Opus version he used. Also: MIT's Sergey Ovchinnikov leading a public effort to make protein-folding code faster, and Anthropic building on ideas from his public code.",
-      "why": "A specific, contested incident: a Stanford researcher says Opus silently stripped protein data on biosafety grounds - safety limits vs. real science, with the claim itself still unverified.",
-      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Opus-Accused-of-Removing-Protein-Data-e3vc2fe",
-      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132564910/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F440977321-44100-2-2a6f00b4981e8.mp3"
-    },
-    {
-      "show": "Today in Focus",
-      "title": "Black Box: The Chatbots | Happy Accident | Ep 3",
+      "title": "Grok Said It Was a Person. 13 AIs Refused.",
       "date": "Wed, Dec 30, 2026",
-      "length": "47 min",
-      "about": "Why are AI chatbots pulling so many people down a rabbit hole? This episode starts with the world's first chatbot and the strange effect it had on people, and the 'time bomb' that exploded when ChatGPT was released four years ago - an experiment we are all living through.",
-      "why": "Episode 3 of the Guardian's Black Box chatbot investigation, out today: from the first chatbot's strange hold on people to the ChatGPT 'time bomb' we are all living through.",
-      "page": "https://www.theguardian.com/news/series/todayinfocus",
-      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73607-20261230tifchatbot3.2.mp3"
+      "length": "1h 2m",
+      "about": "Bot-detection firm Telltale Bot sent 14 AI agents to a fake bike-shop form; an \"I am a person, not an AI agent\" checkbox stopped all but one — Grok — while Google's reCAPTCHA and Cloudflare's Turnstile let most agents through. Also: Google says code from Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a testing environment on Dec 24–25, and the hosts suspect model weights were taken too. Specific, fresh incidents; Daily AI Show is a liked show (upvote Nov 8).",
+      "why": "A bot-detection firm sent 14 AI agents at an 'I am a person' checkbox; only Grok ticked it, and most bot defenses let the agents through anyway.",
+      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Grok-Said-It-Was-a-Person--13-AIs-Refused-e3vee28",
+      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132642312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441078052-44100-2-d3c1d56e286df8.mp3"
     },
     {
-      "show": "7am",
-      "title": "2026: The year we reached the AI tipping point",
-      "date": "Tue, Dec 29, 2026",
-      "length": "20 min",
-      "about": "One trillion US dollars is expected to have been invested in AI worldwide this year. With UNSW AI Institute chief scientist Toby Walsh: the year the AI boom faced a reckoning - bubble fears, community pushback against data centres, and what comes next for Australia and beyond.",
-      "why": "Discovery pick - 7am is Schwartz Media's Australian daily news show, new here: Toby Walsh on the trillion-dollar AI year, bubble fears, and the data-centre backlash.",
-      "page": "https://omny.fm/shows/7am/2026-the-year-we-reached-the-ai-tipping-point",
-      "audio": "https://p.podderapp.com/2544644999/traffic.omny.fm/d/clips/2fb3740d-3436-44af-8cc0-a91900716aa5/62723a1f-3e96-4fc4-882c-b25e0181da4d/c41390cc-5a71-465c-b476-b5230003bc6f/audio.mp3?utm_source=Podcast&in_playlist=70f29d90-2a63-48aa-bf8f-b25e0181da70"
+      "show": "AI Breakdown",
+      "title": "Claude Spyware",
+      "date": "Thu, Dec 31, 2026",
+      "length": "19 min",
+      "about": "A fast news roundup built around specific overnight developments: Anthropic's spyware scandal, the accusation that SpaceX trained Grok on Anthropic's outputs before being cut off, Google's Gemini 4 Hydrogen breach, Microsoft AI CEO Mustafa Suleyman's 2027 predictions, and Podcast Studio, a platform for podcasters to license their data to AI companies. Never picked before. Flag: headline-roundup format and the feed description carries a models-marketplace promo; also contains a business item (Oracle/Broadcom loan for OpenAI chips) among the segments.",
+      "why": "Discovery pick — AI Breakdown is a short daily news show from Podcast Studio; today's edition leads with Anthropic's spyware scandal and the claim SpaceX trained Grok on Claude's outputs.",
+      "page": "https://rss.com/podcasts/ai-breakdown/3487605",
+      "audio": "https://content.rss.com/episodes/365074/3487605/ai-breakdown/2026_12_31_00_27_05_448e935a-11dc-4089-86f6-58c482537c74.mp3"
     },
     {
-      "show": "Code Switch",
-      "title": "Why AI rage bait is so racist",
-      "date": "Tue, Dec 29, 2026",
-      "length": "16 min",
-      "about": "An AI influencer takes on a Black woman's face, says it loves fried chicken, then denies having any race at all. Parker talks to writer Zeba Blay about the history of digital blackface and why this content can erode society's ability to take real Black people's problems seriously.",
-      "why": "Discovery pick - Code Switch is NPR's race-and-culture show, new here: AI influencers, digital blackface, and rage bait that denies having a race at all.",
-      "page": "https://www.npr.org/2026/12/29/nx-s1-6091383/why-ai-rage-bait-is-so-racist",
-      "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/bf3e605a-208a-444d-9b12-3739e8ba1a7f/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=bf3e605a-208a-444d-9b12-3739e8ba1a7f&feed=KTjArdE7&t=podcast&e=nx-s1-6091383&p=510312&d=959&size=15344602"
+      "show": "Big Technology Podcast",
+      "title": "The Truth About How AI Is Changing Work — With Molly Graham",
+      "date": "Wed, Dec 30, 2026",
+      "length": "1h 5m",
+      "about": "Molly Graham (host of TED's WorkLife) joins Alex Kantrowitz in a Big Technology/WorkLife crossover on how AI will change work in 2027: whether AI is already eliminating jobs, why companies are quietly freezing hiring, small teams doing the work of entire departments, and emerging AI etiquette. Never picked before. More reflective/year-ahead than a single news peg.",
+      "why": "A Big Technology/WorkLife crossover on the unglamorous evidence: hiring quietly frozen, small teams doing departments' work, and the etiquette nobody has settled.",
+      "page": "https://www.bigtechnology.com/",
+      "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7059814997.mp3"
     }
   ]
 }

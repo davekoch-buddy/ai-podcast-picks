@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Thursday, December 31, 2026",
+      "updated": "2026-12-31",
+      "episodes": [
+        {
+          "show": "Today in Focus",
+          "title": "Black Box: The Chatbots | Life Raft | Ep 4",
+          "date": "Thu, Dec 31, 2026",
+          "length": "44 min",
+          "page": "https://www.theguardian.com/news/series/todayinfocus",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73695-20261231tifchatbot4.2.mp3"
+        },
+        {
+          "show": "Latent Space",
+          "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 27m",
+          "page": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Grok Said It Was a Person. 13 AIs Refused.",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 2m",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Grok-Said-It-Was-a-Person--13-AIs-Refused-e3vee28",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132642312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441078052-44100-2-d3c1d56e286df8.mp3"
+        },
+        {
+          "show": "AI Breakdown",
+          "title": "Claude Spyware",
+          "date": "Thu, Dec 31, 2026",
+          "length": "19 min",
+          "page": "https://rss.com/podcasts/ai-breakdown/3487605",
+          "audio": "https://content.rss.com/episodes/365074/3487605/ai-breakdown/2026_12_31_00_27_05_448e935a-11dc-4089-86f6-58c482537c74.mp3"
+        },
+        {
+          "show": "Big Technology Podcast",
+          "title": "The Truth About How AI Is Changing Work — With Molly Graham",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 5m",
+          "page": "https://www.bigtechnology.com/",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7059814997.mp3"
+        }
+      ]
+    },
+    {
       "date": "Wednesday, December 30, 2026",
       "updated": "2026-12-30",
       "episodes": [

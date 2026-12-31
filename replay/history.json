@@ -2,6 +2,418 @@
   "days": [
     {
       "replayVersion": 1,
+      "date": "Thursday, December 31, 2026",
+      "updated": "2026-12-31",
+      "episodes": [
+        {
+          "show": "Today in Focus",
+          "title": "Black Box: The Chatbots | Life Raft | Ep 4",
+          "date": "Thu, Dec 31, 2026",
+          "length": "44 min",
+          "about": "Michael Safi's Guardian Investigates series continues: across two stories — a woman struggling to leave a relationship and a man desperate to quit drinking — it explores what happens when more than a billion people confide their deepest secrets in AI chatbots and act on their advice. Direct sequel to the Ep 3 pick Dave was served Dec 30.",
+          "why": "The Guardian's Black Box series continues: two people took a chatbot's advice through a breakup and a drinking problem, and acted on it.",
+          "page": "https://www.theguardian.com/news/series/todayinfocus",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73695-20261231tifchatbot4.2.mp3",
+          "id": "6b2d00848f08270e46c673fa",
+          "artwork": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/2499.jpg?width=3000&height=3000&quality=75&fit=crop&s=636fe6f6029dc07528cd9b336c691542",
+          "durationSeconds": 2645,
+          "categories": [
+            "AI"
+          ]
+        },
+        {
+          "show": "Latent Space",
+          "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 27m",
+          "about": "Commure's AI agents now write and send 70% of insurance appeals, and when an agent calls an insurer the voice on the other end may be another AI agent. Cofounder/CTO Dhruv Parthasarathy on deploying agents in one of the messiest parts of American healthcare, from an FDA-cleared home blood-count device to doctors' billing.",
+          "why": "Commure's agents write 70% of its insurance appeals, and when one calls an insurer, another AI may answer — agents negotiating with agents inside US healthcare.",
+          "page": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+          "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3",
+          "id": "01a2c8ba-140d-756e-863e-f0afc52d3bed",
+          "artwork": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,quality=80/uploads/asset/file/a39f55c0-2743-41dc-9f0a-2d417b2f3b81/ChatGPT_Image_Dec_30__2026__04_09_31_PM.jpg?t=1798670123",
+          "durationSeconds": 5202,
+          "categories": [
+            "AI"
+          ]
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Grok Said It Was a Person. 13 AIs Refused.",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 2m",
+          "about": "Bot-detection firm Telltale Bot sent 14 AI agents to a fake bike-shop form; an \"I am a person, not an AI agent\" checkbox stopped all but one — Grok — while Google's reCAPTCHA and Cloudflare's Turnstile let most agents through. Also: Google says code from Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a testing environment on Dec 24–25, and the hosts suspect model weights were taken too. Specific, fresh incidents; Daily AI Show is a liked show (upvote Nov 8).",
+          "why": "A bot-detection firm sent 14 AI agents at an 'I am a person' checkbox; only Grok ticked it, and most bot defenses let the agents through anyway.",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Grok-Said-It-Was-a-Person--13-AIs-Refused-e3vee28",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132642312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441078052-44100-2-d3c1d56e286df8.mp3",
+          "id": "ab961996-b67a-442f-84dd-3f16510aa3ad",
+          "artwork": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/38673469/38673469-1691619044721-2151e7c2af16c.jpg",
+          "durationSeconds": 3740,
+          "categories": [
+            "AI"
+          ]
+        },
+        {
+          "show": "AI Breakdown",
+          "title": "Claude Spyware",
+          "date": "Thu, Dec 31, 2026",
+          "length": "19 min",
+          "about": "A fast news roundup built around specific overnight developments: Anthropic's spyware scandal, the accusation that SpaceX trained Grok on Anthropic's outputs before being cut off, Google's Gemini 4 Hydrogen breach, Microsoft AI CEO Mustafa Suleyman's 2027 predictions, and Podcast Studio, a platform for podcasters to license their data to AI companies. Never picked before. Flag: headline-roundup format and the feed description carries a models-marketplace promo; also contains a business item (Oracle/Broadcom loan for OpenAI chips) among the segments.",
+          "why": "Discovery pick — AI Breakdown is a short daily news show from Podcast Studio; today's edition leads with Anthropic's spyware scandal and the claim SpaceX trained Grok on Claude's outputs.",
+          "page": "https://rss.com/podcasts/ai-breakdown/3487605",
+          "audio": "https://content.rss.com/episodes/365074/3487605/ai-breakdown/2026_12_31_00_27_05_448e935a-11dc-4089-86f6-58c482537c74.mp3",
+          "id": "podcaststudio-edda9965-55da-4a31-92fd-208668adde75",
+          "artwork": "https://media.rss.com/ai-breakdown/20260109_060113_394c7e7c6f2268ddbc019b9dada66031.png",
+          "durationSeconds": 1160,
+          "categories": [
+            "AI"
+          ]
+        },
+        {
+          "show": "Big Technology Podcast",
+          "title": "The Truth About How AI Is Changing Work — With Molly Graham",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 5m",
+          "about": "Molly Graham (host of TED's WorkLife) joins Alex Kantrowitz in a Big Technology/WorkLife crossover on how AI will change work in 2027: whether AI is already eliminating jobs, why companies are quietly freezing hiring, small teams doing the work of entire departments, and emerging AI etiquette. Never picked before. More reflective/year-ahead than a single news peg.",
+          "why": "A Big Technology/WorkLife crossover on the unglamorous evidence: hiring quietly frozen, small teams doing departments' work, and the etiquette nobody has settled.",
+          "page": "https://www.bigtechnology.com/",
+          "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7059814997.mp3",
+          "id": "257fedd2-fd5e-11f1-a3f1-3786ec04d719",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/257fedd2-fd5e-11f1-a3f1-3786ec04d719/image/3cb18795e1fa0455a3a0274981edd388.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3925,
+          "categories": [
+            "AI"
+          ]
+        },
+        {
+          "show": "Gastropod",
+          "title": "OXO, Cuisinart, and Julia Child: The Secret (Accessible) History Behind Your Kitchen",
+          "date": "Tue, Feb 10, 2026",
+          "length": "51 min",
+          "about": "Since the mid-1900s, disabled cooks, researchers, and designers have been quietly remaking the kitchen — and everybody else's kitchen got better too. A blind chef who won MasterChef, a cookbook author rebuilding his cooking life with an Instant Pot, Betty Crocker's talking cookbooks for blind homemakers, Julia Child volunteering as a test subject, and the arthritis-friendly peeler that became the OXO Good Grips in everyone's drawer.",
+          "why": "The peelers and food processors in your own kitchen drawer were designed for disabled cooks first — and the blind MasterChef winner's story alone is worth the drive.",
+          "page": "https://gastropod.com/oxo-cuisinart-and-julia-child-the-secret-accessible-history-behind-your-kitchen/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP7393025462.mp3?updated=1770675296",
+          "id": "5aee21f2-ba64-11f0-8bbb-4388da873673",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/5aee21f2-ba64-11f0-8bbb-4388da873673/image/3f0034650e90edd45b7b997c98431b7d.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3072,
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true
+        },
+        {
+          "show": "Gastropod",
+          "title": "The Curiously Strong Story of Mint",
+          "date": "Tue, Dec 3, 2024",
+          "length": "47 min",
+          "about": "Three American \"Peppermint Kings\" got rich on a plant that tricks your mouth into feeling cold. How peppermint was stolen out of England, peddled door to door by essence sellers who also spread abolitionist politics, branded by a marketer who put Prince Albert's face on the bottle, and turned into Life Savers, Altoids, Doublemint gum, and the candy cane — plus the 2002 discovery of the cold receptors that explain the tingle.",
+          "why": "A stolen plant, three peppermint kings, and the science of why mint feels cold — after this, a candy cane is never just a candy cane.",
+          "page": "https://gastropod.com/the-curiously-strong-story-of-mint/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP3337550911.mp3?updated=1733254031",
+          "id": "f8d31426-7f3e-11ee-a741-e3eb03028e0a",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/f8d31426-7f3e-11ee-a741-e3eb03028e0a/image/28c80ffe39b1a61736660fb078a11e87.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 2830,
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true
+        },
+        {
+          "show": "Gastropod",
+          "title": "Rice, Rice Baby",
+          "date": "Tue, Dec 5, 2023",
+          "length": "52 min",
+          "about": "Rice feeds more than half the world, and this is its whole story: paddies that breathe underwater, ducks that weed and fertilize the fields, rice as currency in Japan, \"scuba rice\" bred to hold its breath through a two-week flood, a Japanese-American family that lost its California farm to wartime internment and rebuilt it into America's sushi rice, and Black farmers in Louisiana and Mississippi reclaiming West African rice traditions with a low-water method that cuts methane.",
+          "why": "Ducks weeding flooded fields, rice that holds its breath underwater for two weeks, and a family that rebuilt a stolen farm — the grain on your plate has an epic past.",
+          "page": "https://gastropod.com/rice-rice-baby/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP4270779064.mp3?updated=1701900630",
+          "id": "e8f76150-5fa1-11ed-977c-6bd2493031a0",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/e8f76150-5fa1-11ed-977c-6bd2493031a0/image/02c907.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3107,
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true
+        },
+        {
+          "show": "Gastropod",
+          "title": "The Magic Cube",
+          "date": "Tue, Nov 24, 2020",
+          "length": "49 min",
+          "about": "The bouillon cube — Maggi, Knorr, Oxo, Bovril, Marmite — started as a German chemist's beef tea for a sick girl, became a factory gloop made from South American cattle raised for leather, and was exposed as basically pure flavor when dogs fed only the extract starved. Then it conquered the world anyway: Nigerian stews, Mexican meatballs, Senegalese wrestling sponsors, and the mystery of umami, the taste scientists only officially recognized in 1990.",
+          "why": "A tiny foil cube with a huge story — a chemist's failed health food that accidentally became the secret flavor in half the world's home cooking.",
+          "page": "https://gastropod.com/the-magic-cube/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP7364284670.mp3?updated=1639428298",
+          "id": "827bfe07-a170-4387-a786-ac7d01497bcb",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/9cd3e3c4-e320-11eb-b59f-df6f896f2c22/image/image.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 2955,
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true
+        },
+        {
+          "show": "Gastropod",
+          "title": "That Old Chestnut: A Nutty Tale, of Love, Loss, and Reconnection",
+          "date": "Tue, Nov 8, 2022",
+          "length": "51 min",
+          "about": "A hundred years ago the American chestnut was \"America's perfect tree\" — 100-foot giants whose nuts fed bears, turkeys, Appalachian families, and street-corner roasters every fall. Then a fungus arrived on imported Japanese trees and killed an estimated four to five billion of them. Scientists are now fighting back three ways at once — a virus that attacks the blight, old-fashioned cross-breeding (Dolly Parton's uncle is on the case), and a wheat gene — while a Virginia farm family grows hybrid chestnuts good enough to start a revival at the farmers market.",
+          "why": "Four billion trees vanished within living memory, and scientists are racing to bring one species back — plus the most addictive harvest gadget you've ever heard.",
+          "page": "https://gastropod.com/that-old-chestnut-a-nutty-tale-of-love-loss-and-reconnection/",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/traffic.megaphone.fm/VMP2388052299.mp3?updated=1667942971",
+          "id": "9f4e4710-59e6-11ec-8e8a-43c0bcbd734c",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/9f4e4710-59e6-11ec-8e8a-43c0bcbd734c/image/146336.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3067,
+          "categories": [
+            "Road Trip"
+          ],
+          "familyReviewed": true
+        },
+        {
+          "show": "Trust Me: Cults, Extreme Belief, and Manipulation",
+          "title": "REWIND: Spencer Schneider - Sharon Gans, School, & a Manhattan Cult Story",
+          "date": "Wed, Dec 2, 2026",
+          "length": "57 min",
+          "about": "Lawyer Spencer Schneider, author of Manhattan Cult Story, describes joining Sharon Gans's secretive group 'School' - esoteric philosophy up front, strict social rules, financial and psychological abuse behind it - and finally leaving.",
+          "why": "A Manhattan philosophy 'school' with Fight Club-style secrecy, told by a member who stayed for years before leaving.",
+          "page": "https://omny.fm/shows/trust-me-cults-extreme-belief-and-manipulation/rewind-spencer-schneider-sharon-gans-school-a-manhattan-cult-story",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f804eed6-dd2f-4bf9-ba37-b2de011a8b27/7bf37fde-85d4-4454-8888-b50b0186e5d5/audio.mp3?utm_source=Podcast&in_playlist=462fb424-93c4-4e4b-8e00-b2de011a8b44",
+          "id": "7bf37fde-85d4-4454-8888-b50b0186e5d5",
+          "artwork": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f804eed6-dd2f-4bf9-ba37-b2de011a8b27/462fb424-93c4-4e4b-8e00-b2de011a8b44/image.jpg?t=1749574865&size=Large",
+          "durationSeconds": 3393,
+          "categories": [
+            "Subcultures"
+          ]
+        },
+        {
+          "show": "Trust Me: Cults, Extreme Belief, and Manipulation",
+          "title": "Theo Pratt - Blue Dresses, Smacking Ladies, and an Isolated Compound: Surviving Gloriavale",
+          "date": "Wed, Dec 17, 2025",
+          "length": "1 hr 15 min",
+          "about": "Theo Pratt was raised in Gloriavale, an isolated Christian commune in rural New Zealand where members got new names, women wore identical dresses and head coverings, and children were not taught the real days of the week; she wrote Unveiled about surviving and leaving it.",
+          "why": "Raised inside Gloriavale's isolated New Zealand commune - identical dresses, renamed members, controlled days - and got out.",
+          "page": "https://omny.fm/shows/trust-me-cults-extreme-belief-and-manipulation/theo-pratt-blue-dresses-smacking-ladies-and-an-isolated-compound-surviving-gloriavale",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/f804eed6-dd2f-4bf9-ba37-b2de011a8b27/3bb2e324-9e13-436b-bd23-b3b0017b44de/audio.mp3?utm_source=Podcast&in_playlist=462fb424-93c4-4e4b-8e00-b2de011a8b44",
+          "id": "3bb2e324-9e13-436b-bd23-b3b0017b44de",
+          "artwork": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/f804eed6-dd2f-4bf9-ba37-b2de011a8b27/462fb424-93c4-4e4b-8e00-b2de011a8b44/image.jpg?t=1749574865&size=Large",
+          "durationSeconds": 4472,
+          "categories": [
+            "Subcultures"
+          ]
+        },
+        {
+          "show": "Sounds Like A Cult",
+          "title": "The Cult of Synanon (Part 1 & 2)",
+          "date": "Tue, Dec 29, 2026",
+          "length": "1 hr 39 min",
+          "about": "Host Amanda Montell's father Craig spent years inside Synanon, the late-1950s drug-rehab program that hardened into a paranoid 1970s compound; this combined re-release of Parts 1 and 2 is the show's origin story, told by a man who lived it.",
+          "why": "A host's own father recounts Synanon's slide from drug rehab to a paranoid 1970s compound, head-shaving and all.",
+          "page": "",
+          "audio": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/433/claritaspod.com/measure/tracking.swap.fm/track/3d6CsTAfO3grx1dlSbW7/traffic.megaphone.fm/STU4553962584.mp3",
+          "id": "4356e3e2-a65c-11f0-8615-bfab56883685",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/03799cba-bf30-11ef-bf8e-e3714d41411a/image/84740d29e7e25c2fce41d454386990be.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 5922,
+          "categories": [
+            "Subcultures"
+          ]
+        },
+        {
+          "show": "Was I in a Cult?",
+          "title": "Swartzentruber Amish — PT1: \"Promoted to Housework",
+          "date": "Mon, May 11, 2026",
+          "length": "1 hr 3 min",
+          "about": "Guest Lizzie grew up in the Swartzentruber Amish, one of the strictest Amish sects in the US - no electricity and a far more restrictive, dangerous reality than the butter-churning pastoral image; Part 1 of her exit story.",
+          "why": "Life inside the strictest Amish sect - no electricity, strict rules - from a woman raised in it, Part 1.",
+          "page": "https://7312cc2f-ddff-4f00-991d-1e5d92a01d67.libsyn.com/swartzentruber-amish-pt1-promoted-to-housework",
+          "audio": "https://dts.podtrac.com/redirect.mp3/prfx.byspotify.com/e/pscrb.fm/rss/p/traffic.libsyn.com/secure/7312cc2f-ddff-4f00-991d-1e5d92a01d67/WIIAC_Lizzie_1_D3.mp3?dest-id=5388935",
+          "id": "501e88a7-2cc5-4d15-8966-c29034975881",
+          "artwork": "https://static.libsyn.com/p/assets/5/1/8/9/5189e8bfd72e1ad816c3140a3186d450/WIIAC_Libsyn_LOGO.jpg",
+          "durationSeconds": 3753,
+          "categories": [
+            "Subcultures"
+          ]
+        },
+        {
+          "show": "Sidedoor",
+          "title": "Writing on the Wall",
+          "date": "Wed, Apr 30, 2025",
+          "length": "38 min",
+          "about": "Smithsonian's Sidedoor follows DC muralist MISS CHELOVE (Cita Sadeli), who found her tribe through wildstyle graffiti lettering and now turns public walls into layered, personal statements; curators and fellow writers explain graffiti's place in the city's culture.",
+          "why": "DC muralist MISS CHELOVE explains how graffiti lettering found her a tribe and became her public art.",
+          "page": "https://play.prx.org/listen?ge=prx_69_1bca371a-472f-4482-8434-92120f294e91&uf=http%3A%2F%2Ffeeds.si.edu%2FSmithsonianSidedoor",
+          "audio": "https://dts.podtrac.com/redirect.mp3/tracking.swap.fm/track/sblTq32fyWAjsHzze2LG/pscrb.fm/rss/p/dovetail.prxu.org/69/1bca371a-472f-4482-8434-92120f294e91/MissChelove_Seg1.mp3",
+          "id": "prx_69_1bca371a-472f-4482-8434-92120f294e91",
+          "artwork": "https://f.prxu.org/sidedoor/1bca371a-472f-4482-8434-92120f294e91/images/3a6e4980-e868-4b51-8e0a-ed75ce3b2cda/s11e16-square.jpg",
+          "durationSeconds": 2256,
+          "categories": [
+            "Subcultures"
+          ]
+        },
+        {
+          "show": "30 for 30 Podcasts",
+          "title": "S4, E5: RICKEY WON'T QUIT",
+          "date": "Tue, Nov 13, 2018",
+          "length": "47 min",
+          "about": "At 46, Rickey Henderson refused to walk away from baseball, chasing roster spots long after the majors were done with him; narrated by Clinton Yates and produced by Pineapple Street Media.",
+          "why": "At 46, Rickey Henderson was still hustling for one more roster spot - a legend who would not quit.",
+          "page": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/ESP1766658829.mp3?updated=1751396467",
+          "id": "http://www.espn.com/espnradio/podcast?id=25264016",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/5d7d7e80-5fdf-11ea-9cb6-d35079938f3e/image/83dc70002920014e14c767d01f6323ee.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 2799,
+          "categories": [
+            "Baseball"
+          ]
+        },
+        {
+          "show": "30 for 30 Podcasts",
+          "title": "S2, E3: THE LIGHTS OF WRIGLEYVILLE",
+          "date": "Tue, Nov 28, 2017",
+          "length": "53 min",
+          "about": "When the Tribune Company bought the Cubs in 1981, it wanted night baseball at Wrigley Field; Wrigleyville residents organized and fought the lights for years. Produced by Long Haul Productions, narrated by former Cubs PA announcer Wayne Messmer.",
+          "why": "Wrigleyville residents fought the Cubs for years over a single change: lights for night games at Wrigley.",
+          "page": "",
+          "audio": "https://www.podtrac.com/pts/redirect.mp3/traffic.megaphone.fm/ESP1784068225.mp3?updated=1751395430",
+          "id": "http://www.espn.com/espnradio/podcast?id=21593856",
+          "artwork": "https://megaphone-images.spotifycdn.com/podcasts/5d7d7e80-5fdf-11ea-9cb6-d35079938f3e/image/83dc70002920014e14c767d01f6323ee.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+          "durationSeconds": 3196,
+          "categories": [
+            "Baseball"
+          ]
+        },
+        {
+          "show": "Black Diamonds",
+          "title": "Don Newcombe | Trailblazer, Pioneer and The First Black Ace",
+          "date": "Tue, Dec 31, 2024",
+          "length": "58 min",
+          "about": "Bob Kendrick of the Negro Leagues Baseball Museum tells Don Newcombe's story, with Newcombe himself in an NLBM interview: New Jersey beginnings, joining the Negro Leagues as a teenager, and becoming the first Black ace and a Rookie of the Year with the Dodgers.",
+          "why": "Don Newcombe in his own words - Negro Leagues teenager to the Dodgers' first Black ace.",
+          "page": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/sxm.simplecastaudio.com/a536a996-2396-461e-88e2-d900887a62af/episodes/a8696a0e-cd8b-4996-8127-dc552c5326e8/audio/128/default.mp3?aid=rss_feed&awCollectionId=a536a996-2396-461e-88e2-d900887a62af&awEpisodeId=a8696a0e-cd8b-4996-8127-dc552c5326e8&feed=oVajcZNE",
+          "id": "254bd05c-a9b0-4904-afd0-33db739a1491",
+          "artwork": "https://image.simplecastcdn.com/images/ef454f2b-c8fe-45f2-83cb-be15c591ee8f/95d74f1a-f2ee-4efe-87bb-ea7a6c71ad96/3000x3000/black-diamonds-1920x1920-bug.jpg?aid=rss_feed",
+          "durationSeconds": 3479,
+          "categories": [
+            "Baseball"
+          ]
+        },
+        {
+          "show": "Black Diamonds",
+          "title": "The Vision of Bill Veeck",
+          "date": "Mon, Dec 23, 2024",
+          "length": "59 min",
+          "about": "Owner Bill Veeck integrated the American League by buying Larry Doby's contract from Effa Manley's Newark Eagles, later brought an aging Satchel Paige to the majors, and ran ballparks as showmanship; Kendrick traces Veeck's deep ties to the Negro Leagues.",
+          "why": "Veeck integrated the American League, signed Doby and an aging Satchel Paige, and sold tickets like a showman.",
+          "page": "",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pscrb.fm/rss/p/sxm.simplecastaudio.com/a536a996-2396-461e-88e2-d900887a62af/episodes/6b2a3986-c3ab-41d3-9abf-cd9588ab948f/audio/128/default.mp3?aid=rss_feed&awCollectionId=a536a996-2396-461e-88e2-d900887a62af&awEpisodeId=6b2a3986-c3ab-41d3-9abf-cd9588ab948f&feed=oVajcZNE",
+          "id": "b856cb48-e394-490d-b5d9-9bcd8d2ab393",
+          "artwork": "https://image.simplecastcdn.com/images/ef454f2b-c8fe-45f2-83cb-be15c591ee8f/95d74f1a-f2ee-4efe-87bb-ea7a6c71ad96/3000x3000/black-diamonds-1920x1920-bug.jpg?aid=rss_feed",
+          "durationSeconds": 3530,
+          "categories": [
+            "Baseball"
+          ]
+        },
+        {
+          "show": "The Dollop with Dave Anthony and Gareth Reynolds",
+          "title": "637 - Curt Flood",
+          "date": "Tue, Jun 11, 2024",
+          "length": "1 hr 26 min",
+          "about": "The Dollop's Dave Anthony reads Gareth Reynolds the story of Cardinals outfielder Curt Flood, who refused a trade to Philadelphia, challenged baseball's reserve clause in court, lost, and sacrificed his career - paving the way for free agency.",
+          "why": "Curt Flood refused a trade, sued baseball, lost his career - and made free agency possible for everyone after him.",
+          "page": "https://omny.fm/shows/the-dollop-with-dave-anthony-and-gareth-reynolds/637-curt-flood",
+          "audio": "https://pscrb.fm/rss/p/mgln.ai/e/18/claritaspod.com/measure/rss.art19.com/episodes/0f5497f2-6451-4f70-b625-014f7cf0946b.mp3?rss_browser=BAhJIgxNb3ppbGxhBjoGRVQ%3D--4f04cd103bfdd3e94cbbb356ead53321a4d63e94",
+          "id": "accd9297-5073-478b-aeb3-b18c00778c6b",
+          "artwork": "https://content.production.cdn.art19.com/images/41/33/3c/de/41333cde-6b2a-4fa6-a19c-d62404f12d1a/2cb39bbe82e1502461243081feb9123cf80ad7f8aad8a8bcef23195e3886ded78b640d8f63aae3b56bdeeb92103b3c36bd1eae3daa5c00f0e258e1bc9dcb9e16.jpeg",
+          "durationSeconds": 5133,
+          "categories": [
+            "Baseball"
+          ]
+        },
+        {
+          "show": "Stuff You Missed in History Class",
+          "title": "Sayyida al-Hurra, Moroccan Queen",
+          "date": "Mon, Aug 17, 2026",
+          "length": "36 min",
+          "about": "European accounts call Sayyida al-Hurra a pirate; she was in fact the 16th-century ruler of Tetouan and queen of a Moroccan sultanate, a political leader who controlled Mediterranean shipping from her city-state.",
+          "why": "Tetouan's 16th-century queen is routinely mislabeled a pirate - she actually ran a city-state and dealt with sultans as an equal.",
+          "page": "https://omny.fm/shows/stuff-you-missed-in-history-class/sayyida-al-hurra-moroccan-queen",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/987ca9c7-7e7c-451a-98bf-b4a5016146b6/audio.mp3?utm_source=Podcast&in_playlist=fb626e1f-112c-4246-a40d-ae2701747e7d",
+          "id": "987ca9c7-7e7c-451a-98bf-b4a5016146b6",
+          "artwork": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/image.jpg?t=1749829805&size=Large",
+          "durationSeconds": 2189,
+          "categories": [
+            "Morocco"
+          ]
+        },
+        {
+          "show": "Stuff You Missed in History Class",
+          "title": "Estevanico, aka Mustapha al-Azemmour",
+          "date": "Mon, Aug 18, 2025",
+          "length": "43 min",
+          "about": "Estevanico (Mustapha al-Azemmour), a Moroccan enslaved and taken to the Americas, became translator and guide for Spanish expeditions and in 1539 was probably the first outsider of any race to enter what is now Arizona and New Mexico.",
+          "why": "A Moroccan from Azemmour, enslaved and shipped across the Atlantic, became the guide who entered Arizona in 1539.",
+          "page": "https://omny.fm/shows/stuff-you-missed-in-history-class/estevanico-aka-mustapha-al-azemmour",
+          "audio": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/c17ce8a5-fa84-42f9-b5c0-b33d0026c28a/audio.mp3?utm_source=Podcast&in_playlist=fb626e1f-112c-4246-a40d-ae2701747e7d",
+          "id": "c17ce8a5-fa84-42f9-b5c0-b33d0026c28a",
+          "artwork": "https://www.omnycontent.com/d/programs/e73c998e-6e60-432f-8610-ae210140c5b1/cfb428ef-eafc-44d0-9d09-ae2701747e6f/image.jpg?t=1749829805&size=Large",
+          "durationSeconds": 2561,
+          "categories": [
+            "Morocco"
+          ]
+        },
+        {
+          "show": "Afropop Worldwide",
+          "title": "Spiritual Journeys: Traveling Spirit Masters, The Gnawa of Morocco",
+          "date": "Thu, Dec 7, 2023",
+          "length": "59 min",
+          "about": "Gnawa musicians hold a revered place in Moroccan society as spiritual healers whose music and movement treat the sick; descended from West Africans brought north as slaves, they are now celebrated at an Essaouira festival drawing some 400,000 fans and collaborate with jazz artists worldwide.",
+          "why": "Gnawa maâlems explain music as healing - a tradition carried from West Africa to Essaouira's huge festival.",
+          "page": "https://soundcloud.com/afropop-worldwide/spiritual-journeys-traveling-spirit-masters-the-gnawa-of-morocco",
+          "audio": "https://feeds.soundcloud.com/stream/1683151647-afropop-worldwide-spiritual-journeys-traveling-spirit-masters-the-gnawa-of-morocco.mp3",
+          "id": "tag:soundcloud,2010:tracks/1683151647",
+          "artwork": "https://i1.sndcdn.com/artworks-HZeGryJrWydcyzEr-pP10qg-t3000x3000.jpg",
+          "durationSeconds": 3544,
+          "categories": [
+            "Morocco"
+          ]
+        },
+        {
+          "show": "Kerning Cultures",
+          "title": "Found Sound",
+          "date": "Fri, Apr 23, 2021",
+          "length": "47 min",
+          "about": "Two lost-music stories; in the first, a record producer unearths a Moroccan masterpiece in a dusty Casablanca electronics shop and spends years on the complicated mission of finding out what happened to the artist behind it.",
+          "why": "A producer finds a lost Moroccan record in a Casablanca electronics shop and spends years tracking down its maker.",
+          "page": "https://kerningcultures.com/kerningcultures",
+          "audio": "https://sphinx.acast.com/p/open/s/647e1597fd4cb90011c317b1/e/b78e7588-ea64-4deb-bdfc-ad1300a8d811/media.mp3",
+          "id": "b78e7588-ea64-4deb-bdfc-ad1300a8d811",
+          "artwork": "https://assets.pippa.io/shows/647e1597fd4cb90011c317b1/647e159f524ab900119d12f8.jpg",
+          "durationSeconds": 2839,
+          "categories": [
+            "Morocco"
+          ]
+        },
+        {
+          "show": "In Our Time",
+          "title": "The Barbary Corsairs",
+          "date": "Thu, Dec 7, 2023",
+          "length": "53 min",
+          "about": "Melvyn Bragg and guests discuss the North African privateers of Algiers, Tunis, Tripoli and Salé in Morocco, who for centuries were a source of pride and wealth in their home ports while seizing European ships and coastal towns.",
+          "why": "Bragg's panel on the corsairs of Salé and the North African ports - wealth and pride at home, terror on European coasts.",
+          "page": "http://www.bbc.co.uk/programmes/m001s5ds",
+          "audio": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss/proto/https/vpid/p0grh5md.mp3",
+          "id": "urn:bbc:podcast:m001s5ds",
+          "artwork": "http://ichef.bbci.co.uk/images/ic/3000x3000/p0p8dsw0.jpg",
+          "durationSeconds": 3179,
+          "categories": [
+            "Morocco"
+          ]
+        }
+      ]
+    },
+    {
+      "replayVersion": 1,
       "date": "Wednesday, December 30, 2026",
       "updated": "2026-12-30",
       "episodes": [
