@@ -1,6 +1,52 @@
 {
   "days": [
     {
+      "date": "Friday, January 1, 2027",
+      "updated": "2027-01-01",
+      "episodes": [
+        {
+          "show": "Hard Fork",
+          "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+          "date": "Fri, Jan 1, 2027",
+          "length": "56 min",
+          "page": "https://www.nytimes.com/column/hard-fork",
+          "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/5f205eaa-25f6-468c-8aa7-95faab94a231/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=5f205eaa-25f6-468c-8aa7-95faab94a231&feed=6HKOhNgS"
+        },
+        {
+          "show": "Today in Focus",
+          "title": "Black Box: The Chatbots | The Line | Ep 5",
+          "date": "Fri, Jan 1, 2027",
+          "length": "48 min",
+          "page": "https://www.theguardian.com/news/series/todayinfocus",
+          "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73773-20270101tifchatbot5.2.mp3"
+        },
+        {
+          "show": "The Daily AI Show",
+          "title": "Claude Fixed Brian's PC. Does It Matter If It Was Scanning Too?",
+          "date": "Thu, Dec 31, 2026",
+          "length": "1h 13m",
+          "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Fixed-Brians-PC--Does-It-Matter-If-It-Was-Scanning-Too-e3vh1va",
+          "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132728234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441192652-44100-2-01d82c9330f9.mp3"
+        },
+        {
+          "show": "The AI Daily Brief",
+          "title": "15 AI Ideas That Will Define 2027",
+          "date": "Thu, Dec 31, 2026",
+          "length": "26 min",
+          "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf",
+          "audio": "https://anchor.fm/s/f7cac464/podcast/play/132722671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441185238-44100-2-f22b9a2523d828.mp3"
+        },
+        {
+          "show": "WorkLife with Adam Grant",
+          "title": "Who can you trust on AI? with Big Technology Podcast host Alex Kantrowitz",
+          "date": "Wed, Dec 30, 2026",
+          "length": "1h 5m",
+          "page": "http://ted.com/podcasts",
+          "audio": "https://sphinx.acast.com/p/open/s/67585d9cc705e441796ddaf6/e/6b2587237a69a9a3f69cd1e6/media.mp3"
+        }
+      ]
+    },
+    {
       "date": "Thursday, December 31, 2026",
       "updated": "2026-12-31",
       "episodes": [

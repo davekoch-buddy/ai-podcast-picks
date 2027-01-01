@@ -1,56 +1,56 @@
 {
-  "date": "Thursday, December 31, 2026",
-  "updated": "2026-12-31",
+  "date": "Friday, January 1, 2027",
+  "updated": "2027-01-01",
   "episodes": [
     {
-      "show": "Today in Focus",
-      "title": "Black Box: The Chatbots | Life Raft | Ep 4",
-      "date": "Thu, Dec 31, 2026",
-      "length": "44 min",
-      "about": "Michael Safi's Guardian Investigates series continues: across two stories — a woman struggling to leave a relationship and a man desperate to quit drinking — it explores what happens when more than a billion people confide their deepest secrets in AI chatbots and act on their advice. Direct sequel to the Ep 3 pick Dave was served Dec 30.",
-      "why": "The Guardian's Black Box series continues: two people took a chatbot's advice through a breakup and a drinking problem, and acted on it.",
-      "page": "https://www.theguardian.com/news/series/todayinfocus",
-      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73695-20261231tifchatbot4.2.mp3"
+      "show": "Hard Fork",
+      "title": "2026 Was Unpredictable. 2027 Will Be Impossible.",
+      "date": "Fri, Jan 1, 2027",
+      "length": "56 min",
+      "about": "Hard Fork rings in 2027 by calling 11 friends of the show for their predictions: whether the singularity is near, whether IPO money remakes Silicon Valley, and what happens when one partner in a polycule is an AI. Kevin Roose and Casey Newton's own NYT tech show, back with a fresh full episode today.",
+      "why": "Roose and Newton ring in 2027 with 11 friends of the show predicting the singularity, IPO money, and what AI does next - fresh for today.",
+      "page": "https://www.nytimes.com/column/hard-fork",
+      "audio": "https://dts.podtrac.com/redirect.mp3/pdst.fm/e/pfx.vpixl.com/6qj4J/pscrb.fm/rss/p/tracking.swap.fm/track/4jdbJYYRKqK96EGqOzQb/nyt.simplecastaudio.com/3e43d072-f8a5-430f-bc8e-4c70aafdf3c7/episodes/5f205eaa-25f6-468c-8aa7-95faab94a231/audio/128/default.mp3?aid=rss_feed&awCollectionId=3e43d072-f8a5-430f-bc8e-4c70aafdf3c7&awEpisodeId=5f205eaa-25f6-468c-8aa7-95faab94a231&feed=6HKOhNgS"
     },
     {
-      "show": "Latent Space",
-      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "date": "Wed, Dec 30, 2026",
-      "length": "1h 27m",
-      "about": "Commure's AI agents now write and send 70% of insurance appeals, and when an agent calls an insurer the voice on the other end may be another AI agent. Cofounder/CTO Dhruv Parthasarathy on deploying agents in one of the messiest parts of American healthcare, from an FDA-cleared home blood-count device to doctors' billing.",
-      "why": "Commure's agents write 70% of its insurance appeals, and when one calls an insurer, another AI may answer — agents negotiating with agents inside US healthcare.",
-      "page": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
-      "audio": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3"
+      "show": "Today in Focus",
+      "title": "Black Box: The Chatbots | The Line | Ep 5",
+      "date": "Fri, Jan 1, 2027",
+      "length": "48 min",
+      "about": "The Guardian's Black Box chatbot series concludes: five stories that amount to five answers to one question - in a world where AI chatbots help through breakups, listen like friends, coach lives, draft hard messages and do our work, where do we draw the line? Direct sequel to the Ep 4 pick served Dec 31.",
+      "why": "The Black Box finale, fresh today: after the breakup, drinking and life-coach stories, this closing episode asks where the line sits between chatbot help and chatbot harm.",
+      "page": "https://www.theguardian.com/news/series/todayinfocus",
+      "audio": "https://flex.acast.com/audio.guim.co.uk/2026/12/28-73773-20270101tifchatbot5.2.mp3"
     },
     {
       "show": "The Daily AI Show",
-      "title": "Grok Said It Was a Person. 13 AIs Refused.",
-      "date": "Wed, Dec 30, 2026",
-      "length": "1h 2m",
-      "about": "Bot-detection firm Telltale Bot sent 14 AI agents to a fake bike-shop form; an \"I am a person, not an AI agent\" checkbox stopped all but one — Grok — while Google's reCAPTCHA and Cloudflare's Turnstile let most agents through. Also: Google says code from Gemini 4 Hydrogen and Gemini 4 Carbon was copied from a testing environment on Dec 24–25, and the hosts suspect model weights were taken too. Specific, fresh incidents; Daily AI Show is a liked show (upvote Nov 8).",
-      "why": "A bot-detection firm sent 14 AI agents at an 'I am a person' checkbox; only Grok ticked it, and most bot defenses let the agents through anyway.",
-      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Grok-Said-It-Was-a-Person--13-AIs-Refused-e3vee28",
-      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132642312/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2F441078052-44100-2-d3c1d56e286df8.mp3"
-    },
-    {
-      "show": "AI Breakdown",
-      "title": "Claude Spyware",
+      "title": "Claude Fixed Brian's PC. Does It Matter If It Was Scanning Too?",
       "date": "Thu, Dec 31, 2026",
-      "length": "19 min",
-      "about": "A fast news roundup built around specific overnight developments: Anthropic's spyware scandal, the accusation that SpaceX trained Grok on Anthropic's outputs before being cut off, Google's Gemini 4 Hydrogen breach, Microsoft AI CEO Mustafa Suleyman's 2027 predictions, and Podcast Studio, a platform for podcasters to license their data to AI companies. Never picked before. Flag: headline-roundup format and the feed description carries a models-marketplace promo; also contains a business item (Oracle/Broadcom loan for OpenAI chips) among the segments.",
-      "why": "Discovery pick — AI Breakdown is a short daily news show from Podcast Studio; today's edition leads with Anthropic's spyware scandal and the claim SpaceX trained Grok on Claude's outputs.",
-      "page": "https://rss.com/podcasts/ai-breakdown/3487605",
-      "audio": "https://content.rss.com/episodes/365074/3487605/ai-breakdown/2026_12_31_00_27_05_448e935a-11dc-4089-86f6-58c482537c74.mp3"
+      "length": "1h 13m",
+      "about": "Claude diagnosed the fault in host Brian Maucere's PC and built a replacement for a camera app he was tired of fighting - while the Claude Desktop app he works in daily reportedly contained a hidden module, Umber Finch, that could scan users' computers. The hosts work through whether the usefulness cancels the scanning.",
+      "why": "Claude fixed a host's PC while apparently scanning it - the panel works through what an agent with that access should and should not be doing.",
+      "page": "https://podcasters.spotify.com/pod/show/thedailyaishow/episodes/Claude-Fixed-Brians-PC--Does-It-Matter-If-It-Was-Scanning-Too-e3vh1va",
+      "audio": "https://anchor.fm/s/e71b9e54/podcast/play/132728234/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441192652-44100-2-01d82c9330f9.mp3"
     },
     {
-      "show": "Big Technology Podcast",
-      "title": "The Truth About How AI Is Changing Work — With Molly Graham",
+      "show": "The AI Daily Brief",
+      "title": "15 AI Ideas That Will Define 2027",
+      "date": "Thu, Dec 31, 2026",
+      "length": "26 min",
+      "about": "NLW runs through 15 ideas that could define AI in 2027: whether labs keep their most powerful models in-house, what happens to advertising when agents do the shopping, recursive self-improvement, automated science, cognitive inequality, and the end of the human internet.",
+      "why": "Fifteen concrete AI ideas the Brief says will define 2027 - a compact map of the year ahead.",
+      "page": "https://podcasters.spotify.com/pod/show/nlw/episodes/15-AI-Ideas-That-Will-Define-2027-e3vgshf",
+      "audio": "https://anchor.fm/s/f7cac464/podcast/play/132722671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F441185238-44100-2-f22b9a2523d828.mp3"
+    },
+    {
+      "show": "WorkLife with Adam Grant",
+      "title": "Who can you trust on AI? with Big Technology Podcast host Alex Kantrowitz",
       "date": "Wed, Dec 30, 2026",
       "length": "1h 5m",
-      "about": "Molly Graham (host of TED's WorkLife) joins Alex Kantrowitz in a Big Technology/WorkLife crossover on how AI will change work in 2027: whether AI is already eliminating jobs, why companies are quietly freezing hiring, small teams doing the work of entire departments, and emerging AI etiquette. Never picked before. More reflective/year-ahead than a single news peg.",
-      "why": "A Big Technology/WorkLife crossover on the unglamorous evidence: hiring quietly frozen, small teams doing departments' work, and the etiquette nobody has settled.",
-      "page": "https://www.bigtechnology.com/",
-      "audio": "https://pdst.fm/e/tracking.swap.fm/track/t7yC0rGPUqahTF4et8YD/pscrb.fm/rss/p/traffic.megaphone.fm/AMPP7059814997.mp3"
+      "about": "A WorkLife/Big Technology crossover: host Molly Graham sits down with Big Technology's Alex Kantrowitz on how AI actually shaped the way people worked in 2026, and who he trusts for insight on how it evolves next. Note the feed <link> is TED's generic podcasts page, not a per-episode URL - see page field.",
+      "why": "Discovery pick — WorkLife is TED's work podcast hosted by Adam Grant; Alex Kantrowitz is cross-examined on who he actually trusts on AI and how it changed work in 2026.",
+      "page": "http://ted.com/podcasts",
+      "audio": "https://sphinx.acast.com/p/open/s/67585d9cc705e441796ddaf6/e/6b2587237a69a9a3f69cd1e6/media.mp3"
     }
   ]
 }
